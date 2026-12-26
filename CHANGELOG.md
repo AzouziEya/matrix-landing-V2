@@ -1,15 +1,32 @@
 # Changelog
 
-## [V5 · parcours compact]
-
-- Hero centré sur les rendez-vous B2B et schéma de prospection.
-- Solutions, trois cas contextualisés, méthode, relation avec Eya et FAQ resserrés.
-- CTA récurrents et réservation via la session stratégique iClosed.
-- Textes et parcours documentés dans docs/parcours-et-textes-v5.md.
-
 Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
+
+### Finalisation V5 : parcours compact, CTA omniprésents et preuve humaine
+- Page resserrée autour de 7 sections : Hero, Solutions, Résultats, Méthode, Eya, FAQ, Réservation finale. Suppression des sections longues (Pourquoi Matrix, Cibles, Pour qui, preuves secondaires).
+- Hero : titre « Je remplis votre agenda de rendez-vous B2B. Vous, vous signez. », CTA « Réserver un échange de 20 min », CTA secondaire « Découvrir la méthode », schéma animé du système Matrix et preuve Riseup contextualisée.
+- Solutions : 4 cartes (ciblage, LinkedIn et téléphone, rappels et relances, qualification et prise de RDV) avec problème, mise en place, concret et bénéfice.
+- Résultats : 3 études de cas (Riseup, France IA, Wattlift) avec cible, prestation, résultat et capture Riseup dépliable.
+- Méthode : 4 étapes reliées, mois de test, garantie résultat et montée en volume.
+- Eya : portrait, suivi hebdomadaire, relation directe, compréhension de l'activité, bande de photos terrain.
+- FAQ : 4 questions essentielles. Réservation finale : ce que le prospect obtient pendant les 20 minutes, CTA « Choisir mon créneau ».
+- CTA : bouton dans la navigation fixe, hero, après solutions, résultats, méthode, Eya, réservation finale, et CTA flottant après le hero sur mobile (barre basse) et sur bureau (pastille en bas à droite). Libellés variés : Réserver un échange de 20 min, Parler de ma prospection, Évaluer mon projet, Échanger avec Eya, Choisir mon créneau. Lien direct iClosed conservé sans JavaScript.
+- Correctifs : scrollspy inactif sur la section réservation, `white-space: nowrap` sur « rendez-vous » pour éviter la coupure du titre, versions CSS `?v=14` et JS `?v=13`.
+- Synchronisation de la feuille de style, du script et des conditions générales sur `main`, et mise à jour de `docs/design-system.md` et `docs/parcours-et-textes-v5.md`.
+
+### Refonte V5 : nouvelle direction artistique et parcours de conversion
+- Nouveau hero en deux colonnes : promesse, CTA « Réserver une session stratégique », CTA secondaire « Découvrir la méthode » et schéma animé du système Matrix (canaux → Matrix → RDV qualifiés).
+- Lien de réservation unique partout (href, modale, iframe, sticky CTA) : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
+- Preuves : bloc « En direct » restructuré (barres, entonnoir, jauges), 4 études de cas dépliables (contexte, problème, mise en place, résultats documentés), 3 preuves complémentaires, témoignages et captures.
+- Expertises : 6 cartes avec problème, mise en place, fonctionnement concret et bénéfice.
+- Méthode : chaîne animée actions → conversations → qualification → RDV, puis 4 étapes, mois de test et garantie résultat.
+- Nouvelles sections « Pourquoi Matrix » (3 douleurs + 4 différences, schéma animé) et « À propos » enrichie (parcours, badges, KPI, bande de photos).
+- Cibles, « Pour qui », FAQ (7 questions dont la session stratégique) et conversion finale retravaillées.
+- Technique : tokens CSS conservés et complétés, scrollspy sur la navigation, sticky CTA mobile uniquement, animations en transform/opacity, `prefers-reduced-motion` respecté, images locales compatibles CSP.
+- CGV : la mention « 45 jours » est remplacée par le mois de test.
+- `docs/design-system.md` mis à jour.
 
 ### Refonte alignée sur le deck « Matrix Presentation References » (nov. 2026)
 - Vouvoiement, cible PME B2B établies (1 à 2 M€ de CA et plus), fin de l'offre 45 jours / 2 400 €.
