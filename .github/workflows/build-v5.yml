@@ -3,7 +3,7 @@ name: Assemble V5
 on:
   push:
     paths:
-      - 'build/*.b64'
+      - 'build/index.*.b64'
   workflow_dispatch:
 
 permissions:
@@ -20,8 +20,8 @@ jobs:
       - name: Decode and commit
         run: |
           set -e
-          if [ -f build/index.b64 ]; then base64 -d build/index.b64 | gunzip > index.html; fi
-          if [ -f build/main-css.b64 ]; then base64 -d build/main-css.b64 | gunzip > assets/css/main.css; fi
+          cat build/main-css.*.b64 | tr -d '\n' | base64 -d | gunzip > assets/css/main.css
+          cat build/index.*.b64 | tr -d '\n' | base64 -d | gunzip > index.html
           git rm -r build
           git rm .github/workflows/build-v5.yml
           git config user.name "github-actions[bot]"
