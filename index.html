@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Matrix™ | Prospection B2B et rendez-vous qualifiés</title>
-  <meta name="description" content="Matrix accompagne les PME B2B dans leur prospection sur LinkedIn et par téléphone. Des rendez-vous qualifiés, un suivi humain et un mois de test défini ensemble.">
+  <title>Matrix™ | Rendez-vous B2B qualifiés pour les PME</title>
+  <meta name="description" content="Matrix prend en charge la prospection des PME et agences B2B : ciblage des décideurs, LinkedIn, appels, relances et prise de rendez-vous qualifiés. Réservez votre échange de 20 minutes.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#07051a">
   <link rel="canonical" href="https://matrix-incubateur.be/">
@@ -17,27 +17,27 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
   <link rel="preconnect" href="https://app.iclosed.io" crossorigin>
-  <link rel="preload" as="image" href="/assets/img/eya-azouzi.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/matrix-logo.webp" fetchpriority="high">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Matrix™">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Matrix™ | Prospection B2B et rendez-vous qualifiés">
-  <meta property="og:description" content="Prospection B2B externalisée : LinkedIn, appels et qualification de vos rendez-vous.">
+  <meta property="og:title" content="Matrix™ | Rendez-vous B2B qualifiés pour les PME">
+  <meta property="og:description" content="Prospection B2B externalisée : LinkedIn, appels, relances et rendez-vous qualifiés dans votre agenda. Vous, vous signez.">
   <meta property="og:url" content="https://matrix-incubateur.be/">
   <meta property="og:image" content="https://matrix-incubateur.be/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Matrix™ | Prospection B2B et rendez-vous qualifiés">
-  <meta name="twitter:description" content="Prospection B2B externalisée : LinkedIn, appels et qualification de vos rendez-vous.">
+  <meta name="twitter:title" content="Matrix™ | Rendez-vous B2B qualifiés pour les PME">
+  <meta name="twitter:description" content="Prospection B2B externalisée : LinkedIn, appels, relances et rendez-vous qualifiés dans votre agenda. Vous, vous signez.">
   <meta name="twitter:image" content="https://matrix-incubateur.be/assets/img/og-image.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Matrix™",
-    "description": "Accélérateur commercial B2B : je remplis l'agenda des PME de rendez-vous qualifiés via LinkedIn, cold call, warm call, SDR et BDR externalisés.",
+    "description": "Prospection commerciale B2B externalisée : ciblage des décideurs, LinkedIn, cold call, warm call, relances et prise de rendez-vous qualifiés pour les PME et agences B2B.",
     "url": "https://matrix-incubateur.be/",
     "email": "deprodesign1@gmail.com",
     "telephone": "+32486129708",
@@ -54,126 +54,478 @@
     "sameAs": ["https://www.linkedin.com/in/dpagency-be/"]
   }
   </script>
-  <link rel="stylesheet" href="/assets/css/main.css?v=13">
+  <link rel="stylesheet" href="/assets/css/main.css?v=14">
 </head>
-<body class="matrix-v5">
-<a class="skip-link" href="#main">Aller au contenu</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="#" aria-label="Matrix, accueil"><img src="/assets/img/matrix-logo.webp" alt="" width="26" height="26">Matrix<span>™</span></a>
-    <nav class="header-nav" aria-label="Navigation principale">
-      <a href="#offres">Solutions</a><a href="#preuves">Résultats</a><a href="#demarrage">Méthode</a><a href="#terrain">À propos</a>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#accueil" aria-label="Matrix, retour en haut">
+        <img src="/assets/img/matrix-logo.webp" alt="" width="28" height="28" decoding="async">
+        Matrix<span>™</span>
+      </a>
+      <nav class="header-nav" aria-label="Navigation principale">
+        <a href="#solutions">Solutions</a>
+        <a href="#resultats">Résultats</a>
+        <a href="#methode">Méthode</a>
+        <a href="#eya">Eya</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+      <a href="#solutions">Solutions</a>
+      <a href="#resultats">Résultats</a>
+      <a href="#methode">Méthode</a>
+      <a href="#eya">Eya</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
     </nav>
-    <div class="header-actions"><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-  <div class="scroll-progress"><span id="scroll-progress"></span></div>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile"><a href="#offres">Solutions</a><a href="#preuves">Résultats</a><a href="#demarrage">Méthode</a><a href="#terrain">À propos</a></nav>
-</header>
-<main id="main">
-<section class="v5-hero" aria-labelledby="hero-title">
-  <div class="container">
-    <div class="v5-hero-grid">
-      <div class="v5-hero-copy">
-        <p class="eyebrow">Prospection commerciale B2B</p>
-        <h1 id="hero-title">Des rendez-vous B2B qualifiés pour votre équipe.</h1>
-        <p class="v5-lead">Je trouve vos décideurs, j’engage la conversation et je qualifie les rendez-vous dans votre agenda. LinkedIn, appels et relances sont pilotés pour votre PME.</p>
-        <div class="v5-actions"><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange de 20 min</a><a class="v5-text-link" href="#offres">Découvrir les solutions <span aria-hidden="true">↓</span></a></div>
-        <p class="v5-note">Échange offert · Sans engagement</p>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil" aria-label="Présentation">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal in">Prospection commerciale B2B · PME et agences établies</p>
+            <h1 class="reveal in">Je remplis votre agenda de <span class="grad"><span class="nw">rendez-vous</span>&nbsp;B2B</span>.<br><em>Vous, vous signez.</em></h1>
+            <p class="lead reveal in">LinkedIn, appels et relances : je vais chercher vos décideurs, j'engage la conversation, je qualifie le besoin et je pose les rendez-vous qualifiés dans votre agenda. Un système complet, piloté pour votre PME, sans recruter.</p>
+            <div class="hero-cta reveal in">
+              <a class="btn btn-primary btn-lg js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">
+                Réserver un échange de 20 min
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#methode">Découvrir la méthode</a>
+            </div>
+            <ul class="hero-trust reveal in" aria-label="Réassurance">
+              <li>Échange de 20 min</li>
+              <li>Sans engagement</li>
+              <li>Suivi chaque semaine</li>
+            </ul>
+            <ul class="channels reveal in" aria-label="Canaux de prospection Matrix">
+              <li>LinkedIn</li><li>Cold call</li><li>Warm call</li><li>Relances</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal in" aria-label="Schéma : LinkedIn, les appels et les relances alimentent Matrix, qui pose des rendez-vous qualifiés dans votre agenda">
+            <div class="sys-card">
+              <div class="sys-head">
+                <span class="sys-title"><span class="live-dot" aria-hidden="true"></span>Le système Matrix</span>
+                <span class="sys-tag">En continu</span>
+              </div>
+              <ul class="sys-inputs">
+                <li><span class="sys-ico">in</span><span>LinkedIn outbound</span><b class="sys-pulse" style="--d:0s"></b></li>
+                <li><span class="sys-ico">☎</span><span>Appels à froid</span><b class="sys-pulse" style="--d:.6s"></b></li>
+                <li><span class="sys-ico">↻</span><span>Rappels leads entrants</span><b class="sys-pulse" style="--d:1.2s"></b></li>
+                <li><span class="sys-ico">@</span><span>Relances</span><b class="sys-pulse" style="--d:1.8s"></b></li>
+              </ul>
+              <div class="sys-wire" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="sys-core">
+                <span class="sys-core-tag">La machine</span>
+                <strong>Matrix™</strong>
+                <span class="sys-core-sub">Ciblage · Messages · Cadence · Qualification</span>
+              </div>
+              <div class="sys-wire sys-wire-out" aria-hidden="true"><i></i><i></i></div>
+              <div class="sys-out">
+                <div class="sys-out-head"><strong>RDV qualifiés</strong><span>dans votre agenda</span></div>
+                <div class="sys-rdv">
+                  <div class="sys-rdv-row"><span class="rdv-dot"></span><span class="rdv-line"><b>Dirigeant B2B</b><i>Qualifié · besoin &amp; timing validés</i></span><span class="rdv-day">Mar.</span></div>
+                  <div class="sys-rdv-row"><span class="rdv-dot"></span><span class="rdv-line"><b>Fondateur</b><i>Qualifié · budget confirmé</i></span><span class="rdv-day">Mer.</span></div>
+                  <div class="sys-rdv-row"><span class="rdv-dot"></span><span class="rdv-line"><b>Directeur commercial</b><i>Qualifié · décisionnaire</i></span><span class="rdv-day">Jeu.</span></div>
+                </div>
+              </div>
+              <div class="sys-foot">
+                <span>Cas client réel · Riseup Consulting</span>
+                <strong>+64 RDV en 30 j <span aria-hidden="true">→</span> 13 000 € signés</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="logos" aria-label="Ils m'ont fait confiance">
+          <p class="logos-title">Ils m'ont fait confiance</p>
+          <div class="logos-viewport">
+            <ul class="logos-track">
+              <li><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="102" height="24"></li>
+              <li><img src="/assets/img/logos/franceia.webp" alt="France IA" width="108" height="28"></li>
+              <li><img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="34" height="33" class="lg-sq"></li>
+              <li><img src="/assets/img/logos/landquire.webp" alt="LandQuire" width="112" height="32"></li>
+              <li><img src="/assets/img/logos/grind.webp" alt="Grind Agency" width="82" height="34"></li>
+              <li><img src="/assets/img/logos/inskip.webp" alt="Inskip Entrepreneurs" width="94" height="30"></li>
+              <li><img src="/assets/img/logos/nexum.webp" alt="Nexum Technologies" width="95" height="30"></li>
+              <li><img src="/assets/img/logos/helvo.webp" alt="Helvo" width="96" height="26"></li>
+              <li><img src="/assets/img/logos/lifedream.webp" alt="Life &amp; Dream ASBL" width="34" height="44" class="lg-sq"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/riseup.webp" alt="" width="102" height="24"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/franceia.webp" alt="" width="108" height="28"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/wattlift.webp" alt="" width="34" height="33" class="lg-sq"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/landquire.webp" alt="" width="112" height="32"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/grind.webp" alt="" width="82" height="34"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/inskip.webp" alt="" width="94" height="30"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/nexum.webp" alt="" width="95" height="30"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/helvo.webp" alt="" width="96" height="26"></li>
+              <li aria-hidden="true"><img src="/assets/img/logos/lifedream.webp" alt="" width="34" height="44" class="lg-sq"></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stats reveal" aria-label="Chiffres clés">
+          <div class="stat"><strong><span class="plus">+</span><span class="count" data-target="412">412</span>&nbsp;000&nbsp;€</strong><span><b>de chiffre d'affaires</b> généré pour mes clients</span></div>
+          <div class="stat"><strong><span class="plus">+</span><span class="count" data-target="293">293</span></strong><span><b>rendez-vous qualifiés</b> obtenus</span></div>
+          <div class="stat"><strong><span class="count" data-target="27">27</span></strong><span><b>entreprises &amp; dirigeants</b> accompagnés</span></div>
+          <div class="stat"><strong><span class="count" data-target="67">67</span>&nbsp;%</strong><span><b>meilleur taux de réponse</b> en prospection</span></div>
+        </div>
       </div>
-      <div class="v5-system" aria-label="Illustration du parcours de prospection Matrix">
-        <div class="v5-system-top"><span class="v5-dot"></span> Le système Matrix</div>
-        <div class="v5-channel-row"><span>LinkedIn</span><span>Appels</span><span>Relances</span></div>
-        <div class="v5-connector" aria-hidden="true"></div>
-        <div class="v5-core"><img src="/assets/img/matrix-logo.webp" alt="" width="38" height="38"><div><strong>Matrix™</strong><small>Ciblage et qualification</small></div></div>
-        <div class="v5-stem" aria-hidden="true"></div>
-        <div class="v5-output"><span aria-hidden="true">✓</span> Rendez-vous dans votre agenda</div>
-        <div class="v5-case-mini"><span>Cas Riseup Consulting</span><strong>64 RDV <b>→</b> 13 000 € signés</strong><small>Rendez-vous en 30 jours, signatures au premier mois.</small></div>
+    </section>
+
+    <!-- ============ SOLUTIONS ============ -->
+    <section id="solutions" aria-label="Les solutions">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sec-index">01 · Les solutions</span>
+          <h2>Je prends en charge votre prospection.</h2>
+          <p class="lead">Vous validez votre offre et votre cible. Je m'occupe de tout ce qui ouvre des conversations avec les bons décideurs, jusqu'au rendez-vous dans votre agenda.</p>
+        </div>
+
+        <div class="offer-grid offer-grid-4">
+          <article class="card offer reveal">
+            <div class="offer-head"><span class="offer-num">01</span><span class="offer-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span></div>
+            <h3>Ciblage des décideurs</h3>
+            <dl class="offer-dl">
+              <div><dt>Le problème</dt><dd>Vous ne savez pas qui appeler, ou votre fichier est incomplet et obsolète.</dd></div>
+              <div><dt>Ce que je mets en place</dt><dd>Je construis ou je revalide votre base : les bonnes entreprises et le bon décideur dans chacune.</dd></div>
+              <div><dt>Concrètement</dt><dd>Secteur, taille, fonction, zone géographique : chaque liste est vérifiée avant le premier message.</dd></div>
+            </dl>
+            <p class="offer-benefit"><span>Bénéfice</span>Chaque appel et chaque message vise la bonne personne.</p>
+          </article>
+
+          <article class="card offer reveal">
+            <div class="offer-head"><span class="offer-num">02</span><span class="offer-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span></div>
+            <h3>Prospection LinkedIn et téléphonique</h3>
+            <dl class="offer-dl">
+              <div><dt>Le problème</dt><dd>Vos messages restent sans réponse et vous n'avez pas le temps d'appeler vos prospects.</dd></div>
+              <div><dt>Ce que je mets en place</dt><dd>Des séquences LinkedIn personnalisées, du cold call et des messages vocaux, activés selon le canal adapté à votre marché.</dd></div>
+              <div><dt>Concrètement</dt><dd>Messages ciblés, scripts d'appel, traitement des objections et relances jusqu'à la réponse.</dd></div>
+            </dl>
+            <p class="offer-benefit"><span>Bénéfice</span>Des conversations avec vos décideurs, pas des clics.</p>
+          </article>
+
+          <article class="card offer reveal">
+            <div class="offer-head"><span class="offer-num">03</span><span class="offer-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 12a8 8 0 0 1 14.5-4.5M20 12a8 8 0 0 1-14.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M18 3v5h-5M6 21v-5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span></div>
+            <h3>Rappels et relances</h3>
+            <dl class="offer-dl">
+              <div><dt>Le problème</dt><dd>Vos demandes entrantes refroidissent avant d'être rappelées, et les conversations en attente restent sans suite.</dd></div>
+              <div><dt>Ce que je mets en place</dt><dd>Je rappelle rapidement chaque lead entrant et je relance les échanges ouverts.</dd></div>
+              <div><dt>Concrètement</dt><dd>Qualification au téléphone, réponse aux objections et relances programmées.</dd></div>
+            </dl>
+            <p class="offer-benefit"><span>Bénéfice</span>Plus de demande entrante oubliée, plus d'opportunité laissée de côté.</p>
+          </article>
+
+          <article class="card offer reveal">
+            <div class="offer-head"><span class="offer-num">04</span><span class="offer-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 10h18M8 3v4M16 3v4M8.5 14.5l2.2 2.2 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span></div>
+            <h3>Qualification et prise de rendez-vous</h3>
+            <dl class="offer-dl">
+              <div><dt>Le problème</dt><dd>Répondre, qualifier et caler les rendez-vous prend un temps que vous n'avez pas.</dd></div>
+              <div><dt>Ce que je mets en place</dt><dd>Je vérifie le besoin, le budget et le calendrier, puis je fixe l'échange dans votre agenda.</dd></div>
+              <div><dt>Concrètement</dt><dd>Chaque rendez-vous est confirmé et rappelé avant l'échange.</dd></div>
+            </dl>
+            <p class="offer-benefit"><span>Bénéfice</span>Un agenda rempli de rendez-vous qualifiés. Vous, vous signez.</p>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de ma prospection</a>
+          <span>20 minutes pour voir si Matrix correspond à votre marché.</span>
+        </div>
       </div>
-    </div>
-    <div class="v5-logos"><p>Des entreprises m’ont fait confiance</p><ul><li><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="112" height="44" loading="lazy"></li><li><img src="/assets/img/logos/franceia.webp" alt="France IA" width="112" height="44" loading="lazy"></li><li><img src="/assets/img/logos/landquire.webp" alt="LandQuire" width="112" height="44" loading="lazy"></li><li><img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="112" height="44" loading="lazy"></li><li><img src="/assets/img/logos/grind.webp" alt="Grind Agency" width="112" height="44" loading="lazy"></li><li><img src="/assets/img/logos/inskip.webp" alt="Inskip" width="112" height="44" loading="lazy"></li></ul></div>
-  </div>
-</section>
-<section id="offres" class="v5-section">
-  <div class="container">
-    <div class="v5-heading"><p class="eyebrow">Les solutions</p><h2>Je prends en charge votre prospection.</h2><p>Vous validez votre offre et votre cible. Je m’occupe des actions qui ouvrent des conversations avec les bons décideurs.</p></div>
-    <div class="v5-grid">
-      <article class="v5-card"><span class="v5-index">01</span><h3>Une cible bien définie</h3><p>Je construis ou vérifie votre base de prospects pour identifier les entreprises et les interlocuteurs pertinents.</p></article>
-      <article class="v5-card"><span class="v5-index">02</span><h3>Des conversations engagées</h3><p>Je combine messages LinkedIn, appels à froid et rappels des demandes entrantes selon votre marché.</p></article>
-      <article class="v5-card"><span class="v5-index">03</span><h3>Des rendez-vous qualifiés</h3><p>Je réponds, je relance et je vérifie le besoin, le budget et le calendrier avant de fixer un échange avec vous.</p></article>
-    </div>
-    <div class="v5-section-action"><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Parler de ma prospection</a><span>Une approche adaptée à votre cible.</span></div>
-  </div>
-</section>
-<section id="preuves" class="v5-section v5-tinted">
-  <div class="container">
-    <div class="v5-heading"><p class="eyebrow">Résultats clients</p><h2>Des résultats sur des cibles réelles.</h2><p>Chaque mission répond à un contexte différent. Voici trois exemples documentés.</p></div>
-    <div class="v5-grid">
-      <article class="v5-card v5-result"><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="112" height="44" loading="lazy"><strong>64 RDV</strong><p>Pour les fondateurs d’un cabinet de consulting B2B en 30 jours. 13 000 € signés le premier mois.</p></article>
-      <article class="v5-card v5-result"><img src="/assets/img/logos/franceia.webp" alt="France IA" width="112" height="44" loading="lazy"><strong>162 RDV</strong><p>Demandes de démo rappelées et qualifiées. 19 ventes et 32 350 € de CA client au 23 novembre 2026.</p></article>
-      <article class="v5-card v5-result"><img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="112" height="44" loading="lazy"><strong>10 RDV</strong><p>Avec des dirigeants du secteur de la rénovation énergétique le premier mois. La mission a été renouvelée.</p></article>
-    </div>
-    <p class="v5-note">Résultats individuels, variables selon la mission. <a href="/legal/avertissement-resultats">Voir l’avertissement sur les résultats</a>.</p>
-    <div class="v5-section-action"><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Évaluer mon projet</a></div>
-  </div>
-</section>
-<section id="demarrage" class="v5-section">
-  <div class="container">
-    <div class="v5-heading"><p class="eyebrow">La méthode</p><h2>Un démarrage simple, un suivi régulier.</h2></div>
-    <ol class="v5-grid v5-steps">
-      <li class="v5-card"><span class="v5-index">01</span><h3>On cadre ensemble</h3><p>Nous définissons votre cible, votre offre et l’objectif de rendez-vous du mois de test.</p></li>
-      <li class="v5-card"><span class="v5-index">02</span><h3>Je lance la prospection</h3><p>Je prépare la base et les messages, puis je pilote les appels, les réponses et les relances.</p></li>
-      <li class="v5-card"><span class="v5-index">03</span><h3>On fait le point</h3><p>Vous recevez un suivi chaque semaine et un bilan en fin de mois pour décider de la suite.</p></li>
-    </ol>
-    <div class="v5-assurance"><div><h3>Un mois de test sans engagement</h3><p>Si l’objectif de RDV convenu n’est pas atteint, je continue sans frais jusqu’à l’atteindre. Vous gardez la base créée. Le cadre est précisé dans la proposition et les conditions générales.</p></div><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange</a></div>
-  </div>
-</section>
-<section id="terrain" class="v5-section v5-tinted">
-  <div class="container v5-founder">
-    <img class="v5-founder-photo" src="/assets/img/eya-azouzi.webp" alt="Eya Azouzi, fondatrice de Matrix" width="400" height="490" loading="lazy">
-    <div><p class="eyebrow">Votre interlocutrice</p><h2>Je suis Eya, fondatrice de Matrix.</h2><p>Je travaille directement avec vous sur votre prospection. J’aime comprendre votre activité, échanger sur les retours du terrain et rester disponible à chaque étape.</p><p>Matrix s’adresse aux PME et agences B2B établies qui ont déjà une offre validée et souhaitent déléguer leur prospection.</p><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Échanger avec Eya</a></div>
-  </div>
-</section>
-<section id="faq" class="v5-section">
-  <div class="container">
-    <div class="v5-heading"><p class="eyebrow">Questions fréquentes</p><h2>Ce qu’il faut savoir avant de démarrer.</h2></div>
-    <div class="faq v5-faq">
-      <details><summary>À qui s’adresse Matrix ?</summary><p class="faq-a">Aux PME et agences B2B établies, autour de 1 à 2 M€ de chiffre d’affaires ou plus, qui disposent d’une offre validée et peuvent prendre les rendez-vous obtenus.</p></details>
-      <details><summary>Que dois-je faire pendant la mission ?</summary><p class="faq-a">Vous validez l’offre et la cible, puis votre équipe prend les rendez-vous qualifiés. Je gère la prospection et vous partage un suivi hebdomadaire.</p></details>
-      <details><summary>Comment est défini l’objectif du mois de test ?</summary><p class="faq-a">Nous fixons ensemble un objectif de rendez-vous adapté à votre marché. Les modalités de la garantie résultat figurent dans la proposition et les <a href="/legal/conditions-generales">conditions générales</a>.</p></details>
-    </div>
-  </div>
-</section>
-<section id="reserver" class="v5-section v5-book">
-  <div class="container"><p class="eyebrow">La prochaine étape</p><h2>Parlons de votre développement commercial.</h2><p>En 20 minutes, nous regardons votre offre, votre cible et le canal qui peut convenir à votre marché.</p><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Choisir mon créneau</a><p class="v5-note">Échange offert · Sans engagement</p></div>
-</section>
-</main>
+    </section>
+
+    <!-- ============ RÉSULTATS ============ -->
+    <section id="resultats" aria-label="Résultats clients">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sec-index">02 · Les résultats</span>
+          <h2>Des résultats sur des cibles réelles.</h2>
+          <p class="lead">Trois missions, trois contextes différents. Pour chacune : la cible, la prestation réalisée et le résultat documenté.</p>
+        </div>
+
+        <div class="case-grid case-grid-3">
+          <article class="card case reveal">
+            <div class="case-top">
+              <img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="102" height="24" loading="lazy" decoding="async">
+              <span class="case-chan">Multicanal</span>
+            </div>
+            <h3>Riseup Consulting</h3>
+            <p class="case-sector">Cabinet de consulting B2B · Dubaï</p>
+            <dl class="case-dl">
+              <div><dt>Cible</dt><dd>Dirigeants et fondateurs d'entreprises B2B.</dd></div>
+              <div><dt>Ce que j'ai réalisé</dt><dd>Base de décideurs, séquences LinkedIn, appels et message vocal, qualification et prise de rendez-vous.</dd></div>
+              <div><dt>Résultat</dt><dd><b>+64 RDV qualifiés en 30 jours</b>, 13 000 € signés dès le 1<sup>er</sup> mois et 67 % de taux de réponse.</dd></div>
+            </dl>
+            <details class="case-more">
+              <summary>Voir la capture</summary>
+              <img src="/assets/img/case-64rdv.webp" alt="Capture : 64 rendez-vous qualifiés bookés en 30 jours" width="1150" height="654" loading="lazy" decoding="async">
+            </details>
+          </article>
+
+          <article class="card case reveal">
+            <div class="case-top">
+              <img src="/assets/img/logos/franceia.webp" alt="France IA" width="108" height="28" loading="lazy" decoding="async">
+              <span class="case-chan">Warm call</span>
+            </div>
+            <h3>France IA</h3>
+            <p class="case-sector">Solutions d'IA pour les entreprises</p>
+            <dl class="case-dl">
+              <div><dt>Cible</dt><dd>Dirigeants et professionnels ayant demandé une démo.</dd></div>
+              <div><dt>Ce que j'ai réalisé</dt><dd>Rappel et qualification des demandes entrantes, relances et prise de rendez-vous, jusqu'au suivi de la vente.</dd></div>
+              <div><dt>Résultat</dt><dd><b>162 RDV posés, 19 ventes signées et 32 350 € de CA client</b> au 23/11/2026, avec un record de 17 RDV sur une journée.</dd></div>
+            </dl>
+          </article>
+
+          <article class="card case reveal">
+            <div class="case-top">
+              <img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="34" height="33" class="lg-sq" loading="lazy" decoding="async">
+              <span class="case-chan">Cold call</span>
+            </div>
+            <h3>Wattlift</h3>
+            <p class="case-sector">Acquisition pour le secteur de l'énergie</p>
+            <dl class="case-dl">
+              <div><dt>Cible</dt><dd>Installateurs photovoltaïque et rénovation énergétique, CA autour de 3 M€.</dd></div>
+              <div><dt>Ce que j'ai réalisé</dt><dd>Cold call à 50 appels par jour sur 14 sessions : scripts, traitement des objections et prise de rendez-vous.</dd></div>
+              <div><dt>Résultat</dt><dd><b>Environ 670 appels, 10 RDV de dirigeants bookés le 1<sup>er</sup> mois.</b> Mission renouvelée.</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <p class="proof-disclaimer reveal">Cas clients réels et documentés. Résultats individuels, variables selon la mission et non représentatifs d'une moyenne. <a href="/legal/avertissement-resultats">Avertissement complet sur les résultats</a>.</p>
+
+        <div class="section-cta reveal">
+          <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Évaluer mon projet</a>
+          <span>Je vous dis clairement si Matrix peut vous aider.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÉTHODE ============ -->
+    <section id="methode" aria-label="La méthode">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sec-index">03 · La méthode</span>
+          <h2>Un démarrage simple, un suivi régulier.</h2>
+          <p class="lead">Quatre étapes claires, du cadrage au bilan. Vous validez l'offre et la cible, je m'occupe du reste.</p>
+        </div>
+
+        <ol class="flow reveal">
+          <li class="flow-step">
+            <span class="flow-node" aria-hidden="true">1</span>
+            <span class="phase-tag">Étape 1</span>
+            <h3>On cadre ensemble</h3>
+            <p>Nous définissons votre cible, votre offre, le canal adapté et l'objectif de rendez-vous du mois de test.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-node" aria-hidden="true">2</span>
+            <span class="phase-tag">Étape 2</span>
+            <h3>Je prépare et je lance</h3>
+            <p>Je construis la base, j'écris les messages et les scripts, puis je pilote les campagnes et les appels.</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-node" aria-hidden="true">3</span>
+            <span class="phase-tag">Étape 3</span>
+            <h3>Je qualifie et je planifie</h3>
+            <p>Je réponds, je relance et je vérifie le besoin, le budget et le calendrier avant de poser le rendez-vous dans votre agenda.</p>
+          </li>
+          <li class="flow-step flow-out">
+            <span class="flow-node flow-node-out" aria-hidden="true">4</span>
+            <span class="phase-tag">Étape 4</span>
+            <h3>Suivi et bilan</h3>
+            <p>Vous recevez un suivi chaque semaine et un bilan en fin de mois pour décider ensemble de la suite.</p>
+          </li>
+        </ol>
+
+        <div class="test-grid">
+          <div class="card test-main reveal">
+            <span class="test-big">1 mois</span>
+            <h3>On démarre par un mois de test.</h3>
+            <p>Sans engagement. On fixe ensemble un <b>objectif de rendez-vous</b> à atteindre, et je le prouve avant de parler de la suite.</p>
+            <ul class="checks">
+              <li>Un objectif de RDV fixé ensemble dès le départ</li>
+              <li>Base de prospects créée sur mesure pour votre cible</li>
+              <li>Campagnes et appels lancés et pilotés au quotidien</li>
+              <li>Suivi chaque semaine, bilan en fin de mois</li>
+              <li>Sans engagement long terme : on continue si ça marche</li>
+            </ul>
+          </div>
+          <div class="test-side">
+            <div class="card test-guarantee reveal">
+              <h3>Garantie résultat</h3>
+              <p>Si l'objectif de rendez-vous convenu n'est pas atteint à la fin du mois, je continue sans frais jusqu'à l'atteindre. Vous gardez la base créée. Le cadre exact figure dans la proposition et les <a href="/legal/conditions-generales">conditions générales</a>.</p>
+            </div>
+            <div class="card test-scale reveal">
+              <h3>Puis on scale</h3>
+              <p>Une fois les résultats prouvés, on monte le volume : plus de campagnes, plus d'appels, et une équipe de callers formés si besoin.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta reveal">
+          <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
+          <span>Échange de 20 minutes, sans engagement.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EYA ============ -->
+    <section id="eya" aria-label="Votre interlocutrice">
+      <div class="container">
+        <div class="founder reveal">
+          <div class="founder-photo">
+            <img src="/assets/img/eya-azouzi.webp" alt="Eya Azouzi, fondatrice de Matrix" width="400" height="490" loading="lazy" decoding="async">
+            <span class="founder-tag">Eya Azouzi · Fondatrice Matrix™</span>
+          </div>
+          <div class="founder-body">
+            <span class="sec-index">04 · Votre interlocutrice</span>
+            <h2>Je suis Eya, fondatrice de Matrix.</h2>
+            <p class="founder-text">Je travaille directement avec vous sur votre prospection. J'aime comprendre votre activité, échanger sur les retours du terrain et rester disponible à chaque étape. Vous avez une interlocutrice qui connaît votre dossier, pas un service client.</p>
+            <p class="founder-text">Depuis 3 ans, j'accompagne des PME et des agences B2B qui vendent déjà : je vais chercher leurs décideurs par LinkedIn, cold call et warm call, puis je leur passe des rendez-vous qualifiés. C'est mon métier, et c'est la seule chose que je fais.</p>
+            <div class="founder-badges">
+              <span class="hero-badge"><span aria-hidden="true">★</span> TOP 20 Favikon Belgium · catégorie Sales</span>
+            </div>
+            <ul class="terrain-points">
+              <li><span class="tp-ico" aria-hidden="true">↻</span><div><b>Un suivi chaque semaine</b><span>Reporting clair et bilan en fin de mois : vous savez toujours où on en est.</span></div></li>
+              <li><span class="tp-ico" aria-hidden="true">☎</span><div><b>Une relation directe</b><span>Vous m'avez au téléphone. Je prends peu d'accompagnements pour rester disponible.</span></div></li>
+              <li><span class="tp-ico" aria-hidden="true">⌖</span><div><b>Je comprends votre activité</b><span>Votre offre, votre cible, vos objections : je connais votre dossier et je défends vos intérêts.</span></div></li>
+            </ul>
+            <div class="founder-kpis">
+              <div><strong>+412 000 €</strong><span>de CA généré</span></div>
+              <div><strong>27</strong><span>entreprises</span></div>
+              <div><strong>+293</strong><span>RDV qualifiés</span></div>
+              <div><strong>3 ans</strong><span>de prospection B2B</span></div>
+            </div>
+            <p class="founder-cta"><a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Échanger avec Eya</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="photo-band reveal" aria-label="Photos avec mes clients et sur le terrain">
+        <ul class="photo-track">
+          <li><img src="/assets/img/terrain-1.webp" alt="Rendez-vous client en face à face" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/terrain-5.webp" alt="Rendez-vous chez CANAL+" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/terrain-2.webp" alt="Événement networking" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/terrain-4.webp" alt="Session d'appels en visio avec un client" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/terrain-3.webp" alt="Salon professionnel" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/terrain-6.webp" alt="Dîner d'affaires" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-1.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-5.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-2.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-4.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-3.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+          <li aria-hidden="true"><img src="/assets/img/terrain-6.webp" alt="" width="374" height="390" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" aria-label="Questions fréquentes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sec-index">05 · FAQ</span>
+          <h2>Ce qu'il faut savoir avant de démarrer.</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>À qui s'adresse Matrix ?</summary>
+            <p class="faq-a">Aux PME et agences B2B établies, autour de 1 à 2 M€ de chiffre d'affaires ou plus, qui ont une offre validée et une équipe capable de prendre les rendez-vous obtenus. Si votre offre n'est pas encore prête, je vous le dirai dès l'échange.</p>
+          </details>
+          <details>
+            <summary>Comment se déroule le démarrage ?</summary>
+            <p class="faq-a">Tout commence par un échange de 20 minutes sur votre offre, votre cible et votre marché. Si on avance, on cadre ensemble la cible, l'offre et l'objectif de rendez-vous du mois de test. Je prépare la base, les messages et les scripts, puis la prospection démarre.</p>
+          </details>
+          <details>
+            <summary>Que dois-je gérer de mon côté ?</summary>
+            <p class="faq-a">Très peu. Vous validez l'offre et la cible, puis vous prenez les rendez-vous qualifiés et vous les transformez en clients. Je gère la base, les messages, les appels, les relances et le suivi.</p>
+          </details>
+          <details>
+            <summary>Comment fonctionne le mois de test ?</summary>
+            <p class="faq-a">C'est un mois sans engagement, avec un objectif de rendez-vous fixé ensemble. Si l'objectif convenu n'est pas atteint, je continue sans frais jusqu'à l'atteindre. Vous gardez la base créée. Les modalités exactes figurent dans la proposition et les <a href="/legal/conditions-generales">conditions générales</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RÉSERVATION FINALE ============ -->
+    <section id="reserver" aria-label="Réserver un échange de 20 minutes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="sec-index">06 · La prochaine étape</span>
+          <h2>Parlons de votre prospection.</h2>
+          <p class="lead">En 20 minutes, nous regardons votre offre, votre cible et le canal qui peut convenir à votre marché.</p>
+        </div>
+        <div class="book-card reveal">
+          <div class="book-card-main">
+            <span class="book-card-badge">Session stratégique · 20 min</span>
+            <h3 class="book-card-title">Ce que nous regardons ensemble pendant 20 minutes.</h3>
+            <ul class="checks">
+              <li>Une lecture claire de votre offre et de votre cible</li>
+              <li>Le canal adapté à votre marché : LinkedIn, appels ou multicanal</li>
+              <li>Un objectif de rendez-vous réaliste pour un mois de test</li>
+              <li>Une réponse franche : je vous dis si Matrix peut vous aider</li>
+            </ul>
+            <p class="book-human">Je prends peu d'accompagnements en parallèle pour garder la qualité.</p>
+          </div>
+          <div class="book-card-action">
+            <a class="btn btn-primary btn-lg js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">
+              Choisir mon créneau
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <p class="book-note">Échange de 20 minutes · Sans engagement</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <!-- MODALE DE RÉSERVATION -->
-  <div class="book-modal" id="book-modal" role="dialog" aria-modal="true" aria-label="Réserver un appel stratégique" hidden>
+  <div class="book-modal" id="book-modal" role="dialog" aria-modal="true" aria-label="Réserver un échange de 20 minutes" hidden>
     <div class="book-modal-backdrop" data-book-close></div>
     <div class="book-modal-card">
       <div class="book-modal-head">
-        <span class="book-modal-title">Réservez votre échange</span>
+        <span class="book-modal-title">Réservez votre échange de 20 minutes</span>
         <button class="book-modal-close" id="book-modal-close" aria-label="Fermer">&times;</button>
       </div>
       <div class="book-modal-frame">
-        <iframe title="Réserver un appel stratégique Matrix™" data-src="https://app.iclosed.io/e/matrix/matrix-session-strat-gique"></iframe>
+        <iframe title="Réserver un échange de 20 minutes avec Matrix™" data-src="https://app.iclosed.io/e/matrix/matrix-session-strat-gique"></iframe>
       </div>
     </div>
   </div>
 
-  <!-- STICKY CTA (mobile permanent + desktop après scroll) -->
+  <!-- CTA FLOTTANT (mobile en bas, bureau en bas à droite) -->
   <div class="sticky-cta" id="sticky-cta">
     <div class="sticky-cta-inner">
       <p class="sticky-cta-text">Session stratégique · 20 min</p>
-      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange</a>
+      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Choisir mon créneau</a>
     </div>
   </div>
 
   <!-- COOKIE BANNER -->
   <div class="cookie-banner" id="cookie-banner" role="dialog" aria-modal="false" aria-label="Gestion des cookies">
-    <p><strong>Cookies.</strong> Vous pouvez enregistrer votre préférence de cookies sur ce site. <a href="/legal/politique-cookies">Politique cookies</a></p>
+    <p><strong>Cookies.</strong> Ce site utilise des cookies pour fonctionner et, avec votre accord, mesurer l'audience. <a href="/legal/politique-cookies">Politique cookies</a></p>
     <div class="cookie-actions">
       <button class="btn btn-ghost btn-sm" data-cookie="refused">Refuser tout</button>
       <button class="btn btn-primary btn-sm" data-cookie="accepted">Accepter tout</button>
@@ -185,11 +537,11 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="#">
-            <img src="/assets/img/matrix-logo.webp" alt="" width="26" height="26" loading="lazy" decoding="async">
+          <a class="brand" href="#accueil">
+            <img src="/assets/img/matrix-logo.webp" alt="" width="28" height="28" loading="lazy" decoding="async">
             Matrix<span>™</span>
           </a>
-          <p class="footer-tagline">Prospection B2B externalisée et rendez-vous qualifiés.</p>
+          <p class="footer-tagline">Prospection B2B externalisée : LinkedIn, appels et relances pour des rendez-vous qualifiés dans votre agenda. Vous, vous signez.</p>
           <p class="footer-legal-id">
             Eya Azouzi · Entreprise individuelle<br>
             Nom commercial : Depro Agency / Matrix™<br>
@@ -200,11 +552,12 @@
         <nav class="footer-col" aria-label="Navigation pied de page">
           <p class="footer-title">Navigation</p>
           <ul>
-            <li><a href="#terrain">À propos</a></li>
-            <li><a href="#offres">Services</a></li>
-            <li><a href="#preuves">Résultats</a></li>
-            <li><a href="#demarrage">Méthode</a></li>
-            <li><a href="#reserver">Réserver un échange</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#resultats">Résultats</a></li>
+            <li><a href="#methode">Méthode &amp; mois de test</a></li>
+            <li><a href="#eya">Votre interlocutrice</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#reserver">Réserver un échange de 20 min</a></li>
           </ul>
         </nav>
         <nav class="footer-col" aria-label="Informations légales">
@@ -224,7 +577,7 @@
             <li><a href="mailto:deprodesign1@gmail.com">deprodesign1@gmail.com</a></li>
             <li><a href="tel:+32486129708">+32 486 12 97 08</a></li>
             <li><a href="https://www.linkedin.com/in/dpagency-be/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
-            
+            <li>Réponse sous 24 h ouvrées</li>
           </ul>
         </div>
       </div>
