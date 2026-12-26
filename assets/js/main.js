@@ -131,11 +131,25 @@
     }
   }
 
+  // FAQ : un seul volet ouvert à la fois (accordéon)
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll(".faq details"));
+  faqItems.forEach(function (item) {
+    item.addEventListener("toggle", function () {
+      if (!item.open) return;
+      faqItems.forEach(function (other) { if (other !== item) other.open = false; });
+    });
+  });
+
   // Modale de réservation (ouvre le calendrier iClosed)
   var modal = document.getElementById("book-modal");
   if (modal) {
     var frame = modal.querySelector("iframe");
     var lastFocus = null;
+    var modalFocusables = function () {
+      return Array.prototype.slice.call(
+        modal.querySelectorAll('a[href], button:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])')
+      ).filter(function (el) { return el === frame || el.offsetParent !== null; });
+    };
     var openModal = function (e) {
       if (e) e.preventDefault();
       lastFocus = document.activeElement;
@@ -143,7 +157,9 @@
       modal.hidden = false;
       document.body.classList.add("no-scroll");
       var closeBtn = document.getElementById("book-modal-close");
+      var items = modalFocusables();
       if (closeBtn) closeBtn.focus();
+      else if (items.length) items[0].focus();
     };
     var closeModal = function () {
       modal.hidden = true;
@@ -157,7 +173,18 @@
       el.addEventListener("click", closeModal);
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && !modal.hidden) closeModal();
+      if (modal.hidden) return;
+      if (e.key === "Escape") { closeModal(); return; }
+      if (e.key !== "Tab") return;
+      var items = modalFocusables();
+      if (!items.length) return;
+      var first = items[0], last = items[items.length - 1];
+      var active = document.activeElement;
+      if (e.shiftKey && (active === first || !modal.contains(active))) {
+        e.preventDefault(); last.focus();
+      } else if (!e.shiftKey && (active === last || !modal.contains(active))) {
+        e.preventDefault(); first.focus();
+      }
     });
   }
 
@@ -180,6 +207,12 @@
     });
     window.addEventListener("resize", function () {
       if (window.innerWidth >= 1020) closeNav();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && mobileNav.classList.contains("open")) {
+        closeNav();
+        navToggle.focus();
+      }
     });
   }
 })();

@@ -48,12 +48,27 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 | Grille solutions | `.offer-grid.offer-grid-4` | 4 cartes en 2 colonnes |
 | Grille résultats | `.case-grid.case-grid-3` | 3 cartes études de cas (cible, prestation, résultat via `.case-dl`) |
 | Ligne CTA | `.section-cta` | Bouton + phrase de réassurance après une section |
+| Bento solutions | `.offer-grid-4.bento` | 4 cartes en 12 colonnes (7/5 puis 5/7) dès 1000 px, texte `.offer-text` et bénéfice |
+| Dossiers clients | `.case.folder`, `.folder-sum`, `.folder-body` | `details/summary` : KPI en tête, contexte, cible, prestation, résultats ; premier dossier ouvert par défaut |
+| Reflet CTA | `.btn-primary::after` | Shimmer discret, désactivé en `prefers-reduced-motion` |
+| FAQ accordéon | `.faq details` | Volet unique géré par `main.js` (un seul `details[open]`) |
 
 ## Règles
 
-- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
+- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange », « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
 - **Page compacte** : Hero, Solutions (`#solutions`), Résultats (`#resultats`), Méthode (`#methode`), Eya (`#eya`), FAQ (`#faq`), Réservation (`#reserver`).
 - **Zéro emoji** dans la copy, zéro tiret cadratin, vouvoiement.
 - **Lien iClosed unique** : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
 - **Animations** : `transform` / `opacity` uniquement, coupées par `prefers-reduced-motion`.
 - **CSP stricte** : images locales uniquement dans `assets/img/`.
+- **Icônes** : SVG inline uniquement (aucun symbole texte en guise d'icône).
+- **Modale** : piège de focus, Échap ferme, focus rendu au bouton d'origine.
+
+## Verre liquide (V8)
+
+- **Carte système du hero** : `assets/js/liquid-glass.js` dessine un verre liquide en WebGL2 derrière `.sys-card` (classe `lg-on`). Décor : orbes violets, indigo, cyan et vert, nappe lente, anneau lumineux, dans les teintes du site. Le verre ajoute réfraction sur le bord arrondi (épaisseur ≈ 1,15 × rayon), dispersion chromatique, flou doux, biseau et liseré spéculaire, reflet qui suit le pointeur. La carte garde son fond transparent et n'a plus de `backdrop-filter` : la toile WebGL fournit le verre. Sans WebGL2 ou en cas de perte de contexte, la carte reprend son style CSS d'origine.
+- **Cadence** : 60 i/s seulement quand le hero est visible et l'onglet actif ; une seule image en `prefers-reduced-motion` ; `preserveDrawingBuffer` garde la dernière image en pause.
+- **Autres surfaces** : `--lg-sheen` (reflet radial suivant le pointeur), `--lg-rim` (biseau : filet clair en haut, filet violet en bas) et `backdrop-filter: blur(26px) saturate(185%) brightness(1.07)`. Le pointeur met à jour `--lgx` / `--lgy` (une mise à jour par frame, au plus).
+- **Sélecteurs** : `.card`, `.flow-step`, `.test-guarantee`, `.test-scale`, `.faq`, `.book-card`, `.sticky-cta`, `.channels`, `.cookie-banner`, `.site-header`, `.btn-ghost`.
+- **Originalité** : effet inspiré par la démonstration *Liquid Glass* (rit3zh), réécrit sans dépendance ni copie de code ; ce dépôt n'a pas de licence.
+- **Réglages** : versions `assets/css/main.css?v=18` et `assets/js/liquid-glass.js?v=1`.
