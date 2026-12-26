@@ -4,6 +4,13 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V8 : verre liquide (réfraction WebGL, reflets du pointeur)
+- Hero : la carte « Le système Matrix » passe en verre liquide WebGL2 (`assets/js/liquid-glass.js`) : réfraction des lumières d'ambiance sur le bord arrondi, dispersion chromatique, biseau clair/sombre, liseré spéculaire et reflet qui suit le pointeur. Rendu mis en pause hors écran et onglet masqué, image fixe en mouvement réduit, repli automatique sur le verre CSS sans WebGL2.
+- Surfaces en verre (cartes bento, dossiers clients, étapes de la méthode, garantie, FAQ, carte de réservation, CTA flottant, pastille de canaux, bandeau cookies, header, bouton secondaire) : flou et saturation renforcés, biseau lumineux (haut clair, bas violet), reflet spéculaire qui suit le pointeur.
+- `prefers-reduced-transparency` : flou retiré.
+- Effet réécrit en shader et CSS natifs (le dépôt rit3zh/liquid-glass-web n'a pas de licence et s'appuie sur React ; aucun code n'est copié).
+- Cache : CSS `?v=18`, nouveau `assets/js/liquid-glass.js?v=1`.
+
 ### V7 : précision premium (bento, dossiers clients, accordéon)
 - Hero : micro-réassurance « Échange offert · Sans engagement · Suivi chaque semaine ». CTA du header raccourci en « Réserver un échange ». Entrée de navigation « À propos » (desktop, mobile, pied de page).
 - Solutions : passage en bento 12 colonnes (7/5 puis 5/7), 4 cartes raccourcies à un texte concret et un bénéfice, halo discret sur chaque carte, accent vert sur la carte rendez-vous.

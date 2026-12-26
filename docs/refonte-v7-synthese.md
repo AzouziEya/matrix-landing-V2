@@ -71,3 +71,12 @@ Navigateur headless local (Chromium), serveur statique local :
 ## PR #12
 
 La PR #12 avait été fermée le 26/12/2026 et remplacée par la PR #14, fusionnée dans `main`. Elle est rouverte et réutilisée pour cette refonte, avec la branche `codex/matrix-parcours-conversion-v5` repositionnée sur `main` + les commits V7. Aucune fusion dans `main` n'est faite.
+
+## Ajout V8 : verre liquide
+
+Sur demande, l'effet *Liquid Glass* du dépôt `rit3zh/liquid-glass-web` est ajouté après V7 :
+- `assets/js/liquid-glass.js` (nouveau) : verre WebGL2 du hero et reflet pointeur sur les surfaces en verre.
+- `assets/css/main.css` : bloc « V8 : LIQUID GLASS » en fin de fichier, version `?v=18`.
+- `index.html` : chargement du nouveau script (`defer`) avant `main.js`.
+- Le dépôt de référence n'a pas de licence et utilise React : l'effet est réécrit de zéro (shader GLSL et CSS), sans copie de code.
+- Vérifications : captures 1440, 1024, 768 et 390 px, pointeur, mouvement réduit, repli sans WebGL2, aucun débordement horizontal ni erreur console.

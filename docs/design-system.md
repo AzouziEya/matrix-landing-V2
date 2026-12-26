@@ -63,3 +63,12 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 - **CSP stricte** : images locales uniquement dans `assets/img/`.
 - **Icônes** : SVG inline uniquement (aucun symbole texte en guise d'icône).
 - **Modale** : piège de focus, Échap ferme, focus rendu au bouton d'origine.
+
+## Verre liquide (V8)
+
+- **Carte système du hero** : `assets/js/liquid-glass.js` dessine un verre liquide en WebGL2 derrière `.sys-card` (classe `lg-on`). Décor : orbes violets, indigo, cyan et vert, nappe lente, anneau lumineux, dans les teintes du site. Le verre ajoute réfraction sur le bord arrondi (épaisseur ≈ 1,15 × rayon), dispersion chromatique, flou doux, biseau et liseré spéculaire, reflet qui suit le pointeur. La carte garde son fond transparent et n'a plus de `backdrop-filter` : la toile WebGL fournit le verre. Sans WebGL2 ou en cas de perte de contexte, la carte reprend son style CSS d'origine.
+- **Cadence** : 60 i/s seulement quand le hero est visible et l'onglet actif ; une seule image en `prefers-reduced-motion` ; `preserveDrawingBuffer` garde la dernière image en pause.
+- **Autres surfaces** : `--lg-sheen` (reflet radial suivant le pointeur), `--lg-rim` (biseau : filet clair en haut, filet violet en bas) et `backdrop-filter: blur(26px) saturate(185%) brightness(1.07)`. Le pointeur met à jour `--lgx` / `--lgy` (une mise à jour par frame, au plus).
+- **Sélecteurs** : `.card`, `.flow-step`, `.test-guarantee`, `.test-scale`, `.faq`, `.book-card`, `.sticky-cta`, `.channels`, `.cookie-banner`, `.site-header`, `.btn-ghost`.
+- **Originalité** : effet inspiré par la démonstration *Liquid Glass* (rit3zh), réécrit sans dépendance ni copie de code ; ce dépôt n'a pas de licence.
+- **Réglages** : versions `assets/css/main.css?v=18` et `assets/js/liquid-glass.js?v=1`.
