@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero · Éditorial nuit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Direction B · éditorial nuit : pas de cartes, une grande page typographique, la preuve posée sur des filets. */
+:root{
+  --ink:#06070f; --text:#f4f5fa; --sub:#a4a8bc; --faint:#6c7189;
+  --rule:rgba(255,255,255,.13); --rule-soft:rgba(255,255,255,.07);
+  --violet:#7656ff; --violet-2:#b3a2ff; --mint:#5be38f;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  --display:'Sora',system-ui,-apple-system,sans-serif;
+  --body:'Inter',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:800px;overflow:hidden}
+body{
+  position:relative;font-family:var(--body);color:var(--text);
+  background-color:var(--ink);
+  background-image:var(--noise),radial-gradient(46% 62% at 8% 112%,rgba(118,86,255,.34),transparent 68%),radial-gradient(30% 26% at 96% 4%,rgba(118,86,255,.1),transparent 70%);
+  background-size:220px 220px,auto,auto;
+  -webkit-font-smoothing:antialiased;
+}
+.page{position:relative;height:800px;padding:0 64px;display:flex;flex-direction:column}
+
+/* Nav fine */
+header{height:68px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule-soft)}
+.brand{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.03em}
+.brand sup{font-size:10px;color:var(--faint);font-weight:600;margin-left:2px}
+nav{display:flex;gap:28px}
+nav a{font-size:13px;color:var(--sub);text-decoration:none}
+nav a:first-child{color:var(--text)}
+.cta-top{font-family:var(--display);font-size:13px;font-weight:600;color:var(--text);text-decoration:none;padding-bottom:4px;border-bottom:1px solid var(--violet-2)}
+
+/* Manifeste */
+.head{padding-top:44px}
+.kicker{display:flex;align-items:center;gap:14px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--violet-2);margin-bottom:22px}
+.kicker::after{content:"";height:1px;width:72px;background:rgba(179,162,255,.4)}
+h1{font-family:var(--display);font-weight:600;font-size:86px;line-height:.98;letter-spacing:-.055em}
+h1 .line{display:block}
+h1 .light{color:var(--sub);font-weight:500}
+h1 .violet{color:var(--violet-2)}
+h1 .dot{color:var(--violet)}
+
+/* Colonne basse : texte + preuve */
+.low{flex:1;display:grid;grid-template-columns:1.05fr .95fr;column-gap:64px;align-items:start;padding-top:34px}
+.lead{max-width:520px;font-size:16.5px;line-height:1.68;color:var(--sub)}
+.lead b{color:var(--text);font-weight:500}
+.cta{display:flex;align-items:center;gap:26px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;font-size:15px;color:#fff;text-decoration:none;padding:16px 26px;border-radius:999px;background:var(--violet);box-shadow:0 18px 40px -20px rgba(118,86,255,1),inset 0 1px 0 rgba(255,255,255,.26)}
+.btn svg{display:block}
+.link{font-family:var(--display);font-size:14px;font-weight:600;color:var(--text);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:3px}
+
+/* Preuve : un chiffre, posé sur un filet, sans boîte */
+.proof{border-top:1px solid var(--rule);padding-top:20px;display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:start}
+.proof .big{font-family:var(--display);font-weight:700;font-size:64px;line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums;color:var(--text)}
+.proof .big small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--violet-2);margin-bottom:8px;letter-spacing:.14em}
+.proof p{font-size:13.5px;line-height:1.6;color:var(--sub);max-width:250px}
+.proof p b{display:block;font-family:var(--display);color:var(--text);font-weight:600;font-size:14.5px;margin-bottom:3px}
+.proof .metrics{grid-column:1 / -1;display:flex;gap:34px;margin-top:22px;padding-top:16px;border-top:1px solid var(--rule-soft)}
+.proof .metrics div{display:flex;align-items:baseline;gap:8px}
+.proof .metrics strong{font-family:var(--display);font-size:16px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.proof .metrics span{font-size:11.5px;color:var(--faint)}
+
+/* Pied : canaux en ligne, logos en texte */
+footer{border-top:1px solid var(--rule-soft);height:92px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.chans{display:flex;align-items:center;gap:0;font-family:var(--display);font-size:13px;font-weight:500;color:var(--sub)}
+.chans b{font-weight:500;padding:0 16px;border-left:1px solid var(--rule-soft)}
+.chans b:first-child{padding-left:0;border-left:0;color:var(--text)}
+.chans b:last-child{padding-right:0}
+.right{display:flex;align-items:center;gap:22px}
+.right small{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);font-weight:600}
+.right span{font-family:var(--display);font-size:12.5px;font-weight:600;color:rgba(255,255,255,.45)}
+.avail{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--sub);padding-left:22px;border-left:1px solid var(--rule-soft)}
+.avail i{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand">Matrix<sup>™</sup></div>
+    <nav><a href="#">Solutions</a><a href="#">Résultats</a><a href="#">Méthode</a><a href="#">Eya</a><a href="#">FAQ</a></nav>
+    <a class="cta-top" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange de 20 min</a>
+  </header>
+
+  <section class="head">
+    <div class="kicker">Prospection commerciale B2B · PME et agences établies</div>
+    <h1>
+      <span class="line">Je remplis votre agenda</span>
+      <span class="line">de <span class="light">rendez-vous B2B</span><span class="dot">.</span></span>
+      <span class="line violet">Vous, vous signez.</span>
+    </h1>
+  </section>
+
+  <section class="low">
+    <div>
+      <p class="lead">LinkedIn, appels et relances : je vais chercher vos décideurs, j'engage la conversation, je qualifie le besoin et je pose les <b>rendez-vous qualifiés</b> dans votre agenda. Un système complet, piloté pour votre PME, sans recruter.</p>
+      <div class="cta">
+        <a class="btn" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange de 20 min
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="link" href="#methode">Découvrir la méthode</a>
+      </div>
+    </div>
+
+    <aside class="proof">
+      <div class="big"><small>Cas client réel</small>+64</div>
+      <p><b>Riseup Consulting</b>RDV qualifiés en 30 jours, 13 000 € signés dès le 1<sup>er</sup> mois, 67 % de taux de réponse.</p>
+      <div class="metrics">
+        <div><strong>+412 000 €</strong><span>de CA généré</span></div>
+        <div><strong>+293</strong><span>RDV qualifiés</span></div>
+        <div><strong>27</strong><span>entreprises</span></div>
+      </div>
+    </aside>
+  </section>
+
+  <footer>
+    <div class="chans"><b>LinkedIn</b><b>Cold call</b><b>Warm call</b><b>Relances</b></div>
+    <div class="right">
+      <small>Ils m'ont fait confiance</small>
+      <span>RISEUP</span><span>France IA</span><span>Wattlift</span><span>LandQuire</span><span>Nexum</span>
+      <div class="avail"><i></i>Suivi chaque semaine</div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
