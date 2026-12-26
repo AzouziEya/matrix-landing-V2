@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero · Système en verre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Direction A · verre liquide : la promesse à gauche, le système Matrix posé comme une fenêtre à droite. */
+:root{
+  --ink:#05060e; --ink-2:#0b0d1a;
+  --text:#f5f6fb; --sub:#a2a7bd; --faint:#70758f;
+  --line:rgba(255,255,255,.085); --line-2:rgba(255,255,255,.14);
+  --violet:#6c47ff; --violet-2:#a690ff; --mint:#5be38f;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+  --display:'Sora',system-ui,-apple-system,sans-serif;
+  --body:'Inter',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:800px;overflow:hidden}
+body{
+  position:relative;font-family:var(--body);color:var(--text);
+  background-color:var(--ink);
+  background-image:var(--noise),radial-gradient(52% 42% at 84% -8%,rgba(108,71,255,.26),transparent 70%),radial-gradient(34% 26% at 0% 100%,rgba(90,120,255,.07),transparent 70%);
+  background-size:200px 200px,auto,auto;
+  -webkit-font-smoothing:antialiased;
+}
+.shell{position:relative;height:800px;padding:0 64px;display:flex;flex-direction:column}
+
+/* Nav */
+header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.055)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.03em}
+.brand i{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-size:13px;background:#11101f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.brand sup{font-size:10px;color:var(--faint);font-weight:600;margin-left:-4px}
+nav{display:flex;gap:2px}
+nav a{padding:7px 13px;border-radius:999px;font-size:13.5px;color:var(--sub);text-decoration:none}
+nav a:first-child{color:var(--text);background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;text-decoration:none;border-radius:999px;white-space:nowrap}
+.btn-sm{padding:9px 16px;font-size:13px;color:#fff;background:linear-gradient(180deg,#8368ff,#6c47ff 62%,#5c39f0);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 22px -12px rgba(108,71,255,.9)}
+
+/* Hero */
+main{flex:1;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:26px 0 22px}
+.eyebrow{display:inline-block;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;font-weight:600;color:var(--violet-2);margin-bottom:18px}
+h1{font-family:var(--display);font-weight:600;font-size:50px;line-height:1.04;letter-spacing:-.045em}
+h1 .silver{background:linear-gradient(180deg,#fff 15%,#c9c2ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 em{font-style:normal;color:var(--violet-2);display:block}
+.lead{margin-top:20px;max-width:505px;font-size:16px;line-height:1.65;color:var(--sub)}
+.cta{display:flex;gap:12px;margin-top:28px}
+.btn-lg{padding:15px 24px;font-size:14.5px;color:#fff;background:linear-gradient(180deg,#8368ff,#6c47ff 62%,#5c39f0);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 26px -12px rgba(108,71,255,.95)}
+.btn-lg svg{display:block}
+.btn-ghost{padding:15px 22px;font-size:14.5px;color:var(--text);background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.trust{display:flex;gap:18px;margin-top:22px;font-size:13px;color:var(--sub)}
+.trust span{display:flex;align-items:center;gap:7px}
+.trust span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--mint)}
+.chips{display:flex;gap:2px;margin-top:22px;padding:4px;border-radius:999px;width:max-content;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.chips b{font-weight:500;font-size:12px;color:var(--sub);padding:5px 13px;border-radius:999px}
+.chips b:first-child{color:var(--text);background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+
+/* Fenêtre système */
+.window{
+  border-radius:28px;padding:14px;
+  background-image:var(--noise),linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.022));
+  background-size:200px 200px,auto;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 44px 90px -46px #000;
+}
+.win-head{display:flex;align-items:center;justify-content:space-between;padding:5px 8px 13px;border-bottom:1px solid rgba(255,255,255,.06);margin-bottom:12px}
+.win-title{display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:12.5px;font-weight:600;color:var(--sub)}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+.tag{font-size:10.5px;color:var(--sub);padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.inputs{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 2px}
+.inputs div{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),inset 0 1px 0 rgba(255,255,255,.05);font-size:12.5px;font-weight:500}
+.inputs i{font-style:normal;width:22px;height:22px;border-radius:8px;display:grid;place-items:center;background:rgba(108,71,255,.22);color:#dcd4ff;color:#dcd4ff}
+.inputs i svg{width:12px;height:12px;display:block}
+.wire{height:30px;display:grid;place-items:center}
+.wire::before{content:"";width:1px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(166,144,255,.5))}
+.core{
+  text-align:center;padding:18px 16px 20px;border-radius:20px;
+  background-image:var(--noise),radial-gradient(90% 120% at 50% 0%,rgba(150,120,255,.28),transparent 65%),linear-gradient(180deg,rgba(34,24,84,.9),rgba(16,12,44,.92));
+  background-size:200px 200px,auto,auto;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 18px 40px -24px rgba(80,50,220,.9),inset 0 0 0 1px rgba(160,138,255,.32);
+}
+.core small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(214,206,255,.72)}
+.core strong{display:block;font-family:var(--display);font-size:28px;font-weight:700;letter-spacing:-.04em;background:linear-gradient(180deg,#fff,#c9bcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.core span{display:block;font-size:11px;color:rgba(194,190,222,.88);margin-top:4px}
+.out{margin-top:12px;padding:12px;border-radius:20px;background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.out-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:9px}
+.out-head strong{font-family:var(--display);font-size:14px}
+.out-head span{font-size:11px;color:var(--faint)}
+.row{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:12px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.row + .row{margin-top:4px}
+.row i{width:5px;height:5px;border-radius:50%;background:var(--mint);flex:none}
+.row b{font-size:12.5px;font-weight:600;display:block}
+.row span{font-size:11px;color:var(--faint);display:block}
+.row em{margin-left:auto;font-style:normal;font-size:10.5px;color:var(--sub);padding:2px 7px;border-radius:6px;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.win-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding:13px 8px 3px;border-top:1px solid rgba(255,255,255,.06);font-size:11.5px;color:var(--faint)}
+.win-foot b{color:var(--text);font-weight:600;font-size:12px}
+.win-foot b svg{width:12px;height:12px;vertical-align:-2px;margin-left:4px;color:var(--mint)}
+
+/* Bande logos + chiffres */
+footer{height:78px;border-top:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logos{display:flex;align-items:center;gap:18px;white-space:nowrap}
+.logos small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:600;margin-right:6px}
+.logos b{font-family:var(--display);font-size:13px;font-weight:600;color:rgba(255,255,255,.5)}
+.stats{display:flex;gap:20px;white-space:nowrap}
+.stats div{display:flex;align-items:baseline;gap:6px}
+.stats strong{font-family:var(--display);font-size:15px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats span{font-size:11px;color:var(--faint)}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="brand"><i>M</i>Matrix<sup>™</sup></div>
+    <nav><a href="#">Solutions</a><a href="#">Résultats</a><a href="#">Méthode</a><a href="#">Eya</a><a href="#">FAQ</a></nav>
+    <a class="btn btn-sm" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange de 20 min</a>
+  </header>
+
+  <main>
+    <section>
+      <span class="eyebrow">Prospection commerciale B2B · PME et agences établies</span>
+      <h1>Je remplis votre agenda de <span class="silver">rendez-vous B2B</span>.<em>Vous, vous signez.</em></h1>
+      <p class="lead">LinkedIn, appels et relances : je vais chercher vos décideurs, j'engage la conversation, je qualifie le besoin et je pose les rendez-vous qualifiés dans votre agenda. Un système complet, piloté pour votre PME, sans recruter.</p>
+      <div class="cta">
+        <a class="btn btn-lg" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique">Réserver un échange de 20 min
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#methode">Découvrir la méthode</a>
+      </div>
+      <div class="trust"><span>Échange de 20 min</span><span>Sans engagement</span><span>Suivi chaque semaine</span></div>
+      <div class="chips"><b>LinkedIn</b><b>Cold call</b><b>Warm call</b><b>Relances</b></div>
+    </section>
+
+    <section class="window" aria-label="Schéma du système Matrix">
+      <div class="win-head">
+        <span class="win-title"><span class="dot"></span>Le système Matrix</span>
+        <span class="tag">En continu</span>
+      </div>
+      <div class="inputs">
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 10v7M8 7.5v.01M12 17v-4a2 2 0 0 1 4 0v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>LinkedIn outbound</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Appels à froid</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 13a8 8 0 0 0 14.9 3M4 4v4h4M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Rappels leads entrants</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Relances</div>
+      </div>
+      <div class="wire"></div>
+      <div class="core">
+        <small>La machine</small>
+        <strong>Matrix™</strong>
+        <span>Ciblage · Messages · Cadence · Qualification</span>
+      </div>
+      <div class="wire"></div>
+      <div class="out">
+        <div class="out-head"><strong>RDV qualifiés</strong><span>dans votre agenda</span></div>
+        <div class="row"><i></i><div><b>Dirigeant B2B</b><span>Qualifié · besoin &amp; timing validés</span></div><em>Mar.</em></div>
+        <div class="row"><i></i><div><b>Fondateur</b><span>Qualifié · budget confirmé</span></div><em>Mer.</em></div>
+        <div class="row"><i></i><div><b>Directeur commercial</b><span>Qualifié · décisionnaire</span></div><em>Jeu.</em></div>
+      </div>
+      <div class="win-foot"><span>Cas client réel · Riseup Consulting</span><b>+64 RDV en 30 j <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> 13 000 € signés</b></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logos"><small>Ils m'ont fait confiance</small><b>RISEUP</b><b>France IA</b><b>Wattlift</b><b>LandQuire</b><b>Nexum</b></div>
+    <div class="stats">
+      <div><strong>+412 000 €</strong><span>de CA généré</span></div>
+      <div><strong>+293</strong><span>RDV qualifiés</span></div>
+      <div><strong>27</strong><span>entreprises</span></div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
