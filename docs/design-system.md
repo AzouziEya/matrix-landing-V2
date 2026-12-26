@@ -72,3 +72,50 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 - **Sélecteurs** : `.card`, `.flow-step`, `.test-guarantee`, `.test-scale`, `.faq`, `.book-card`, `.sticky-cta`, `.channels`, `.cookie-banner`, `.site-header`, `.btn-ghost`.
 - **Originalité** : effet inspiré par la démonstration *Liquid Glass* (rit3zh), réécrit sans dépendance ni copie de code ; ce dépôt n'a pas de licence.
 - **Réglages** : versions `assets/css/main.css?v=18` et `assets/js/liquid-glass.js?v=1`.
+
+## V9 — Chrome & Preuve
+
+La V9 vit dans ses propres fichiers (`assets/css/v9.css`, `assets/js/v9.js`, `assets/js/v9-hero.js`) ; `main.css` et `liquid-glass.js` (V8) restent en place et ne sont plus chargés par `index.html`. Voir `docs/refonte-v9-direction.md` pour les arbitrages.
+
+### Tokens (`v9.css` → `:root`)
+
+| Rôle | Variable | Valeur |
+|------|----------|--------|
+| Fond noir profond | `--ink` | `#050506` |
+| Papier | `--paper` | `#edebe5` |
+| Encre sur papier | `--ink-text` | `#0c0c0e` |
+| Texte | `--text` / `--text-muted` | `#f4f3f0` / `#adaca8` |
+| Violet Matrix | `--violet` / `--violet-hi` | `#7030ca` / `#8b5cff` |
+| Filets | `--hair-d` / `--hair-l` | blanc 8 % / noir 10 % |
+| Display / texte | `--font-display` / `--font-body` | Sora / Inter |
+
+### Composants
+
+| Composant | Classe | Usage |
+|-----------|--------|-------|
+| Feuille papier | `.sheet` | Sections claires à coins arrondis (solutions, méthode) |
+| En-tête pilule | `.site-header`, `.header-inner`, `.mobile-nav` | Fixe, verre fumé, navigation centrée, CTA, menu mobile |
+| Hero métal | `.hero`, `.hero-metal`, `.hero-poster`, `.hero-shade` | Toile WebGL2 + poster + voile de lisibilité |
+| Composition logo | `.hero-stage`, `.hw`, `.emblem`, `.emblem-m`, `.emblem-dot` | Fenêtres photos + monogramme chromé + point violet |
+| Bandeau logos | `.logos-band`, `.logos-track` | Défilement, pause au survol, statique en mouvement réduit |
+| Preuve forte | `.proof-big`, `.proof-lead` | Phrase Riseup + logo |
+| Ligne solution | `.sol-row`, `.sol-media`, `.sol-copy` | Illustration animée CSS + texte alternés |
+| Galerie | `.gallery`, `.gallery-track`, `.case-card`, `.gallery-ui`, `.g-dot` | Carrousel horizontal clavier, KPI visibles |
+| Dialogue dossier | `dialog.case-dialog`, `.cd-*`, `template#tpl-case-*` | Dossier client détaillé |
+| Méthode | `.steps`, `.step`, `.deal-main`, `.deal-card` | 4 étapes + cadre mois de test / garantie |
+| Eya | `.founder-sec`, `.founder-portrait`, `.fp-dot`, `.photo-band` | Portrait + bande terrain |
+| FAQ | `.faq details` | Volet unique |
+| Réservation | `.book-card`, `.book-card-action` | Dernière section |
+| Modale iClosed | `.book-modal`, `.book-modal-card`, `.book-aside`, `.book-frame`, `.book-fallback` | Bureau compact / mobile plein écran |
+| CTA flottant | `.sticky-cta` | Mobile et tablette seulement (≤ 920 px), masqué sur `#reserver` |
+| Bandeau cookies | `.cookie-banner` | Refuser / accepter, mémorisé dans `localStorage` |
+| Pastille | `.vdot`, `.vd`, `.sep` | Point violet et ponctuation d'accent |
+
+### Règles V9
+
+- Violet en accent seulement, jamais en fond de section.
+- Un seul CTA primaire par écran ; libellés : « Réserver un échange », « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
+- CTA : tous ouvrent `#book-modal` (`.js-book`), lien iClosed conservé dans `href` et dans `.book-fallback`.
+- Animations en `transform` / `opacity`, coupées par `prefers-reduced-motion` (shader non démarré, poster affiché).
+- Ne pas réintroduire `text-wrap: balance` dans `v9.css` (fait planter le Chromium de test de cette VM).
+- Cache : `v9.css?v=1`, `v9.js?v=1`, `v9-hero.js?v=1`.

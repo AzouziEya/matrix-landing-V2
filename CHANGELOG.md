@@ -4,6 +4,20 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V9 : Chrome & Preuve (refonte artistique complète, branche dédiée)
+- Nouvelle direction : métal liquide et chrome sombre sur noir profond (`#050506`), feuilles papier blanc cassé (`#edebe5`) en alternance, violet Matrix en accent uniquement (point du logo, ponctuation des titres, pastilles, CTA). Sora / Inter, logo et textes légaux conservés.
+- Hero : toile WebGL2 plein écran (`assets/js/v9-hero.js`) avec deux arches de métal liquide sur les bords (SDF, environnement procédural, Fresnel, grain, cadence adaptative, pause hors écran) ; composition centrale autour du vrai monogramme M chromé (masque SVG mesuré) et de son point violet, encadrant trois fenêtres photos réelles (Eya Azouzi, terrain, capture Riseup 64 RDV). Titre « Des rendez-vous B2B qualifiés pour votre équipe commerciale. », sous-titre, CTA « Réserver un échange de 20 min », lien « Voir les résultats clients », réassurance « Sans engagement · Avec Eya Azouzi ».
+- Posters réels du shader (`metal-poster.webp`, `metal-poster-m.webp`) : repli sans WebGL2, en mouvement réduit et pendant le chargement.
+- Confiance : bandeau de logos défilant + preuve « Riseup Consulting · 64 RDV en 30 jours · 13 000 € signés le premier mois. ».
+- Solutions : « Je prends en charge votre prospection. », quatre lignes alternées, chacune avec une illustration animée CSS spécifique (ciblage, séquences, relances, rendez-vous).
+- Résultats : galerie horizontale de trois dossiers (Riseup, France IA, Wattlift), KPI visibles sans clic, flèches, points, compteur, navigation clavier (flèches, Origine, Fin) ; « Ouvrir le dossier » ouvre un dialogue (`<dialog>`) avec contexte, cible, prestation, résultats documentés et capture.
+- Méthode : « Une prospection pilotée de bout en bout. », quatre étapes, mois de test et garantie au cadre exact. Eya : « Votre interlocutrice, Eya Azouzi. », portrait réel, KPI autorisés, bande de photos terrain.
+- Réservation : tous les CTA (`.js-book`) ouvrent une modale intégrée : bureau compact graphite/verre fumé (logo, « Réservez votre session stratégique. », portrait Eya, trois informations, formulaire iClosed, lien de secours) ; mobile plein écran ; croix évidente, piège de focus, Échap, retour du focus, défilement verrouillé. Lien direct iClosed conservé sans JavaScript.
+- CTA flottant : barre basse sur mobile et tablette, masqué sur bureau (l'en-tête porte le CTA).
+- Nouveaux fichiers indépendants (`assets/css/v9.css`, `assets/js/v9.js`, `assets/js/v9-hero.js`) : `main.css`, `liquid-glass.js`, `main.js`, `legal/*` et la PR #15 ne sont pas touchés.
+- Aperçu autonome : `preview/matrix-refonte-v9.html` généré par `scripts/build-preview.mjs` (CSS, JS, images, polices et posters intégrés ; liens légaux absolus).
+- Documentation : `docs/refonte-v9-direction.md` (analyse ZEN, comparatif des composants, arbitrages, vérifications), `docs/design-system.md` mis à jour.
+
 ### V8 : verre liquide (réfraction WebGL, reflets du pointeur)
 - Hero : la carte « Le système Matrix » passe en verre liquide WebGL2 (`assets/js/liquid-glass.js`) : réfraction des lumières d'ambiance sur le bord arrondi, dispersion chromatique, biseau clair/sombre, liseré spéculaire et reflet qui suit le pointeur. Rendu mis en pause hors écran et onglet masqué, image fixe en mouvement réduit, repli automatique sur le verre CSS sans WebGL2.
 - Surfaces en verre (cartes bento, dossiers clients, étapes de la méthode, garantie, FAQ, carte de réservation, CTA flottant, pastille de canaux, bandeau cookies, header, bouton secondaire) : flou et saturation renforcés, biseau lumineux (haut clair, bas violet), reflet spéculaire qui suit le pointeur.
