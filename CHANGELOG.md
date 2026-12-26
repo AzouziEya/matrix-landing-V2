@@ -4,6 +4,24 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V6 : direction visuelle verre liquide (Apple / Telegram dark)
+- Nouveau fond bleu-noir unique (#05060e), un seul halo violet doux et un grain fin sur la page et les cartes. Suppression de la grille, des dégradés empilés et des bulles animées.
+- Cartes, en-tête, FAQ, réservation, CTA flottant et bandeau cookies en verre translucide : flou, bordure blanche fine, reflet haut.
+- Typographie resserrée et équilibrée, titre du hero sur 3 lignes, chiffres clés en ligne de métriques, logos gris qui prennent couleur au survol, FAQ en un seul groupe.
+- Thème `#05060e`, feuille de style `?v=15`.
+
+### Finalisation V5 : parcours compact, CTA omniprésents et preuve humaine
+- Page resserrée autour de 7 sections : Hero, Solutions, Résultats, Méthode, Eya, FAQ, Réservation finale. Suppression des sections longues (Pourquoi Matrix, Cibles, Pour qui, preuves secondaires).
+- Hero : titre « Je remplis votre agenda de rendez-vous B2B. Vous, vous signez. », CTA « Réserver un échange de 20 min », CTA secondaire « Découvrir la méthode », schéma animé du système Matrix et preuve Riseup contextualisée.
+- Solutions : 4 cartes (ciblage, LinkedIn et téléphone, rappels et relances, qualification et prise de RDV) avec problème, mise en place, concret et bénéfice.
+- Résultats : 3 études de cas (Riseup, France IA, Wattlift) avec cible, prestation, résultat et capture Riseup dépliable.
+- Méthode : 4 étapes reliées, mois de test, garantie résultat et montée en volume.
+- Eya : portrait, suivi hebdomadaire, relation directe, compréhension de l'activité, bande de photos terrain.
+- FAQ : 4 questions essentielles. Réservation finale : ce que le prospect obtient pendant les 20 minutes, CTA « Choisir mon créneau ».
+- CTA : bouton dans la navigation fixe, hero, après solutions, résultats, méthode, Eya, réservation finale, et CTA flottant après le hero sur mobile (barre basse) et sur bureau (pastille en bas à droite). Libellés variés : Réserver un échange de 20 min, Parler de ma prospection, Évaluer mon projet, Échanger avec Eya, Choisir mon créneau. Lien direct iClosed conservé sans JavaScript.
+- Correctifs : scrollspy inactif sur la section réservation, `white-space: nowrap` sur « rendez-vous » pour éviter la coupure du titre, versions CSS `?v=14` et JS `?v=13`.
+- Synchronisation de la feuille de style, du script et des conditions générales sur `main`, et mise à jour de `docs/design-system.md` et `docs/parcours-et-textes-v5.md`.
+
 ### Refonte V5 : nouvelle direction artistique et parcours de conversion
 - Nouveau hero en deux colonnes : promesse, CTA « Réserver une session stratégique », CTA secondaire « Découvrir la méthode » et schéma animé du système Matrix (canaux → Matrix → RDV qualifiés).
 - Lien de réservation unique partout (href, modale, iframe, sticky CTA) : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.

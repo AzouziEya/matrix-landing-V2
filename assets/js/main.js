@@ -121,6 +121,14 @@
       var sec = document.getElementById(id);
       if (sec) spy.observe(sec);
     });
+    // Hors navigation (section réservation), aucun lien n'est actif
+    var bookSec = document.getElementById("reserver");
+    if (bookSec) {
+      new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        navLinks.forEach(function (a) { a.classList.remove("active"); });
+      }, { rootMargin: "-45% 0px -50% 0px" }).observe(bookSec);
+    }
   }
 
   // Modale de réservation (ouvre le calendrier iClosed)
