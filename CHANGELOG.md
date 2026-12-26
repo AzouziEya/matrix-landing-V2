@@ -4,6 +4,16 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V7 : précision premium (bento, dossiers clients, accordéon)
+- Hero : micro-réassurance « Échange offert · Sans engagement · Suivi chaque semaine ». CTA du header raccourci en « Réserver un échange ». Entrée de navigation « À propos » (desktop, mobile, pied de page).
+- Solutions : passage en bento 12 colonnes (7/5 puis 5/7), 4 cartes raccourcies à un texte concret et un bénéfice, halo discret sur chaque carte, accent vert sur la carte rendez-vous.
+- Résultats : titre « Des résultats concrets, sur des cibles réelles. ». Trois dossiers clients dépliables au clavier (`details/summary`) : KPI en tête, ouverture par défaut du dossier Riseup, contexte, cible, prestation et résultats documentés, capture Riseup conservée dans un volet imbriqué.
+- Méthode : titre « Une prospection pilotée de bout en bout. ». Réservation : titre « Parlons de votre développement commercial. ».
+- FAQ : 5 questions, dont « Comment sont qualifiés les rendez-vous ? » et « Comment se passe la session stratégique ? ». Accordéon à volet unique.
+- CTA : reflet discret (shimmer) sur les boutons principaux, coupé en mouvement réduit. Icônes SVG dans la section Eya (fin des symboles texte).
+- Accessibilité : piège de focus dans la modale, Échap ferme la modale et le menu mobile, retour du focus au bouton d'origine.
+- Cache : CSS `?v=17`, JS `?v=14`. Composants 21st réécrits en HTML/CSS/JS natif ; Animated Beam (React, framer-motion) reste remplacé par le schéma SVG/CSS existant.
+
 ### V6 : direction visuelle verre liquide (Apple / Telegram dark)
 - Nouveau fond bleu-noir unique (#05060e), un seul halo violet doux et un grain fin sur la page et les cartes. Suppression de la grille, des dégradés empilés et des bulles animées.
 - Cartes, en-tête, FAQ, réservation, CTA flottant et bandeau cookies en verre translucide : flou, bordure blanche fine, reflet haut.

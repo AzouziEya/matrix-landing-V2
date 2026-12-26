@@ -1400,3 +1400,104 @@ main > section:first-child { border-top: 0; }
   .channels li { padding: 5px 9px; font-size: 11.5px; }
 }
 
+
+/* ============ V7 : PRÉCISION PREMIUM (bento, dossiers, shimmer, accordéon) ============ */
+
+/* Reflet discret sur les CTA principaux */
+.btn-primary { position: relative; overflow: hidden; isolation: isolate; }
+.btn-primary::after {
+  content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 42%; pointer-events: none;
+  background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.26), transparent);
+  transform: translateX(-180%) skewX(-18deg);
+  animation: btnSheen 6s ease-in-out infinite;
+}
+@keyframes btnSheen {
+  0%, 70% { transform: translateX(-180%) skewX(-18deg); }
+  88%, 100% { transform: translateX(360%) skewX(-18deg); }
+}
+
+/* Solutions : bento 12 colonnes, rythme 7/5 puis 5/7 */
+.offer-grid-4.bento { gap: 16px; align-items: stretch; }
+.offer-grid-4.bento .offer { position: relative; overflow: hidden; isolation: isolate; }
+.offer-grid-4.bento .offer::after {
+  content: ""; position: absolute; right: -70px; top: -70px; width: 220px; height: 220px; z-index: -1;
+  background: radial-gradient(circle, rgba(150, 128, 255, 0.22), transparent 68%);
+  opacity: 0.65; transition: opacity 0.3s ease, transform 0.5s var(--ease); pointer-events: none;
+}
+.offer-grid-4.bento .offer:hover::after { opacity: 1; transform: scale(1.12); }
+@media (min-width: 1000px) {
+  .offer-grid-4.bento { grid-template-columns: repeat(12, 1fr); }
+  .offer-grid-4.bento .offer:nth-child(1) { grid-column: span 7; }
+  .offer-grid-4.bento .offer:nth-child(2) { grid-column: span 5; }
+  .offer-grid-4.bento .offer:nth-child(3) { grid-column: span 5; }
+  .offer-grid-4.bento .offer:nth-child(4) { grid-column: span 7; }
+}
+.offer-text { font-size: 14px; line-height: 1.65; color: var(--muted); max-width: 48ch; }
+.offer-grid-4.bento .offer h3 { font-size: 21px; }
+.offer-grid-4.bento .offer:nth-child(1) h3,
+.offer-grid-4.bento .offer:nth-child(4) h3 { font-size: 23px; }
+.offer-grid-4.bento .offer .offer-benefit { margin-top: auto; }
+.offer-grid-4.bento .offer-win { border-color: rgba(91, 227, 143, 0.2); }
+.offer-grid-4.bento .offer-win::after { background: radial-gradient(circle, rgba(91, 227, 143, 0.16), transparent 68%); }
+.offer-grid-4.bento .offer-win .offer-benefit span { color: var(--green); }
+
+/* Résultats : dossiers clients dépliables */
+.case-grid-3.folder-grid { align-items: start; }
+.case.folder { display: block; padding: 0; overflow: hidden; border-radius: 24px; }
+.case.folder[open] {
+  border-color: rgba(166, 144, 255, 0.26);
+  background: var(--noise), linear-gradient(180deg, rgba(166, 144, 255, 0.1), rgba(255, 255, 255, 0.025));
+  background-size: 200px 200px, auto;
+}
+.folder-sum {
+  position: relative; display: flex; flex-direction: column; gap: 6px; cursor: pointer; list-style: none;
+  padding: 28px 26px 22px; border-radius: 24px;
+  transition: background-color 0.25s ease;
+}
+.folder-sum::-webkit-details-marker { display: none; }
+.folder-sum::before {
+  content: ""; position: absolute; left: 26px; top: 0; width: 58px; height: 4px;
+  border-radius: 0 0 4px 4px; background: rgba(166, 144, 255, 0.55);
+  transition: width 0.3s var(--ease), background-color 0.25s ease;
+}
+.folder-sum:hover::before, .folder[open] .folder-sum::before { width: 96px; background: var(--accent-2); }
+.folder-sum:hover { background: rgba(255, 255, 255, 0.025); }
+.folder-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: 12px; min-height: 30px; }
+.folder-top img { height: 22px; width: auto; opacity: 0.95; }
+.folder-top img.lg-sq, .folder-top img[src*="wattlift"] { height: 30px; }
+.folder-title { font-size: 20px; letter-spacing: -0.03em; margin: 0; }
+.folder-sector { font-size: 12px; color: var(--faint); }
+.folder-kpi { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 6px; margin-top: 10px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+.folder-kpi b { font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -0.03em; color: var(--fg); white-space: nowrap; }
+.folder-kpi i { font-style: normal; color: var(--faint); }
+.folder-toggle { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-family: var(--font-display); font-size: 12px; font-weight: 600; color: var(--accent-2); }
+.folder-toggle::before { content: "Ouvrir le dossier"; }
+.folder[open] .folder-toggle::before { content: "Fermer le dossier"; }
+.folder-toggle::after {
+  content: ""; width: 7px; height: 7px; flex: none;
+  border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform 0.25s var(--ease);
+}
+.folder[open] .folder-toggle::after { transform: translateY(2px) rotate(-135deg); }
+.folder-body {
+  display: grid; gap: 14px; padding: 20px 26px 26px; margin-top: 2px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.folder-body .case-dl { gap: 12px; }
+.folder-body .case-more { margin-top: 0; border-top: 0; padding-top: 0; }
+.folder-body .case-more img { margin-top: 12px; }
+
+/* Eya : icônes SVG */
+.tp-ico svg { width: 16px; height: 16px; display: block; }
+
+@media (max-width: 520px) {
+  .folder-sum { padding: 24px 20px 20px; }
+  .folder-sum::before { left: 20px; }
+  .folder-body { padding: 18px 20px 22px; }
+  .folder-title { font-size: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary::after { display: none; }
+  .offer-grid-4.bento .offer::after { transition: none; }
+}

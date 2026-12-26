@@ -48,12 +48,18 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 | Grille solutions | `.offer-grid.offer-grid-4` | 4 cartes en 2 colonnes |
 | Grille résultats | `.case-grid.case-grid-3` | 3 cartes études de cas (cible, prestation, résultat via `.case-dl`) |
 | Ligne CTA | `.section-cta` | Bouton + phrase de réassurance après une section |
+| Bento solutions | `.offer-grid-4.bento` | 4 cartes en 12 colonnes (7/5 puis 5/7) dès 1000 px, texte `.offer-text` et bénéfice |
+| Dossiers clients | `.case.folder`, `.folder-sum`, `.folder-body` | `details/summary` : KPI en tête, contexte, cible, prestation, résultats ; premier dossier ouvert par défaut |
+| Reflet CTA | `.btn-primary::after` | Shimmer discret, désactivé en `prefers-reduced-motion` |
+| FAQ accordéon | `.faq details` | Volet unique géré par `main.js` (un seul `details[open]`) |
 
 ## Règles
 
-- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
+- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange », « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
 - **Page compacte** : Hero, Solutions (`#solutions`), Résultats (`#resultats`), Méthode (`#methode`), Eya (`#eya`), FAQ (`#faq`), Réservation (`#reserver`).
 - **Zéro emoji** dans la copy, zéro tiret cadratin, vouvoiement.
 - **Lien iClosed unique** : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
 - **Animations** : `transform` / `opacity` uniquement, coupées par `prefers-reduced-motion`.
 - **CSP stricte** : images locales uniquement dans `assets/img/`.
+- **Icônes** : SVG inline uniquement (aucun symbole texte en guise d'icône).
+- **Modale** : piège de focus, Échap ferme, focus rendu au bouton d'origine.

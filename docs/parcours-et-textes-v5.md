@@ -11,7 +11,7 @@ LinkedIn, appels et relances : je vais chercher vos décideurs, j'engage la conv
 
 - CTA principal : Réserver un échange de 20 min (modale iClosed, lien direct conservé)
 - CTA secondaire : Découvrir la méthode (`#methode`)
-- Réassurance : Échange de 20 min · Sans engagement · Suivi chaque semaine
+- Réassurance : Échange offert · Sans engagement · Suivi chaque semaine
 - Canaux : LinkedIn · Cold call · Warm call · Relances
 
 Schéma animé : LinkedIn, appels à froid, rappels des leads entrants et relances alimentent Matrix (ciblage, messages, cadence, qualification), qui produit des rendez-vous qualifiés dans l'agenda. Sous le schéma : cas client réel Riseup Consulting, +64 RDV en 30 jours et 13 000 € signés le 1er mois.
@@ -30,8 +30,8 @@ Vous validez votre offre et votre cible. Je m'occupe de tout ce qui ouvre des co
 CTA : Parler de ma prospection.
 
 ## 3. Résultats (`#resultats`)
-# Des résultats sur des cibles réelles.
-Trois missions, trois contextes différents. Pour chacune : la cible, la prestation réalisée et le résultat documenté.
+# Des résultats concrets, sur des cibles réelles.
+Trois dossiers clients dépliables. Chaque dossier montre le KPI en tête, puis le contexte, la cible, la prestation réalisée et les résultats documentés. Le dossier Riseup est ouvert par défaut.
 
 - **Riseup Consulting · Multicanal** : dirigeants et fondateurs B2B. +64 RDV qualifiés en 30 jours, 13 000 € signés le 1er mois, 67 % de réponse. Capture consultable.
 - **France IA · Warm call** : dirigeants et professionnels ayant demandé une démo. 162 RDV posés, 19 ventes, 32 350 € de CA client au 23/11/2026, record de 17 RDV sur une journée.
@@ -41,7 +41,7 @@ Mention : résultats individuels, variables selon la mission, non représentatif
 CTA : Évaluer mon projet.
 
 ## 4. Méthode (`#methode`)
-# Un démarrage simple, un suivi régulier.
+# Une prospection pilotée de bout en bout.
 1. **On cadre ensemble** : cible, offre, canal et objectif de RDV du mois de test.
 2. **Je prépare et je lance** : base, messages, scripts, campagnes et appels.
 3. **Je qualifie et je planifie** : réponses, relances, vérification besoin, budget et calendrier, rendez-vous dans l'agenda.
@@ -58,12 +58,13 @@ Travail direct avec le client, compréhension de l'activité, disponibilité, su
 
 ## 6. FAQ (`#faq`)
 - À qui s'adresse Matrix ?
-- Comment se déroule le démarrage ?
 - Que dois-je gérer de mon côté ?
-- Comment fonctionne le mois de test ?
+- Comment sont qualifiés les rendez-vous ?
+- Comment se déroule le mois de test ?
+- Comment se passe la session stratégique ?
 
 ## 7. Réservation finale (`#reserver`)
-# Parlons de votre prospection.
+# Parlons de votre développement commercial.
 Ce que le prospect obtient pendant les 20 minutes : lecture de l'offre et de la cible, canal adapté, objectif de RDV réaliste, réponse franche. CTA : Choisir mon créneau.
 
 ## CTA et liens
