@@ -1,0 +1,37 @@
+{
+  "title": "Matrix™ · Écran d'accueil, deux directions",
+  "label": "Directions A et B pour le hero",
+  "boards": [
+    {
+      "name": "Hero · Système en verre",
+      "file_path": "hero-a-verre.html",
+      "w": 1280,
+      "h": 800,
+      "x": 0,
+      "y": 0,
+      "widths": false,
+      "variant": "A",
+      "variantGroup": "hero",
+      "device": "mac-1280",
+      "idea": "Le hero V6 poussé à fond : promesse à gauche, le système Matrix posé comme une fenêtre de verre à droite."
+    },
+    {
+      "name": "Hero · Éditorial nuit",
+      "file_path": "hero-b-editorial.html",
+      "w": 1280,
+      "h": 800,
+      "x": 1360,
+      "y": 0,
+      "widths": false,
+      "variant": "B",
+      "variantGroup": "hero",
+      "device": "mac-1280",
+      "idea": "Aucune carte : un grand titre sur trois lignes, la preuve Riseup posée sur des filets, canaux en pied de page."
+    }
+  ],
+  "notes": [
+    { "id": "ecran-accueil", "kind": "title", "text": "Écran d'accueil · deux directions", "x": 0, "y": -140 },
+    { "board": "Hero · Système en verre", "text": "Reprend le verre liquide V6 mais hiérarchise plus fort : la fenêtre système remplace le schéma plat par un agenda réel, et les chiffres passent en pied de page." },
+    { "board": "Hero · Éditorial nuit", "text": "Rupture volontaire : zéro glassmorphisme, la typo fait tout le travail. Plus sobre, plus proche d'une maison de conseil ; le verre disparaît." }
+  ]
+}
