@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       - name: Payload V9
         run: |
-          curl -fsSL -A 'Mozilla/5.0' 'https://tmpfiles.org/dl/1798304462.13ec1143416c36b7/wRAwNT11ZOU4/v9-payload.bin' -o /tmp/v9.tar.gz
+          curl -fsSL 'https://filebin.net/matrix-v9-1226-x7/v9-payload.bin' -o /tmp/v9.tar.gz
           echo '211ea6515a06431466c8818791dd66d2  /tmp/v9.tar.gz' | md5sum -c -
           tar -xzf /tmp/v9.tar.gz -C "$GITHUB_WORKSPACE"
       - name: Apercu autonome
