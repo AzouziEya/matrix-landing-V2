@@ -1,97 +1,73 @@
 # Matrix™ · Parcours et textes V5
 
 ## Intention
-Une page courte pour les PME et agences B2B établies. Le premier écran présente la prestation, le parcours de prospection et un résultat contextualisé. Les logos donnent un repère immédiat. Les sections suivantes développent les solutions, les preuves, le suivi et la relation avec Eya.
+Une page courte pour les dirigeants de PME et d'agences B2B établies. Le premier écran montre la prestation, le résultat attendu et une preuve réelle. Les logos donnent un repère immédiat. La suite déroule les solutions, trois résultats documentés, la méthode, Eya et la réservation.
 
-## 1. Premier écran
-**Prospection commerciale B2B**
+## 1. Hero
+**Prospection commerciale B2B · PME et agences établies**
 
-# Des rendez-vous B2B qualifiés pour votre équipe.
-Je trouve vos décideurs, j’engage la conversation et je qualifie les rendez-vous dans votre agenda. LinkedIn, appels et relances sont pilotés pour votre PME.
+# Je remplis votre agenda de rendez-vous B2B. Vous, vous signez.
+LinkedIn, appels et relances : je vais chercher vos décideurs, j'engage la conversation, je qualifie le besoin et je pose les rendez-vous qualifiés dans votre agenda. Un système complet, piloté pour votre PME, sans recruter.
 
-Bouton principal : Réserver un échange de 20 min  
-Lien secondaire : Découvrir les solutions  
-Réassurance : Échange offert · Sans engagement
+- CTA principal : Réserver un échange de 20 min (modale iClosed, lien direct conservé)
+- CTA secondaire : Découvrir la méthode (`#methode`)
+- Réassurance : Échange de 20 min · Sans engagement · Suivi chaque semaine
+- Canaux : LinkedIn · Cold call · Warm call · Relances
 
-Schéma : LinkedIn, appels et relances → Matrix, ciblage et qualification → rendez-vous dans votre agenda.  
-Preuve contextualisée : Cas Riseup Consulting, 64 RDV en 30 jours et 13 000 € signés le premier mois.
+Schéma animé : LinkedIn, appels à froid, rappels des leads entrants et relances alimentent Matrix (ciblage, messages, cadence, qualification), qui produit des rendez-vous qualifiés dans l'agenda. Sous le schéma : cas client réel Riseup Consulting, +64 RDV en 30 jours et 13 000 € signés le 1er mois.
 
-Bande de logos : Riseup Consulting, France IA, LandQuire, Wattlift, Grind Agency, Inskip.
+Sous le hero : bande de logos (Riseup Consulting, France IA, Wattlift, LandQuire, Grind Agency, Inskip, Nexum, Helvo, Life & Dream) puis 4 chiffres clés (+412 000 € de CA généré, +293 RDV qualifiés, 27 entreprises, 67 % de meilleur taux de réponse).
 
-## 2. Solutions
+## 2. Solutions (`#solutions`)
 # Je prends en charge votre prospection.
-Vous validez votre offre et votre cible. Je m’occupe des actions qui ouvrent des conversations avec les bons décideurs.
+Vous validez votre offre et votre cible. Je m'occupe de tout ce qui ouvre des conversations avec les bons décideurs, jusqu'au rendez-vous dans votre agenda.
 
-**Une cible bien définie**  
-Je construis ou vérifie votre base de prospects pour identifier les entreprises et les interlocuteurs pertinents.
+**01 · Ciblage des décideurs** : base construite ou revalidée, secteur, taille, fonction, zone géographique. Bénéfice : chaque action vise la bonne personne.
+**02 · Prospection LinkedIn et téléphonique** : séquences LinkedIn, cold call, messages vocaux selon le canal adapté. Bénéfice : des conversations, pas des clics.
+**03 · Rappels et relances** : rappel rapide des leads entrants, relances des échanges ouverts, qualification au téléphone. Bénéfice : plus d'opportunité oubliée.
+**04 · Qualification et prise de rendez-vous** : besoin, budget, calendrier vérifiés, rendez-vous posé, confirmé et rappelé. Bénéfice : un agenda rempli de RDV qualifiés.
 
-**Des conversations engagées**  
-Je combine messages LinkedIn, appels à froid et rappels des demandes entrantes selon votre marché.
+CTA : Parler de ma prospection.
 
-**Des rendez-vous qualifiés**  
-Je réponds, je relance et je vérifie le besoin, le budget et le calendrier avant de fixer un échange avec vous.
-
-Bouton : Parler de ma prospection
-
-## 3. Résultats
+## 3. Résultats (`#resultats`)
 # Des résultats sur des cibles réelles.
-Chaque mission répond à un contexte différent. Voici trois exemples documentés.
+Trois missions, trois contextes différents. Pour chacune : la cible, la prestation réalisée et le résultat documenté.
 
-**Riseup Consulting · 64 RDV**  
-Pour les fondateurs d’un cabinet de consulting B2B en 30 jours. 13 000 € signés le premier mois.
+- **Riseup Consulting · Multicanal** : dirigeants et fondateurs B2B. +64 RDV qualifiés en 30 jours, 13 000 € signés le 1er mois, 67 % de réponse. Capture consultable.
+- **France IA · Warm call** : dirigeants et professionnels ayant demandé une démo. 162 RDV posés, 19 ventes, 32 350 € de CA client au 23/11/2026, record de 17 RDV sur une journée.
+- **Wattlift · Cold call** : installateurs photovoltaïque et rénovation énergétique. Environ 670 appels, 10 RDV de dirigeants le 1er mois, mission renouvelée.
 
-**France IA · 162 RDV**  
-Demandes de démo rappelées et qualifiées. 19 ventes et 32 350 € de CA client au 23 novembre 2026.
+Mention : résultats individuels, variables selon la mission, non représentatifs d'une moyenne. Lien vers l'avertissement résultats.
+CTA : Évaluer mon projet.
 
-**Wattlift · 10 RDV**  
-Avec des dirigeants du secteur de la rénovation énergétique le premier mois. La mission a été renouvelée.
-
-Résultats individuels, variables selon la mission. Voir l’avertissement sur les résultats.  
-Bouton : Évaluer mon projet
-
-## 4. Méthode et réassurance
+## 4. Méthode (`#methode`)
 # Un démarrage simple, un suivi régulier.
-**On cadre ensemble**  
-Nous définissons votre cible, votre offre et l’objectif de rendez-vous du mois de test.
+1. **On cadre ensemble** : cible, offre, canal et objectif de RDV du mois de test.
+2. **Je prépare et je lance** : base, messages, scripts, campagnes et appels.
+3. **Je qualifie et je planifie** : réponses, relances, vérification besoin, budget et calendrier, rendez-vous dans l'agenda.
+4. **Suivi et bilan** : point chaque semaine, bilan en fin de mois.
 
-**Je lance la prospection**  
-Je prépare la base et les messages, puis je pilote les appels, les réponses et les relances.
+**Mois de test** : 1 mois sans engagement, objectif de RDV fixé ensemble.
+**Garantie résultat** : si l'objectif convenu n'est pas atteint à la fin du mois, je continue sans frais jusqu'à l'atteindre. La base créée reste au client. Le cadre exact figure dans la proposition et les conditions générales.
+**Puis on scale** : plus de campagnes, plus d'appels, équipe de callers formée si besoin.
+CTA : Réserver un échange de 20 min.
 
-**On fait le point**  
-Vous recevez un suivi chaque semaine et un bilan en fin de mois pour décider de la suite.
-
-**Un mois de test sans engagement**  
-Si l’objectif de RDV convenu n’est pas atteint, je continue sans frais jusqu’à l’atteindre. Vous gardez la base créée. Le cadre est précisé dans la proposition et les conditions générales.
-
-Bouton : Réserver un échange
-
-## 5. Relation
+## 5. Eya (`#eya`)
 # Je suis Eya, fondatrice de Matrix.
-Je travaille directement avec vous sur votre prospection. J’aime comprendre votre activité, échanger sur les retours du terrain et rester disponible à chaque étape.
+Travail direct avec le client, compréhension de l'activité, disponibilité, suivi hebdomadaire, peu d'accompagnements en parallèle. Badge TOP 20 Favikon Belgium (Sales). Bande de photos terrain. CTA : Échanger avec Eya.
 
-Matrix s’adresse aux PME et agences B2B établies qui ont déjà une offre validée et souhaitent déléguer leur prospection.
+## 6. FAQ (`#faq`)
+- À qui s'adresse Matrix ?
+- Comment se déroule le démarrage ?
+- Que dois-je gérer de mon côté ?
+- Comment fonctionne le mois de test ?
 
-Bouton : Échanger avec Eya
+## 7. Réservation finale (`#reserver`)
+# Parlons de votre prospection.
+Ce que le prospect obtient pendant les 20 minutes : lecture de l'offre et de la cible, canal adapté, objectif de RDV réaliste, réponse franche. CTA : Choisir mon créneau.
 
-## 6. FAQ
-**À qui s’adresse Matrix ?**  
-Aux PME et agences B2B établies, autour de 1 à 2 M€ de chiffre d’affaires ou plus, qui disposent d’une offre validée et peuvent prendre les rendez-vous obtenus.
-
-**Que dois-je faire pendant la mission ?**  
-Vous validez l’offre et la cible, puis votre équipe prend les rendez-vous qualifiés. Je gère la prospection et vous partage un suivi hebdomadaire.
-
-**Comment est défini l’objectif du mois de test ?**  
-Nous fixons ensemble un objectif de rendez-vous adapté à votre marché. Les modalités de la garantie résultat figurent dans la proposition et les conditions générales.
-
-## 7. Réservation
-# Parlons de votre développement commercial.
-En 20 minutes, nous regardons votre offre, votre cible et le canal qui peut convenir à votre marché.
-
-Bouton : Choisir mon créneau  
-Échange offert · Sans engagement
-
-## Direction artistique et interaction
-Fond sombre et accent violet Matrix, titres Sora et texte Inter. Schéma lisible, logos locaux, portrait de la fondatrice. Navigation fixe, bouton de réservation dans le header et appels à l’action après les sections clés. Un bouton flottant prend le relais au défilement. Les boutons ouvrent la session stratégique iClosed. Animations discrètes, respect du mouvement réduit, mise en page adaptée au mobile.
+## CTA et liens
+Tous les CTA de réservation pointent vers `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`. Le lien reste direct (fonctionnel sans JavaScript) et ouvre la modale iClosed avec JavaScript. Le CTA flottant apparaît après le hero, sur mobile et sur bureau, et disparaît sur la section réservation.
 
 ## Sources et points de contrôle
-Guide de reprise V4, pages 4, 15–17, 22–26 et 30, et archive matrix-site-v4.zip. Les chiffres sont repris du référentiel fourni et restent des résultats individuels. Vérifier les autorisations des logos et les modalités de la garantie avant publication. Le guide signale une ancienne mention de 45 jours dans les conditions générales, à faire valider par Eya avant modification.
+Guide de reprise V4, chapitre 08 pour les seuls chiffres autorisés, et archive matrix-site-v4.zip. Aucun chiffre, client ou témoignage inventé. Vérifier les autorisations des logos et les modalités de la garantie avant publication. La mention historique de 45 jours dans les conditions générales a été remplacée par la formulation du mois de test : ce passage reste à valider par Eya.
