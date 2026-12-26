@@ -89,11 +89,11 @@
 
   // Sticky CTA mobile : visible après le hero, masqué sur la section réservation
   var sticky = document.getElementById("sticky-cta");
-  var hero = document.querySelector(".hero");
+  var hero = document.querySelector(".v5-hero, .hero");
   var booking = document.getElementById("reserver");
   var pastHero = false, onBooking = false;
   function refresh() { sticky.classList.toggle("visible", pastHero && !onBooking); }
-  if ("IntersectionObserver" in window) {
+  if (hero && booking && "IntersectionObserver" in window) {
     new IntersectionObserver(function (e) { pastHero = !e[0].isIntersecting; refresh(); }, { threshold: 0 }).observe(hero);
     new IntersectionObserver(function (e) { onBooking = e[0].isIntersecting; refresh(); }, { threshold: 0 }).observe(booking);
   }
