@@ -4,6 +4,35 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### Refonte V5 : nouvelle direction artistique et parcours de conversion
+- Nouveau hero en deux colonnes : promesse, CTA « Réserver une session stratégique », CTA secondaire « Découvrir la méthode » et schéma animé du système Matrix (canaux → Matrix → RDV qualifiés).
+- Lien de réservation unique partout (href, modale, iframe, sticky CTA) : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
+- Preuves : bloc « En direct » restructuré (barres, entonnoir, jauges), 4 études de cas dépliables (contexte, problème, mise en place, résultats documentés), 3 preuves complémentaires, témoignages et captures.
+- Expertises : 6 cartes avec problème, mise en place, fonctionnement concret et bénéfice.
+- Méthode : chaîne animée actions → conversations → qualification → RDV, puis 4 étapes, mois de test et garantie résultat.
+- Nouvelles sections « Pourquoi Matrix » (3 douleurs + 4 différences, schéma animé) et « À propos » enrichie (parcours, badges, KPI, bande de photos).
+- Cibles, « Pour qui », FAQ (7 questions dont la session stratégique) et conversion finale retravaillées.
+- Technique : tokens CSS conservés et complétés, scrollspy sur la navigation, sticky CTA mobile uniquement, animations en transform/opacity, `prefers-reduced-motion` respecté, images locales compatibles CSP.
+- CGV : la mention « 45 jours » est remplacée par le mois de test.
+- `docs/design-system.md` mis à jour.
+
+### Refonte alignée sur le deck « Matrix Presentation References » (nov. 2026)
+- Vouvoiement, cible PME B2B établies (1 à 2 M€ de CA et plus), fin de l'offre 45 jours / 2 400 €.
+- Chiffres du deck : +412 000 € générés, +293 RDV qualifiés, 27 entreprises, 67 % de réponse, TOP 20 Favikon.
+- Bande de logos clients défilante (logos extraits du deck), section « Cibles » par client.
+- Riseup : 64 RDV reliés aux 13 000 € signés ; France IA : entonnoir 15+ RDV/jour → 162 RDV → 19 ventes → 32 350 € ; Wattlift : 50 appels/jour, 10 RDV le 1er mois, mission renouvelée.
+- Section « Derrière la machine, il y a une humaine » juste après le hero : photo, relation client (rencontres, café, Bruxelles ↔ Paris, sans promesse de déplacement), bande de photos terrain qui défile.
+- Canaux, services A à Z, stack, méthode en 4 étapes, mois de test + garantie résultat, section fondatrice avec photos terrain, CTA en 3 étapes.
+
+### Refonte « chiffres + schémas » (oct. 2026)
+- **Positionnement** : machine à RDV multicanale (LinkedIn, cold call, warm call, SDR et BDR externalisés), cible PME, TPE et agences B2B.
+- **Hero** centré avec chiffre géant, chips des canaux et 4 stats sans cadre (dont +71 RDV posés en octobre 2026).
+- **Schémas** : courbe « sans système / avec Matrix™ », tableau réflexe → phase, schéma canaux → machine → agenda, flux des 3 phases, frise 45 jours proportionnelle.
+- **Nouvelle section Offres** (6 cartes, un KPI par offre).
+- **Bloc « En direct · octobre 2026 »** : RDV par jour (barres), entonnoir RDV → ventes → CA, taux de réponse LinkedIn, cold call. Aucun nom de client.
+- **Cas clients** : chiffre surligné géant par carte, mini-entonnoirs.
+- Textes secondaires réduits visuellement (plus petits, plus discrets), contenus conservés.
+
 ### Modifié
 - **CTA** : suppression des CTA redondants (bande mi-page + bouton final dupliqué). Libellés unifiés autour de « éligibilité ».
 - **Navbar** : responsive avec menu hamburger sous 900px, hiérarchie renforcée (marque et espacements), CTA masqué en mobile au profit du menu et du sticky.
