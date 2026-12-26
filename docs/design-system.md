@@ -44,11 +44,15 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 | Flux en étapes | `.flow` | 4 étapes reliées (desktop) |
 | Cartes cibles | `.icp-card` | Logo + canal + cible + KPI |
 | FAQ | `.faq details` | Objections traitées |
-| Sticky CTA | `.sticky-cta` | Mobile uniquement (sous 900 px), masqué sur `#reserver` |
+| CTA flottant | `.sticky-cta` | Après le hero : barre en bas sur mobile, pastille en bas à droite sur bureau. Masqué sur `#reserver` |
+| Grille solutions | `.offer-grid.offer-grid-4` | 4 cartes en 2 colonnes |
+| Grille résultats | `.case-grid.case-grid-3` | 3 cartes études de cas (cible, prestation, résultat via `.case-dl`) |
+| Ligne CTA | `.section-cta` | Bouton + phrase de réassurance après une section |
 
 ## Règles
 
-- **Un seul CTA primaire** par écran, libellé « Réserver une session stratégique ».
+- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
+- **Page compacte** : Hero, Solutions (`#solutions`), Résultats (`#resultats`), Méthode (`#methode`), Eya (`#eya`), FAQ (`#faq`), Réservation (`#reserver`).
 - **Zéro emoji** dans la copy, zéro tiret cadratin, vouvoiement.
 - **Lien iClosed unique** : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
 - **Animations** : `transform` / `opacity` uniquement, coupées par `prefers-reduced-motion`.
