@@ -4,6 +4,12 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V6 : direction visuelle verre liquide (Apple / Telegram dark)
+- Nouveau fond bleu-noir unique (#05060e), un seul halo violet doux et un grain fin sur la page et les cartes. Suppression de la grille, des dégradés empilés et des bulles animées.
+- Cartes, en-tête, FAQ, réservation, CTA flottant et bandeau cookies en verre translucide : flou, bordure blanche fine, reflet haut.
+- Typographie resserrée et équilibrée, titre du hero sur 3 lignes, chiffres clés en ligne de métriques, logos gris qui prennent couleur au survol, FAQ en un seul groupe.
+- Thème `#05060e`, feuille de style `?v=15`.
+
 ### Finalisation V5 : parcours compact, CTA omniprésents et preuve humaine
 - Page resserrée autour de 7 sections : Hero, Solutions, Résultats, Méthode, Eya, FAQ, Réservation finale. Suppression des sections longues (Pourquoi Matrix, Cibles, Pour qui, preuves secondaires).
 - Hero : titre « Je remplis votre agenda de rendez-vous B2B. Vous, vous signez. », CTA « Réserver un échange de 20 min », CTA secondaire « Découvrir la méthode », schéma animé du système Matrix et preuve Riseup contextualisée.
