@@ -1,5 +1,12 @@
 # Changelog
 
+## [V5 · parcours compact]
+
+- Hero centré sur les rendez-vous B2B et schéma de prospection.
+- Solutions, trois cas contextualisés, méthode, relation avec Eya et FAQ resserrés.
+- CTA récurrents et réservation via la session stratégique iClosed.
+- Textes et parcours documentés dans docs/parcours-et-textes-v5.md.
+
 Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
