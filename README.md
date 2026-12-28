@@ -15,7 +15,7 @@ Site statique, sans framework, sans dépendance, sans étape de construction.
 ├── assets/
 │   ├── css/site.css      # Styles de l'accueil
 │   ├── css/legal.css     # Styles des pages légales et de la 404
-│   ├── js/site.js        # Réservation, menu, cookies, dossiers, bouton fixe
+│   ├── js/site.js        # Réservation, menu, cookies, détail des cas, bouton fixe
 │   ├── fonts/            # Archivo variable (licence OFL)
 │   └── img/              # Images WebP ; v10/ pour la page actuelle, logos/ pour les clients
 ├── tools/                # Outils locaux, jamais déployés
@@ -36,7 +36,7 @@ Site statique, sans framework, sans dépendance, sans étape de construction.
 
 Après une modification de `site.css`, `legal.css` ou `site.js`, augmenter `?v=` dans les pages qui les chargent. Une image remplacée change de nom.
 
-Les règles visuelles et rédactionnelles sont dans [`docs/design-system.md`](docs/design-system.md), les décisions dans [`docs/refonte-v10-synthese.md`](docs/refonte-v10-synthese.md).
+Les règles visuelles et rédactionnelles sont dans [`docs/design-system.md`](docs/design-system.md), les décisions dans [`docs/refonte-v11-synthese.md`](docs/refonte-v11-synthese.md).
 
 ## Vérifier en local
 
@@ -52,7 +52,7 @@ Le serveur applique les en-têtes de `vercel.json`. Les contrôles demandent Pla
 
 ## KPI autorisés dans la copy
 
-Source de référence : le deck « Matrix Presentation References » + le suivi « Mes clients ». Ne rien inventer.
+Source de référence : le deck « Matrix Presentation References » + le suivi « Mes clients ». Ne rien inventer. La page n'affiche que les chiffres rattachés à un client et à une période ; les cumuls ci-dessous ne sont donc pas affichés.
 
 - Global : 412 000 € de CA généré · 293 rendez-vous obtenus · 27 entreprises et dirigeants accompagnés (cumuls au 23/11/2026) · 67 % meilleur taux de réponse · TOP 20 Favikon Belgium (Sales).
 - Riseup Consulting : 64 rendez-vous réservés en 30 jours · 13 000 € générés le 1er mois · 67 % (record, jamais une moyenne).

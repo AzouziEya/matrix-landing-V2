@@ -81,6 +81,11 @@ function verifier(nom, ok, detail) {
     verifier('ancres valides', !r.ancres.length, r.ancres.join());
     verifier('un seul h1, images décrites et dimensionnées', r.h1 === 1 && !r.alt && !r.dims);
     verifier('un seul lien iClosed', r.agendas.length === 1 && r.agendas[0] === AGENDA, r.cta + ' boutons');
+    const ordre = await p.evaluate(() => [...document.querySelectorAll('main > section')].map((s) => s.id).join(' '));
+    verifier('ordre des sections', ordre === 'accueil confiance eya solutions suivi resultats reserver', ordre);
+    verifier('anciennes ancres conservées', await p.evaluate(() => ['methode', 'faq', 'dossier-riseup', 'dossier-france-ia', 'dossier-wattlift', 'cookies'].every((i) => document.getElementById(i))));
+    const texte = await p.evaluate(() => document.body.textContent);
+    verifier('aucune mention interdite', !/45 jours|garantie de résultat|signés|67 %|412|propulsez|révolutionnaire/i.test(texte));
     for (const u of r.internes) verifier('lien ' + u, (await p.request.get(BASE + u)).status() === 200);
   }
 
@@ -105,6 +110,7 @@ function verifier(nom, ok, detail) {
     verifier(nom + ' : chaque bouton ouvre, ferme et rend le focus', bons === n, bons + '/' + n);
     verifier(nom + ' : réouverture sans rechargement', p.appels.length === 1, p.appels.length + ' appel');
     await p.locator('main .js-book').first().click();
+    await p.waitForTimeout(400); // fin de l'animation d'ouverture
     const m = await p.evaluate(() => { const b = document.getElementById('resa').getBoundingClientRect(); const f = document.querySelector('#resa .fermer').getBoundingClientRect(); const s = document.querySelector('.resa-secours a').getBoundingClientRect(); return { l: b.width, h: b.height, croix: f.right <= innerWidth && f.top >= 0 && f.height >= 44, secours: s.bottom <= innerHeight && s.height >= 24, zone: document.getElementById('resa-cadre').clientHeight }; });
     verifier(nom + ' : fermeture et lien de secours visibles', m.croix && m.secours, m.l + ' × ' + m.h + ', zone de ' + m.zone + ' px');
     if (nom === 'ordinateur') {
@@ -118,7 +124,7 @@ function verifier(nom, ok, detail) {
       verifier('clic sur le fond : ferme', !(await p.evaluate(() => document.getElementById('resa').open)));
     } else {
       await p.keyboard.press('Escape');
-      await p.evaluate(() => document.querySelector('.p-canaux').scrollIntoView({ behavior: 'instant' }));
+      await p.evaluate(() => document.querySelector('.eya-texte').scrollIntoView({ behavior: 'instant' }));
       await p.waitForTimeout(200);
       verifier('mobile : bouton fixe visible après le hero', await p.locator('#barre-cta').isVisible());
       await p.locator('#barre-cta a').click();
@@ -129,7 +135,7 @@ function verifier(nom, ok, detail) {
       await p.waitForTimeout(200);
       verifier('mobile : bouton fixe masqué devant la réservation', !(await p.locator('#barre-cta').isVisible()));
       await p.locator('#menu-btn').click();
-      await p.locator('#menu nav a').nth(1).click();
+      await p.locator('#menu nav a').nth(2).click();
       await p.waitForTimeout(2000);
       const haut = await p.evaluate(() => [document.getElementById('menu').open, Math.round(document.getElementById('resultats').getBoundingClientRect().top)]);
       verifier('mobile : le menu mène à la section', !haut[0] && Math.abs(haut[1]) < 120, haut.join());
@@ -172,10 +178,20 @@ function verifier(nom, ok, detail) {
     })(),
     (async () => {
       const p = await page({ viewport: { width: 1440, height: 900 } });
-      await p.goto(BASE); await p.locator('.preuve').click(); await p.waitForTimeout(900);
-      verifier('fiche Riseup : ouvre le dossier', await p.evaluate(() => document.querySelector('#dossier-riseup .dossier').open));
-      await p.locator('#dossier-wattlift summary').click();
-      verifier('un seul dossier ouvert à la fois', await p.evaluate(() => document.querySelectorAll('.dossier[open]').length === 1));
+      await p.goto(BASE); await p.locator('.preuve').click(); await p.waitForTimeout(1500);
+      verifier('preuve du hero : mène au cas Riseup', await p.evaluate(() => Math.abs(document.getElementById('dossier-riseup').getBoundingClientRect().top) < 200));
+      for (const id of ['detail-riseup', 'detail-france-ia', 'detail-wattlift']) {
+        const bouton = p.locator('[data-cas="' + id + '"]');
+        await bouton.click();
+        const ouvert = await p.evaluate((i) => document.getElementById(i).open && document.activeElement.id === 'titre-' + i, id);
+        await p.keyboard.press('Escape');
+        verifier(id + ' : ouvre, ferme et rend le focus', ouvert && await bouton.evaluate((e) => document.activeElement === e && !document.querySelector('dialog[open]')));
+      }
+      await p.locator('[data-cas="detail-riseup"]').click();
+      await p.locator('#detail-riseup .js-book').click();
+      verifier('détail d’un cas : ouvre la réservation', await p.evaluate(() => document.getElementById('resa').open && !document.getElementById('detail-riseup').open));
+      await p.keyboard.press('Escape');
+      verifier('détail d’un cas : focus rendu après réservation', await p.evaluate(() => document.activeElement.dataset.cas === 'detail-riseup'));
     })(),
     (async () => {
       const p = await page({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });

@@ -4,6 +4,15 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V11 : page plus courte, plus humaine
+- Structure en huit blocs : accueil, confiance, Eya, trois étapes, quatre raisons, trois cas, réservation, pied de page. FAQ et méthode en quatre étapes retirées ; les ancres `#methode` et `#faq` restent valides.
+- Eya au premier plan : grand portrait dans le hero, photo de rencontre en pleine hauteur, portrait dans la section finale et dans la fenêtre de réservation.
+- Résultats clés avec client et période sous les logos. Les cumuls (412 000 €, 293, 27) et le taux de 67 % ne sont plus affichés, faute de pièce ou de période.
+- Détail de chaque cas dans une fenêtre : la page ne s'allonge plus à l'ouverture.
+- Fenêtre de réservation aux couleurs de Matrix.
+- Corrections : une image absente n'est plus mise en cache un an, toucher le vide ne ferme plus le menu mobile, le serveur local respecte `.vercelignore`.
+- Logo Helvo retiré : aucune mission décrite dans les documents.
+
 ### V10 : refonte intégrale
 - Nouvelle page d'accueil : hero avec preuve client, bande de confiance, quatre solutions illustrées, trois cas dépliables, méthode, Eya, questions, réservation.
 - Nouvelle direction artistique « un trait, un point », police Archivo hébergée sur le site, plus aucun appel à Google Fonts.

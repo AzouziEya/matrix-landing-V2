@@ -42,12 +42,12 @@
     majBarre();
   }
   function auFermer() {
-    if (!menu.open && !resa.open) racine.classList.remove('verrou');
+    if (!document.querySelector('dialog[open]')) racine.classList.remove('verrou');
     majBarre();
   }
-  [menu, resa].forEach(function (fenetre) {
+  document.querySelectorAll('dialog').forEach(function (fenetre) {
     fenetre.addEventListener('click', function (e) {
-      if (e.target === fenetre || e.target.closest('[data-ferme]')) fenetre.close();
+      if (e.target === fenetre && fenetre !== menu || e.target.closest('[data-ferme]')) fenetre.close();
     });
     fenetre.addEventListener('close', auFermer);
   });
@@ -60,6 +60,19 @@
       racine.classList.remove('verrou');
       menu.close();
     }
+  });
+
+  /* Détail des cas clients : le navigateur rend le focus au bouton d'origine */
+  var boutonCas = null;
+  document.querySelectorAll('[data-cas]').forEach(function (bouton) {
+    bouton.hidden = !dialogues;
+    bouton.addEventListener('click', function () {
+      boutonCas = bouton;
+      var fenetre = $(bouton.dataset.cas);
+      ouvrir(fenetre);
+      fenetre.querySelector('h2').focus();
+      fenetre.querySelector('.cas-corps').scrollTop = 0;
+    });
   });
 
   /* Réservation : l'agenda n'est demandé à iClosed qu'à l'ouverture --- */
@@ -127,7 +140,9 @@
     var lien = e.target.closest('.js-book');
     if (!lien || !dialogues || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
     e.preventDefault();
-    origineClic = menu.contains(lien) ? $('menu-btn') : lien;
+    var cas = lien.closest('.cas-fenetre');
+    origineClic = menu.contains(lien) ? $('menu-btn') : cas ? boutonCas : lien;
+    if (cas) cas.close();
     if (menu.open) menu.close();
     ouvrir(resa);
     titre.focus();
@@ -146,25 +161,12 @@
     origineClic.focus({ preventScroll: true });
   });
 
-  /* Études de cas : une ancre ouvre le dossier correspondant ---------- */
-  function ouvrirDossier() {
-    var cible = /^#dossier-/.test(location.hash) && $(location.hash.slice(1));
-    var dossier = cible && cible.querySelector('.dossier');
-    if (dossier) dossier.open = true;
-  }
-  document.addEventListener('click', function (e) {
-    var lien = e.target.closest('a[href^="#dossier-"]');
-    if (lien && lien.getAttribute('href') === location.hash) ouvrirDossier();
-  });
-  window.addEventListener('hashchange', ouvrirDossier);
-  ouvrirDossier();
-
   /* Un seul bouton plein à l'écran ------------------------------------ */
   var visibles = new Set();
   var heroPasse = false;
   function majBarre() {
-    var gene = visibles.size > 0 || !heroPasse || menu.open || resa.open || !cookies.hidden;
-    barre.hidden = gene;
+    var gene = visibles.size > 0 || !heroPasse || document.querySelector('dialog[open]') || !cookies.hidden;
+    barre.hidden = Boolean(gene);
     nav.classList.toggle('discret', visibles.size > 0 || !barre.hidden && getComputedStyle(barre).display !== 'none');
   }
   if ('IntersectionObserver' in window) {
@@ -186,7 +188,7 @@
           x.target.classList.add('vu');
           dessins.unobserve(x.target);
         });
-      }, { threshold: .35 });
+      }, { threshold: .25 });
       document.querySelectorAll('.dessin').forEach(function (x) { dessins.observe(x); });
     }
   }

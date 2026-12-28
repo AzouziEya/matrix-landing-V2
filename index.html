@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/img/favicon-512.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/archivo-var.woff2" crossorigin>
-  <link rel="preload" as="image" href="/assets/img/v10/eya-portrait.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/v10/eya-portrait-hd.webp" fetchpriority="high">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Matrix™">
   <meta property="og:locale" content="fr_BE">
@@ -52,8 +52,8 @@
     "sameAs": ["https://www.linkedin.com/in/dpagency-be/"]
   }
   </script>
-  <link rel="stylesheet" href="/assets/css/site.css?v=10">
-  <script src="/assets/js/site.js?v=10" defer></script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=11">
+  <script src="/assets/js/site.js?v=11" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -75,10 +75,9 @@
       <span>Matrix<sup>™</sup></span>
     </a>
     <nav class="nav-liens" aria-label="Navigation principale">
+      <a href="#eya">Qui nous sommes</a>
       <a href="#solutions">Solutions</a>
       <a href="#resultats">Résultats</a>
-      <a href="#methode">Méthode</a>
-      <a href="#eya">Eya</a>
     </nav>
     <a class="btn btn-nav js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange</a>
     <button class="menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-label="Ouvrir le menu"><span></span><span></span></button>
@@ -87,327 +86,219 @@
 
 <main id="contenu" tabindex="-1">
 
-  <!-- Hero -->
+  <!-- 1. Hero -->
   <section class="hero noir" id="accueil" aria-labelledby="titre-hero">
     <div class="cadre hero-in">
       <div class="hero-texte">
-        <p class="hero-metier">Prospection commerciale B2B externalisée</p>
-        <h1 id="titre-hero">Des rendez-vous B2B qualifiés pour votre équipe commerciale.</h1>
-        <p class="chapeau">Matrix prend en charge la prospection des PME et agences B2B. Eya Azouzi cible vos décideurs, les contacte sur LinkedIn et par téléphone, puis pose les rendez-vous dans votre agenda.</p>
+        <p class="hero-metier">Prospection B2B pour PME et agences</p>
+        <h1 id="titre-hero">Des <span class="nb">rendez-vous</span> B2B qualifiés pour votre équipe commerciale.</h1>
+        <p class="chapeau">Je prends en charge votre prospection sur LinkedIn et par téléphone pour vous permettre de vous concentrer sur vos <span class="nb">rendez-vous</span> et vos ventes.</p>
         <div class="hero-actions">
-          <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
+          <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Réserver un échange de 20 min</span></a>
           <a class="lien" href="#resultats">Voir les résultats clients</a>
         </div>
         <p class="rassure">Échange offert · Sans engagement</p>
       </div>
-      <div class="scene" id="scene">
+      <div class="scene">
         <img class="scene-m" src="/assets/img/v10/monogramme-metal.webp" alt="" width="1200" height="985" fetchpriority="high">
         <img class="scene-point" src="/assets/img/v10/point-metal.webp" alt="" width="274" height="265">
-        <img class="scene-eya" src="/assets/img/v10/eya-portrait.webp" alt="Eya Azouzi, souriante, bras croisés, en manteau noir" width="508" height="892" fetchpriority="high">
+        <img class="scene-eya" src="/assets/img/v10/eya-portrait-hd.webp" alt="Eya Azouzi, souriante, bras croisés, en manteau noir" width="495" height="887" fetchpriority="high">
         <a class="fiche preuve" href="#dossier-riseup">
-          <span class="preuve-client"><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="305" height="72"> <span>Cabinet de conseil</span></span>
-          <strong>64 rendez-vous réservés en 30 jours</strong>
-          <svg class="preuve-points" viewBox="0 0 288 72" width="288" height="72" aria-hidden="true">
-            <defs><pattern id="p-preuve" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="5" fill="#7030CA"/></pattern></defs>
-            <rect width="288" height="72" fill="url(#p-preuve)"/>
-          </svg>
-          <span class="preuve-ca">13 000 € générés le premier mois</span>
-          <span class="preuve-lien">Voir le cas Riseup <svg width="18" height="11" aria-hidden="true"><use href="#fleche"/></svg></span>
+          <img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="305" height="72">
+          <strong>64 <span class="nb">rendez-vous</span> réservés en 30 jours</strong>
+          <span class="preuve-source">Relevé Calendly au 12 septembre 2024</span>
         </a>
-        <p class="scene-nom">Eya Azouzi, fondatrice de Matrix</p>
+        <p class="scene-nom"><b>Eya Azouzi</b> Fondatrice de Matrix</p>
       </div>
     </div>
   </section>
 
-  <!-- Confiance -->
-  <section class="confiance noir" aria-labelledby="titre-confiance">
+  <!-- 2. Confiance -->
+  <section class="confiance noir" id="confiance" aria-labelledby="titre-confiance">
     <div class="cadre">
-      <h2 class="confiance-titre" id="titre-confiance">Ils ont travaillé avec Matrix</h2>
+      <h2 id="titre-confiance">Ils nous font confiance</h2>
       <ul class="logos" aria-label="Clients de Matrix">
-        <li><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="305" height="72"></li>
-        <li><img src="/assets/img/logos/franceia.webp" alt="France IA" width="278" height="72"></li>
-        <li><img src="/assets/img/logos/landquire.webp" alt="LandQuire" width="253" height="72"></li>
-        <li class="l-haut"><img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="74" height="72"></li>
-        <li><img src="/assets/img/logos/grind.webp" alt="Grind Agency" width="174" height="72"></li>
-        <li><img src="/assets/img/logos/inskip.webp" alt="Inskip" width="224" height="72"></li>
-        <li><img src="/assets/img/logos/nexum.webp" alt="Nexum Technologies" width="228" height="72"></li>
-        <li><img src="/assets/img/logos/helvo.webp" alt="Helvo" width="358" height="96"></li>
-        <li class="l-haut"><img src="/assets/img/logos/lifedream.webp" alt="Life &amp; Dream" width="56" height="72"></li>
+        <li class="l-riseup"><img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="305" height="72"></li>
+        <li class="l-franceia"><img src="/assets/img/logos/franceia.webp" alt="France IA" width="278" height="72"></li>
+        <li class="l-wattlift"><img src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="74" height="72"></li>
+        <li class="l-landquire"><img src="/assets/img/logos/landquire.webp" alt="LandQuire" width="253" height="72"></li>
+        <li class="l-grind"><img src="/assets/img/logos/grind.webp" alt="Grind Agency" width="174" height="72"></li>
+        <li class="l-inskip"><img src="/assets/img/logos/inskip.webp" alt="Inskip" width="224" height="72"></li>
+        <li class="l-nexum"><img src="/assets/img/logos/nexum.webp" alt="Nexum Technologies" width="228" height="72"></li>
+        <li class="l-lifedream"><img src="/assets/img/logos/lifedream.webp" alt="Life &amp; Dream" width="56" height="72"></li>
       </ul>
-      <dl class="cumuls">
-        <div><dt>412 000 €</dt><dd>de chiffre d’affaires généré pour les clients</dd></div>
-        <div><dt>293</dt><dd>rendez-vous obtenus</dd></div>
-        <div><dt>27</dt><dd>entreprises et dirigeants accompagnés</dd></div>
-        <div class="cumuls-note"><dt class="vh">Source</dt><dd>Cumuls déclarés par Matrix au 23 novembre 2026. <a href="/legal/avertissement-resultats">À propos de ces résultats</a></dd></div>
-      </dl>
+      <ul class="cles">
+        <li><b><small>Plus de</small> 13 000 €</b><p>générés le premier mois.<br><span>Riseup Consulting, cabinet de conseil à Dubaï</span></p></li>
+        <li><b>32 350 €</b><p>de ventes en six semaines.<br><span>France IA, du 12 octobre au 23 novembre 2026</span></p></li>
+        <li><b>10 <span class="nb">rendez-vous</span></b><p>avec des dirigeants, le premier mois.<br><span>Wattlift, photovoltaïque et rénovation</span></p></li>
+      </ul>
+      <p class="note">Source : suivi de mission Matrix. <a href="/legal/avertissement-resultats">À propos de ces résultats</a></p>
     </div>
   </section>
 
-  <!-- Solutions -->
-  <section class="solutions blanc" id="solutions" aria-labelledby="titre-solutions">
-    <div class="cadre">
-      <header class="tete">
-        <h2 id="titre-solutions">De la base de prospects au rendez-vous dans votre agenda.</h2>
-        <p class="chapeau">Vous validez l’offre et la cible. Je m’occupe du reste, comme le ferait un commercial sédentaire (SDR) externalisé.</p>
-      </header>
-
-      <article class="planche p-ciblage">
-        <div class="planche-texte">
-          <h3>Une base construite pour votre offre</h3>
-          <p>Je crée votre base de prospects, ou je vérifie celle que vous avez déjà. Nous choisissons ensemble les secteurs, la taille des entreprises et la fonction des personnes à joindre.</p>
-        </div>
-        <figure class="registre dessin">
-          <figcaption><b>Exemple</b> Tri d’une base, d’après la cible de la mission Wattlift</figcaption>
-          <table>
-            <thead><tr><th scope="col">Entreprise</th><th scope="col">Secteur</th><th scope="col">Taille</th><th scope="col">Contact</th></tr></thead>
-            <tbody>
-              <tr class="garde"><td><i class="masque m1"></i><span class="vh">Nom masqué, retenue</span></td><td>Photovoltaïque</td><td>Environ 3 M€</td><td>Dirigeant</td></tr>
-              <tr class="barre"><td><i class="masque m2"></i><span class="vh">Nom masqué, écartée</span></td><td>Négoce</td><td>Environ 3 M€</td><td>Hors secteur</td></tr>
-              <tr class="barre"><td><i class="masque m3"></i><span class="vh">Nom masqué, écartée</span></td><td>Rénovation</td><td>Trop petite</td><td>Dirigeant</td></tr>
-              <tr class="garde"><td><i class="masque m4"></i><span class="vh">Nom masqué, retenue</span></td><td>Rénovation</td><td>Environ 3 M€</td><td>Dirigeant</td></tr>
-              <tr class="barre"><td><i class="masque m1"></i><span class="vh">Nom masqué, écartée</span></td><td>Photovoltaïque</td><td>Grand groupe</td><td>Service achats</td></tr>
-              <tr class="barre"><td><i class="masque m3"></i><span class="vh">Nom masqué, écartée</span></td><td>Architecture</td><td>Trop petite</td><td>Hors secteur</td></tr>
-              <tr class="garde"><td><i class="masque m2"></i><span class="vh">Nom masqué, retenue</span></td><td>Photovoltaïque</td><td>Environ 3 M€</td><td>Dirigeant</td></tr>
-            </tbody>
-          </table>
-        </figure>
-      </article>
-
-      <article class="planche p-canaux">
-        <div class="planche-texte">
-          <h3>LinkedIn et téléphone, selon votre marché</h3>
-          <p>J’écris les messages et j’appelle moi-même vos décideurs. Si vous recevez déjà des leads entrants, je les rappelle et je les relance.</p>
-        </div>
-        <figure class="sequence dessin">
-          <ol>
-            <li class="s-lk"><span class="marque-t" aria-hidden="true"></span><h4>Message LinkedIn</h4><p>« Bonjour [Prénom], vous dirigez une entreprise de photovoltaïque. Comment trouvez-vous vos nouveaux chantiers aujourd’hui ? »</p></li>
-            <li class="s-appel"><span class="marque-t" aria-hidden="true"></span><h4>Appel</h4><p>« Je vous appelle à la suite de mon message. Est-ce un bon moment pour en parler ? »</p></li>
-            <li class="s-relance"><span class="marque-t" aria-hidden="true"></span><h4>Relance</h4><p>« Vous m’aviez proposé de vous rappeler cette semaine. Où en est votre réflexion ? »</p></li>
-            <li class="s-rdv"><span class="marque-t" aria-hidden="true"></span><h4>Rendez-vous</h4><p>Le décideur accepte d’échanger avec votre équipe.</p></li>
-          </ol>
-          <figcaption><b>Exemple</b> Un trait représente une prise de contact, un point violet un rendez-vous. Vos textes sont écrits pour votre marché.</figcaption>
-        </figure>
-      </article>
-
-      <article class="planche p-qualif">
-        <figure class="fiche fiche-rdv dessin">
-          <figcaption><b>Exemple</b> Fiche de rendez-vous transmise à votre équipe</figcaption>
-          <dl>
-            <div><dt>Entreprise</dt><dd>Dans la cible</dd></div>
-            <div><dt>Interlocuteur</dt><dd>Dirigeant</dd></div>
-            <div class="entoure"><dt>Besoin</dt><dd>Exprimé pendant l’appel
-              <svg class="trait-main" viewBox="0 0 260 64" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M34 12C90 1 200 2 238 18C268 34 226 58 132 60C52 62 2 48 8 30C14 14 74 5 150 7" /></svg></dd></div>
-            <div><dt>Créneau</dt><dd><i class="pt" aria-hidden="true"></i>Confirmé</dd></div>
-            <div><dt>À savoir</dt><dd>La question que le décideur veut aborder</dd></div>
-          </dl>
-        </figure>
-        <div class="planche-texte">
-          <h3>Qualification et prise de <span class="nb">rendez-vous</span>, selon vos critères</h3>
-          <p>Nous décidons ensemble de ce qu’est un bon rendez-vous : l’entreprise, l’interlocuteur, le besoin. Je pose l’échange dans votre agenda et je vous transmets le contexte de la conversation.</p>
-        </div>
-      </article>
-
-      <article class="planche p-suivi">
-        <div class="planche-texte">
-          <h3>Un point chaque semaine, un bilan chaque mois</h3>
-          <p>Vous savez ce qui a été fait et ce que les décideurs ont répondu. Nous ajustons le message ou la cible à partir de ces retours.</p>
-        </div>
-        <figure class="trame">
-          <figcaption><b>Exemple</b> Trame du point de la semaine</figcaption>
-          <dl>
-            <div><dt>Contacts</dt><dd>Messages envoyés, appels passés</dd></div>
-            <div><dt>Réponses</dt><dd>Intérêts, refus, rappels demandés</dd></div>
-            <div><dt>Rendez-vous</dt><dd>Posés, déplacés, annulés</dd></div>
-            <div><dt>Décision</dt><dd>Ce que nous changeons la semaine prochaine</dd></div>
-          </dl>
-        </figure>
-      </article>
-
-      <p class="suite"><a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a></p>
+  <!-- 3. Eya -->
+  <section class="eya blanc" id="eya" aria-labelledby="titre-eya">
+    <figure class="eya-photo">
+      <img src="/assets/img/v10/eya-rencontre.webp" alt="Eya Azouzi assise, souriante, en conversation" width="580" height="724" loading="lazy" decoding="async">
+      <figcaption>En <span class="nb">rendez-vous</span> client</figcaption>
+    </figure>
+    <div class="eya-texte">
+      <h2 id="titre-eya">Derrière Matrix, Eya&nbsp;Azouzi.</h2>
+      <p>Je fais de la prospection B2B depuis 3 ans.</p>
+      <p>J’écris les messages, j’appelle <span class="nb">moi-même</span> les décideurs que vous ciblez et je vous rends compte directement.</p>
+      <p>Je travaille entre Bruxelles et Paris, et j’aime rencontrer mes clients autour d’un café.</p>
     </div>
   </section>
 
-  <!-- Résultats -->
-  <section class="resultats noir" id="resultats" aria-labelledby="titre-resultats">
+  <!-- 4. Solutions -->
+  <section class="solutions metal" id="solutions" aria-labelledby="titre-solutions">
     <div class="cadre">
-      <header class="tete">
-        <h2 id="titre-resultats">Trois missions, avec leurs chiffres et leurs limites.</h2>
-        <p class="chapeau">Chaque dossier précise la cible, la période et la source. Les ventes sont indiquées quand elles sont connues.</p>
-      </header>
+      <h2 id="titre-solutions">Votre prospection, <span class="nb">de la cible</span> au <span class="nb">rendez-vous</span>.</h2>
+      <ol class="etapes dessin" id="methode">
+        <li>
+          <h3>Identifier les bons décideurs</h3>
+          <p>Je construis une liste d’entreprises et de contacts adaptés à votre offre.</p>
+          <figure class="fiche piece p-cible">
+            <figcaption><b>Fiche cible</b> Exemple</figcaption>
+            <dl>
+              <div><dt>Secteur</dt><dd>Photovoltaïque, rénovation</dd></div>
+              <div><dt>Taille</dt><dd>PME</dd></div>
+              <div><dt>Fonction</dt><dd>Dirigeant</dd></div>
+            </dl>
+            <ul aria-hidden="true">
+              <li><i class="m1"></i>Dirigeant</li>
+              <li class="barre"><i class="m2"></i>Hors secteur</li>
+              <li><i class="m3"></i>Dirigeante</li>
+              <li class="barre"><i class="m4"></i>Trop petite</li>
+            </ul>
+          </figure>
+        </li>
+        <li>
+          <h3>Engager les conversations</h3>
+          <p>Je contacte vos prospects sur LinkedIn et par téléphone, puis je réalise les relances.</p>
+          <figure class="piece p-echange">
+            <figcaption><b>Échange fictif</b> Exemple</figcaption>
+            <p class="de-eya"><span>Eya, sur LinkedIn</span>Bonjour, comment trouvez-vous vos nouveaux chantiers aujourd’hui ?</p>
+            <p class="de-lui"><span>Dirigeant</span>Surtout par recommandation. On cherche d’autres pistes.</p>
+            <p class="de-eya"><span>Eya</span>Puis-je vous appeler pour en parler ?</p>
+            <p class="de-lui"><span>Dirigeant</span>Oui, plutôt jeudi matin.</p>
+          </figure>
+        </li>
+        <li>
+          <h3>Qualifier et planifier</h3>
+          <p>Je vérifie l’intérêt et les critères définis ensemble avant de planifier les <span class="nb">rendez-vous</span> dans votre agenda.</p>
+          <figure class="fiche piece p-rdv">
+            <figcaption><b>Fiche de <span class="nb">rendez-vous</span></b> Exemple</figcaption>
+            <p class="rdv-quand"><i class="pt" aria-hidden="true"></i>Rendez-vous confirmé</p>
+            <dl>
+              <div><dt>Contact</dt><dd>Dirigeant, photovoltaïque</dd></div>
+              <div><dt>Besoin</dt><dd>Trouver de nouveaux chantiers</dd></div>
+              <div><dt>Critères</dt><dd>Secteur, taille et fonction vérifiés</dd></div>
+            </dl>
+          </figure>
+        </li>
+      </ol>
+      <div class="suite">
+        <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Parler de ma prospection</span></a>
+        <p class="note">Échange de 20 min avec Eya, offert et sans engagement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Pourquoi Matrix -->
+  <section class="suivi graphite" id="suivi" aria-labelledby="titre-suivi">
+    <div class="cadre suivi-in" id="faq">
+      <div class="suivi-tete">
+        <h2 id="titre-suivi">Une prospection suivie de près.</h2>
+        <h3>Une interlocutrice directe</h3>
+        <p>Vous échangez avec Eya pendant la mission.</p>
+      </div>
+      <figure class="suivi-photo">
+        <img src="/assets/img/v10/session-visio.webp" alt="Ordinateur portable ouvert sur une visioconférence, dans une salle de réunion" width="688" height="580" loading="lazy" decoding="async">
+        <figcaption>Une session de travail en visio</figcaption>
+      </figure>
+      <ul class="raisons">
+        <li><h3>Un ciblage adapté</h3><p>La prospection repose sur votre offre et les décideurs que vous souhaitez rencontrer.</p></li>
+        <li><h3>Un suivi régulier</h3><p>Vous suivez les actions réalisées et les résultats obtenus. Un point chaque semaine, un bilan en fin de mois.</p></li>
+        <li><h3>Un démarrage cadré</h3><p>Un objectif de <span class="nb">rendez-vous</span> est défini ensemble avant le lancement. La mission commence par un mois de test.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Résultats -->
+  <section class="resultats blanc" id="resultats" aria-labelledby="titre-resultats">
+    <div class="cadre">
+      <h2 id="titre-resultats">Ils nous ont fait confiance</h2>
 
       <article class="cas cas-riseup" id="dossier-riseup" aria-labelledby="cas-riseup">
-        <div class="cas-chiffres">
+        <div>
           <img class="cas-logo" src="/assets/img/logos/riseup.webp" alt="" width="305" height="72" loading="lazy">
-          <h3 id="cas-riseup"><span class="vh">Riseup Consulting : </span><b>64</b> rendez-vous réservés en 30 jours</h3>
-          <p class="cas-second">13 000 € générés le premier mois, pour un cabinet de conseil basé à Dubaï.</p>
+          <h3 id="cas-riseup"><span class="vh">Riseup Consulting : </span><b>64</b> <span class="nb">rendez-vous</span> réservés en 30 jours</h3>
+          <p class="cas-second">Plus de 13 000 € générés le premier mois.</p>
+          <dl class="infos">
+            <div><dt>Cible</dt><dd>Dirigeants et fondateurs B2B</dd></div>
+            <div><dt>Mission</dt><dd>Prospection multicanale</dd></div>
+            <div><dt>Période</dt><dd>30 jours, relevé de septembre 2024</dd></div>
+          </dl>
+          <button class="cas-ouvrir" type="button" data-cas="detail-riseup" hidden>Voir le détail<span class="vh"> du cas Riseup</span> <svg width="18" height="11" aria-hidden="true"><use href="#fleche"/></svg></button>
         </div>
         <figure class="fiche capture dessin">
           <div class="capture-img">
             <img src="/assets/img/v10/riseup-calendly.webp" alt="Tableau de bord Calendly : 64 événements créés, 45 terminés, 6 replanifiés, 14 annulés" width="756" height="302" loading="lazy" decoding="async">
             <svg class="trait-main" viewBox="0 0 120 70" aria-hidden="true"><path pathLength="1" d="M22 14C48 2 96 4 108 24C120 46 92 64 56 65C22 66 4 50 8 32C12 16 40 6 74 8"/></svg>
           </div>
-          <figcaption>Capture Calendly, vue des 365 derniers jours au 12 septembre 2024. Les rendez-vous terminés se concentrent en fin de période.</figcaption>
+          <figcaption>Relevé Calendly au 12 septembre 2024 : 64 <span class="nb">rendez-vous</span> créés, 45 terminés, 6 replanifiés, 14 annulés.</figcaption>
         </figure>
-        <details class="dossier" name="dossier">
-          <summary><span class="d-ouvrir">Voir le cas Riseup</span><span class="d-fermer">Refermer le cas Riseup</span></summary>
-          <dl>
-            <div><dt>Cible</dt><dd>Dirigeants et fondateurs d’entreprises B2B.</dd></div>
-            <div><dt>Mission</dt><dd>Prospection multicanale et prise de rendez-vous.</dd></div>
-            <div><dt>Période</dt><dd>30 jours, d’après le suivi de Matrix. La capture couvre une période plus large.</dd></div>
-            <div><dt>Taux de réponse</dt><dd>67 %, le meilleur taux documenté par Matrix.</dd></div>
-            <div><dt>Source</dt><dd>Capture Calendly ci-dessus. Chiffre d’affaires et taux de réponse : suivi interne de Matrix.</dd></div>
-            <div class="lire"><dt>Comment lire ces chiffres</dt><dd>Calendly affiche 64 événements créés, 45 terminés, 6 replanifiés et 14 annulés. Une réservation ne devient donc pas toujours un échange. Le taux de 67 % est un record et ne représente pas la moyenne des missions.</dd></div>
-          </dl>
-        </details>
       </article>
 
       <div class="cas-duo">
         <article class="cas" id="dossier-france-ia" aria-labelledby="cas-france-ia">
           <img class="cas-logo" src="/assets/img/logos/franceia.webp" alt="" width="278" height="72" loading="lazy">
-          <h3 id="cas-france-ia"><span class="vh">France IA : </span><b>162</b> rendez-vous posés en six semaines</h3>
-          <p class="cas-second">19 ventes et 32 350 € de chiffre d’affaires pour le client, à partir de ses demandes de démonstration.</p>
-          <figure class="releve dessin">
-            <svg viewBox="0 0 540 120" aria-hidden="true">
-              <defs>
-                <pattern id="p-rdv" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5.5" fill="#9560E6"/></pattern>
-                <pattern id="p-vente" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5.5" fill="#F1F2F3"/></pattern>
-              </defs>
-              <rect width="540" height="100" fill="url(#p-rdv)"/><rect y="100" width="160" height="20" fill="url(#p-rdv)"/><rect x="160" y="100" width="380" height="20" fill="url(#p-vente)"/>
-            </svg>
-            <figcaption>Schéma à l’échelle : un point représente un rendez-vous posé. En blanc, les 19 ventes.</figcaption>
-          </figure>
-          <details class="dossier" name="dossier">
-            <summary><span class="d-ouvrir">Voir le cas France IA</span><span class="d-fermer">Refermer le cas France IA</span></summary>
-            <dl>
-              <div><dt>Cible</dt><dd>Dirigeants et professionnels ayant demandé une démonstration.</dd></div>
-              <div><dt>Mission</dt><dd>Rappel des leads entrants, relances et prise de rendez-vous.</dd></div>
-              <div><dt>Période</dt><dd>Du 12 octobre au 23 novembre 2026.</dd></div>
-              <div><dt>Source</dt><dd>Suivi interne de Matrix.</dd></div>
-              <div class="lire"><dt>Comment lire ces chiffres</dt><dd>Ces personnes connaissaient déjà France IA. Un tel volume ne se compare pas à celui d’une prospection à froid. Le record est de 17 rendez-vous posés en une journée.</dd></div>
-            </dl>
-          </details>
+          <h3 id="cas-france-ia"><span class="vh">France IA : </span><b>162</b> <span class="nb">rendez-vous</span> posés, 19 ventes conclues</h3>
+          <dl class="infos">
+            <div><dt>Cible</dt><dd>Prospects ayant demandé une démo</dd></div>
+            <div><dt>Mission</dt><dd>Rappel des leads entrants</dd></div>
+            <div><dt>Période</dt><dd>Du 12 octobre au 23 novembre 2026</dd></div>
+          </dl>
+          <button class="cas-ouvrir" type="button" data-cas="detail-france-ia" hidden>Voir le détail<span class="vh"> du cas France IA</span> <svg width="18" height="11" aria-hidden="true"><use href="#fleche"/></svg></button>
         </article>
-
         <article class="cas" id="dossier-wattlift" aria-labelledby="cas-wattlift">
           <img class="cas-logo carre" src="/assets/img/logos/wattlift.webp" alt="" width="74" height="72" loading="lazy">
-          <h3 id="cas-wattlift"><span class="vh">Wattlift : </span><b>10</b> rendez-vous de dirigeants le premier mois</h3>
-          <p class="cas-second">Environ 670 appels dans le photovoltaïque et la rénovation. La mission a été renouvelée.</p>
-          <figure class="releve dessin">
-            <svg viewBox="0 0 536 120" aria-hidden="true">
-              <defs>
-                <pattern id="p-appel" width="8" height="12" patternUnits="userSpaceOnUse"><rect x="3" y="2" width="1.8" height="8" fill="#A7ADB4"/></pattern>
-                <pattern id="p-rdv2" width="8" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="3.6" fill="#9560E6"/></pattern>
-              </defs>
-              <rect width="536" height="108" fill="url(#p-appel)"/><rect y="108" width="456" height="12" fill="url(#p-appel)"/><rect x="456" y="108" width="80" height="12" fill="url(#p-rdv2)"/>
-            </svg>
-            <figcaption>Schéma à l’échelle : un trait représente un appel. En violet, les 10 rendez-vous obtenus.</figcaption>
-          </figure>
-          <details class="dossier" name="dossier">
-            <summary><span class="d-ouvrir">Voir le cas Wattlift</span><span class="d-fermer">Refermer le cas Wattlift</span></summary>
-            <dl>
-              <div><dt>Cible</dt><dd>Dirigeants d’entreprises de photovoltaïque et de rénovation, autour de 3 M€ de chiffre d’affaires.</dd></div>
-              <div><dt>Mission</dt><dd>Appels sortants, à raison de 50 par jour, et prise de rendez-vous.</dd></div>
-              <div><dt>Période</dt><dd>Premier mois de mission, 14 sessions d’appels.</dd></div>
-              <div><dt>Source</dt><dd>Suivi interne de Matrix.</dd></div>
-              <div class="lire"><dt>Comment lire ces chiffres</dt><dd>Il a fallu environ 670 appels pour obtenir 10 rendez-vous. Aucun chiffre de vente n’est publié pour cette mission.</dd></div>
-            </dl>
-          </details>
+          <h3 id="cas-wattlift"><span class="vh">Wattlift : </span><b>10</b> <span class="nb">rendez-vous</span> de dirigeants, mission renouvelée</h3>
+          <dl class="infos">
+            <div><dt>Cible</dt><dd>Dirigeants du photovoltaïque</dd></div>
+            <div><dt>Mission</dt><dd>Appels sortants</dd></div>
+            <div><dt>Période</dt><dd>Premier mois de mission</dd></div>
+          </dl>
+          <button class="cas-ouvrir" type="button" data-cas="detail-wattlift" hidden>Voir le détail<span class="vh"> du cas Wattlift</span> <svg width="18" height="11" aria-hidden="true"><use href="#fleche"/></svg></button>
         </article>
       </div>
 
-      <div class="suite suite-note">
-        <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
-        <p>Ces résultats dépendent de l’offre, du marché et de l’équipe de chaque client. Ils ne garantissent pas les vôtres. <a href="/legal/avertissement-resultats">Lire l’avertissement sur les résultats</a></p>
+      <div class="suite">
+        <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Obtenir des <span class="nb">rendez-vous</span> pour mon entreprise</span></a>
+        <p class="note">Ces résultats dépendent de l’offre et du marché de chaque client. Ils ne garantissent pas les vôtres. <a href="/legal/avertissement-resultats">Lire l’avertissement</a></p>
       </div>
     </div>
   </section>
 
-  <!-- Méthode -->
-  <section class="methode metal" id="methode" aria-labelledby="titre-methode">
-    <div class="cadre">
-      <h2 id="titre-methode">Votre premier mois, étape par étape.</h2>
-      <ol class="etapes dessin">
-        <li><h3>Cadrage</h3>
-          <p class="fait"><b>Ce que je fais</b> Je note vos critères et nous fixons l’objectif de rendez-vous du mois.</p>
-          <p class="vous"><b>Ce que vous faites</b> Vous validez l’offre et la cible.</p></li>
-        <li><h3>Préparation</h3>
-          <p class="fait"><b>Ce que je fais</b> Je construis la base, j’écris les messages et le script d’appel.</p>
-          <p class="vous"><b>Ce que vous faites</b> Vous me transmettez les informations et les accès nécessaires.</p></li>
-        <li><h3>Lancement</h3>
-          <p class="fait"><b>Ce que je fais</b> Je lance la prospection, je relance et je qualifie les réponses.</p>
-          <p class="vous"><b>Ce que vous faites</b> Vous menez les rendez-vous posés dans votre agenda.</p></li>
-        <li><h3>Bilan</h3>
-          <p class="fait"><b>Ce que je fais</b> Je vous présente les chiffres du mois et les retours des décideurs.</p>
-          <p class="vous"><b>Ce que vous faites</b> Vous choisissez de poursuivre, d’ajuster ou d’arrêter.</p></li>
-      </ol>
-      <div class="essai">
-        <h3>On commence par un mois de test.</h3>
-        <div>
-          <p>L’objectif de rendez-vous est inscrit dans le devis. Au bilan, nous le comparons à ce qui a été obtenu, puis vous décidez de la suite. Si vous poursuivez, nous pouvons augmenter le volume, avec des téléprospecteurs que je forme si besoin.</p>
-          <p class="note">Il s’agit d’un objectif de travail, sans garantie de résultat. <a href="/legal/conditions-generales">Lire les conditions générales</a></p>
-        </div>
-        <a class="btn js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de ma prospection</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Eya -->
-  <section class="eya graphite" id="eya" aria-labelledby="titre-eya">
-    <div class="cadre eya-in">
-      <figure class="eya-photo">
-        <img src="/assets/img/v10/eya-rencontre.webp" alt="Eya Azouzi assise, souriante, en conversation" width="580" height="724" loading="lazy" decoding="async">
-        <figcaption>En rendez-vous client</figcaption>
-      </figure>
-      <div class="eya-texte">
-        <h2 id="titre-eya">Je suis Eya Azouzi. C’est moi qui appelle vos prospects.</h2>
-        <p>Je fais de la prospection B2B depuis 3 ans. J’écris les messages, je passe les appels et je vous rapporte ce que les décideurs m’ont dit.</p>
-        <p>Je prends peu de missions en parallèle. Vous parlez à la personne qui connaît votre dossier.</p>
-        <p>Je travaille entre Bruxelles et Paris, et j’aime rencontrer mes clients. Si nos agendas se croisent, nous prendrons un café.</p>
-        <p class="eya-distinction">TOP 20 Favikon Belgium, catégorie Sales</p>
-        <a class="lien js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Échanger avec Eya</a>
-      </div>
-      <figure class="eya-visio">
-        <img src="/assets/img/v10/session-visio.webp" alt="Ordinateur portable ouvert sur une visioconférence, dans une salle de réunion" width="688" height="580" loading="lazy" decoding="async">
-        <figcaption>Une session de travail en visio</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq blanc" id="faq" aria-labelledby="titre-faq">
-    <div class="cadre faq-in">
-      <h2 id="titre-faq">Avant de réserver</h2>
-      <div class="questions">
-        <details open><summary>Matrix est-il fait pour mon entreprise ?</summary>
-          <p>Matrix s’adresse aux PME et agences B2B établies, à partir de 1 à 2 M€ de chiffre d’affaires. Il faut une offre qui se vend déjà et quelqu’un pour mener les rendez-vous. Si ce n’est pas encore le cas, je vous le dirai pendant l’échange.</p></details>
-        <details><summary>J’ai déjà des commerciaux. Que leur reste-t-il à faire ?</summary>
-          <p>Ils mènent les rendez-vous et concluent les ventes. Je m’occupe de la base, des messages, des appels et des relances. Leur temps va aux prospects qui ont accepté d’échanger.</p></details>
-        <details><summary>Qu’est-ce qu’un rendez-vous qualifié ?</summary>
-          <p>C’est un rendez-vous qui répond aux critères fixés ensemble au cadrage : la bonne entreprise, le bon interlocuteur, un besoin exprimé et un créneau confirmé.</p></details>
-        <details><summary>Garantissez-vous un nombre de rendez-vous ?</summary>
-          <p>Non. Les conditions générales prévoient une obligation de moyens. Nous fixons un objectif pour le mois de test, et le bilan montre ce qui a été obtenu.</p></details>
-        <details><summary>Travaillez-vous avec des entreprises hors de Belgique ?</summary>
-          <p>Oui. Je travaille entre Bruxelles et Paris et j’appelle avec un numéro français. J’ai aussi travaillé pour Riseup Consulting, un cabinet basé à Dubaï.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Réservation -->
+  <!-- 7. Réservation -->
   <section class="reserver noir" id="reserver" aria-labelledby="titre-reserver">
     <div class="cadre reserver-in">
-      <h2 id="titre-reserver">Vingt minutes pour savoir si Matrix peut vous aider.</h2>
       <div class="reserver-texte">
-        <p>Nous regardons ensemble :</p>
-        <ul>
-          <li>votre offre et les décideurs que vous voulez joindre</li>
-          <li>le canal adapté : LinkedIn, téléphone ou les deux</li>
-          <li>un objectif réaliste pour un mois de test</li>
+        <h2 id="titre-reserver">Parlons de votre développement commercial.</h2>
+        <p class="chapeau">En 20 minutes, nous regardons votre offre, votre cible et la manière dont Matrix pourrait vous aider à obtenir de nouveaux <span class="nb">rendez-vous</span> B2B.</p>
+        <a class="btn btn-grand js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Choisir mon créneau</span></a>
+        <p class="note">Vos coordonnées d’abord, puis votre créneau.</p>
+        <ul class="assurances">
+          <li>Échange offert</li>
+          <li>Sans engagement</li>
+          <li>Discussion adaptée à votre entreprise</li>
         </ul>
-        <p>À la fin, je vous dis franchement si je peux vous être utile.</p>
-        <a class="btn btn-grand js-book" data-cta-main href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Choisir mon créneau</a>
-        <p class="rassure">Échange offert · Sans engagement · En visio avec Eya Azouzi</p>
-        <p class="note">Vos coordonnées, quelques questions, puis votre créneau.</p>
       </div>
+      <figure class="reserver-eya">
+        <img src="/assets/img/v10/eya-portrait-hd.webp" alt="" width="495" height="887" loading="lazy" decoding="async">
+        <figcaption>Vous échangerez en visio avec Eya.</figcaption>
+      </figure>
     </div>
   </section>
 </main>
@@ -420,16 +311,15 @@
           <svg class="marque-m" width="38" height="28" aria-hidden="true"><use href="#logo-m"/></svg>
           <span>Matrix<sup>™</sup></span>
         </a>
-        <p>Prospection commerciale B2B externalisée.</p>
+        <p>Prospection B2B pour PME et agences.</p>
       </div>
       <nav aria-label="Navigation de pied de page">
         <h2>La page</h2>
         <ul>
+          <li><a href="#eya">Qui nous sommes</a></li>
           <li><a href="#solutions">Solutions</a></li>
           <li><a href="#resultats">Résultats</a></li>
-          <li><a href="#methode">Méthode</a></li>
-          <li><a href="#eya">Eya</a></li>
-          <li><a href="#faq">Questions fréquentes</a></li>
+          <li><a href="#reserver">Réserver</a></li>
         </ul>
       </nav>
       <nav aria-label="Informations légales">
@@ -460,7 +350,7 @@
 </footer>
 
 <div class="barre-cta" id="barre-cta" hidden>
-  <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
+  <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange</a>
 </div>
 
 <div class="cookies" id="cookies" role="region" aria-label="Choix des cookies" hidden>
@@ -472,16 +362,74 @@
   <div class="menu-tete"><span class="marque"><svg class="marque-m" width="38" height="28" aria-hidden="true"><use href="#logo-m"/></svg><span>Matrix<sup>™</sup></span></span>
     <button class="fermer" type="button" data-ferme aria-label="Fermer le menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2"/></svg></button></div>
   <nav aria-label="Menu mobile">
-    <a href="#solutions">Solutions</a><a href="#resultats">Résultats</a><a href="#methode">Méthode</a><a href="#eya">Eya</a><a href="#faq">Questions fréquentes</a>
+    <a href="#eya">Qui nous sommes</a><a href="#solutions">Solutions</a><a href="#resultats">Résultats</a><a href="#reserver">Réserver</a>
   </nav>
   <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange</a>
 </dialog>
 
+<dialog class="cas-fenetre " id="detail-riseup" aria-labelledby="titre-detail-riseup">
+  <div class="resa-tete">
+    <h2 id="titre-detail-riseup" tabindex="-1">Riseup Consulting</h2>
+    <button class="fermer" type="button" data-ferme aria-label="Fermer le cas Riseup Consulting"><span>Fermer</span><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="cas-corps">
+    <p class="cas-titre">64 <span class="nb">rendez-vous</span> réservés en 30 jours, plus de 13 000 € générés le premier mois.</p>
+    <figure class="capture"><img src="/assets/img/v10/riseup-calendly.webp" alt="Tableau de bord Calendly : 64 événements créés, 45 terminés, 6 replanifiés, 14 annulés" width="756" height="302" loading="lazy" decoding="async"><figcaption>Relevé Calendly, vue des 365 derniers jours au 12 septembre 2024.</figcaption></figure>
+    <dl class="infos">
+        <div><dt>Mission</dt><dd>Prospection multicanale pour un cabinet de conseil basé à Dubaï.</dd></div>
+        <div><dt>Période</dt><dd>30 jours, d’après le suivi de Matrix. Le relevé affiche les 365 jours précédents.</dd></div>
+        <div><dt>Source</dt><dd>Relevé Calendly pour les <span class="nb">rendez-vous</span>. Suivi de mission Matrix pour le chiffre d’affaires.</dd></div>
+        <div><dt>À savoir</dt><dd>Sur 64 <span class="nb">rendez-vous</span> créés, 14 ont été annulés et 6 replanifiés. Une réservation ne devient pas toujours un échange.</dd></div>
+    </dl>
+    <p class="note">Ce résultat ne garantit pas le vôtre. <a href="/legal/avertissement-resultats">Lire l’avertissement sur les résultats</a></p>
+    <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Réserver un échange de 20 min</span></a>
+  </div>
+</dialog>
+
+<dialog class="cas-fenetre " id="detail-france-ia" aria-labelledby="titre-detail-france-ia">
+  <div class="resa-tete">
+    <h2 id="titre-detail-france-ia" tabindex="-1">France IA</h2>
+    <button class="fermer" type="button" data-ferme aria-label="Fermer le cas France IA"><span>Fermer</span><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="cas-corps">
+    <p class="cas-titre">162 <span class="nb">rendez-vous</span> posés, 19 ventes conclues et 32 350 € de chiffre d’affaires pour le client.</p>
+    <figure class="releve"><svg viewBox="0 0 540 120" aria-hidden="true"><defs><pattern id="p-rdv" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5.5" fill="#b9bec5"/></pattern><pattern id="p-vente" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5.5" fill="#7030CA"/></pattern></defs><rect width="540" height="100" fill="url(#p-rdv)"/><rect y="100" width="160" height="20" fill="url(#p-rdv)"/><rect x="160" y="100" width="380" height="20" fill="url(#p-vente)"/></svg><figcaption>Schéma à l’échelle : un point représente un <span class="nb">rendez-vous</span> posé. En violet, les 19 ventes.</figcaption></figure>
+    <dl class="infos">
+        <div><dt>Mission</dt><dd>Rappel des leads entrants, relances et prise de <span class="nb">rendez-vous</span>.</dd></div>
+        <div><dt>Période</dt><dd>Du 12 octobre au 23 novembre 2026.</dd></div>
+        <div><dt>Source</dt><dd>Suivi de mission Matrix.</dd></div>
+        <div><dt>À savoir</dt><dd>Ces personnes avaient déjà demandé une démonstration. Ce volume ne se compare pas à une prospection à froid.</dd></div>
+    </dl>
+    <p class="note">Ce résultat ne garantit pas le vôtre. <a href="/legal/avertissement-resultats">Lire l’avertissement sur les résultats</a></p>
+    <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Réserver un échange de 20 min</span></a>
+  </div>
+</dialog>
+
+<dialog class="cas-fenetre " id="detail-wattlift" aria-labelledby="titre-detail-wattlift">
+  <div class="resa-tete">
+    <h2 id="titre-detail-wattlift" tabindex="-1">Wattlift</h2>
+    <button class="fermer" type="button" data-ferme aria-label="Fermer le cas Wattlift"><span>Fermer</span><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <div class="cas-corps">
+    <p class="cas-titre">10 <span class="nb">rendez-vous</span> de dirigeants pour environ 670 appels. La mission a été renouvelée.</p>
+    <figure class="releve"><svg viewBox="0 0 536 120" aria-hidden="true"><defs><pattern id="p-appel" width="8" height="12" patternUnits="userSpaceOnUse"><rect x="3" y="2" width="1.8" height="8" fill="#8a9097"/></pattern><pattern id="p-rdv2" width="8" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="3.6" fill="#7030CA"/></pattern></defs><rect width="536" height="108" fill="url(#p-appel)"/><rect y="108" width="456" height="12" fill="url(#p-appel)"/><rect x="456" y="108" width="80" height="12" fill="url(#p-rdv2)"/></svg><figcaption>Schéma à l’échelle : un trait représente un appel. En violet, les 10 <span class="nb">rendez-vous</span>.</figcaption></figure>
+    <dl class="infos">
+        <div><dt>Cible</dt><dd>Entreprises du photovoltaïque et de la rénovation, autour de 3 M€ de chiffre d’affaires.</dd></div>
+        <div><dt>Période</dt><dd>Premier mois de mission, 14 sessions d’appels.</dd></div>
+        <div><dt>Source</dt><dd>Suivi de mission Matrix.</dd></div>
+        <div><dt>À savoir</dt><dd>Les ventes issues de ces <span class="nb">rendez-vous</span> ne sont pas publiées.</dd></div>
+    </dl>
+    <p class="note">Ce résultat ne garantit pas le vôtre. <a href="/legal/avertissement-resultats">Lire l’avertissement sur les résultats</a></p>
+    <a class="btn js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener"><span>Réserver un échange de 20 min</span></a>
+  </div>
+</dialog>
+
 <dialog class="resa" id="resa" aria-labelledby="titre-resa">
+  <div class="resa-eya" aria-hidden="true"><img src="/assets/img/v10/eya-portrait-hd.webp" alt="" width="495" height="887" loading="lazy" decoding="async"><p>Eya Azouzi<span>Fondatrice de Matrix™</span></p></div>
   <div class="resa-tete">
     <div>
       <h2 id="titre-resa" tabindex="-1">Votre échange avec Eya</h2>
-      <p>20 minutes · Offert et sans engagement</p>
+      <p>20 min · Offert et sans engagement</p>
     </div>
     <button class="fermer" type="button" data-ferme aria-label="Fermer la réservation"><span>Fermer</span><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2"/></svg></button>
   </div>
