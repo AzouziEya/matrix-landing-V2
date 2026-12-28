@@ -4,6 +4,14 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### Langage éditorial unifié et nappe figée
+- Nouveau `assets/css/matrix-editorial.css` (chargé en dernier) : toutes les sections partagent la surface `#100d18` et le rythme des sections « Eya », « Une présence à vos côtés » et « Parlons de votre développement commercial ».
+- Plus aucune ligne horizontale entre les sections : bordures retirées sur `.sheet`, `.faq`, `.faq details`, `.site-footer`, `.footer-bottom`, `.fil-dl` et le schéma de méthode.
+- Badges en pastille supprimés : « TOP 20 Favikon Belgium » et « Session stratégique · 20 min » deviennent des lignes libres avec point violet. Points clés de Solutions au format Eya (icône + titre + texte).
+- Méthode : schéma sans cadre (numéros et textes éditoriaux), mois de test aligné sur la carte de réservation. FAQ sans séparateurs, respiration par l'espace. Bande de confiance sans encadré.
+- Spectral Drape : nappe figée sur une seule image (plus de boucle `requestAnimationFrame`), rendue même onglet masqué, masque resserré derrière le portrait pour laisser la copie lisible.
+- Cache : `assets/css/matrix-editorial.css?v=1`, `assets/css/spectral-drape.css?v=2`, `assets/js/spectral-drape.js?v=2`.
+
 ### Fil des résultats clients (métamorphose dans le fil)
 - Résultats : les trois cartes-dossiers (art verre, badge logo, lignes `dt/dd`, vignette, bouton « Ouvrir le dossier ») et le dialogue séparé `#case-dialog` sont remplacés par un fil vertical continu, sans encadré.
 - Chaque client est accroché au fil par son logo seul (sans pastille), sa signature calligraphiée (`Mrs Saint Delafield`, chargée via Google Fonts avec Sora et Inter), son secteur, le bénéfice en titre et trois puces de précisions. Aucun chiffre, client ou témoignage ajouté.

@@ -4,7 +4,7 @@
 .spectral-drape {
   --sd-body: var(--accent, #6c47ff);
   --sd-highlight: #ece4ff;
-  --sd-opacity: .76;
+  --sd-opacity: .7;
   --sd-density: .95;
   --sd-dot-size: 1;
   --sd-strands: 8;
@@ -32,8 +32,8 @@
   user-select: none;
   opacity: var(--sd-opacity);
   contain: layout paint style;
-  -webkit-mask-image: radial-gradient(ellipse 62% 104% at 73% 33%, #000 26%, rgba(0, 0, 0, .58) 58%, transparent 90%);
-  mask-image: radial-gradient(ellipse 62% 104% at 73% 33%, #000 26%, rgba(0, 0, 0, .58) 58%, transparent 90%);
+  -webkit-mask-image: radial-gradient(ellipse 48% 100% at 77% 38%, #000 30%, rgba(0, 0, 0, .55) 62%, transparent 90%);
+  mask-image: radial-gradient(ellipse 48% 100% at 77% 38%, #000 30%, rgba(0, 0, 0, .55) 62%, transparent 90%);
 }
 
 .spectral-drape canvas {
@@ -62,16 +62,16 @@
 /* Deux colonnes resserrées : la nappe reste derrière le portrait. */
 @media (max-width: 980px) {
   .spectral-drape {
-    --sd-opacity: .64;
-    -webkit-mask-image: radial-gradient(ellipse 56% 92% at 78% 44%, #000 24%, rgba(0, 0, 0, .56) 58%, transparent 90%);
-    mask-image: radial-gradient(ellipse 56% 92% at 78% 44%, #000 24%, rgba(0, 0, 0, .56) 58%, transparent 90%);
+    --sd-opacity: .6;
+    -webkit-mask-image: radial-gradient(ellipse 50% 92% at 80% 44%, #000 26%, rgba(0, 0, 0, .54) 60%, transparent 90%);
+    mask-image: radial-gradient(ellipse 50% 92% at 80% 44%, #000 26%, rgba(0, 0, 0, .54) 60%, transparent 90%);
   }
 }
 
 /* Hero empilé : la copie reste en haut, la nappe accompagne le portrait. */
 @media (max-width: 760px) {
   .spectral-drape {
-    --sd-opacity: .52;
+    --sd-opacity: .48;
     --sd-density: .72;
     -webkit-mask-image: radial-gradient(ellipse 100% 60% at 56% 73%, #000 6%, rgba(0, 0, 0, .6) 44%, transparent 82%);
     mask-image: radial-gradient(ellipse 100% 60% at 56% 73%, #000 6%, rgba(0, 0, 0, .6) 44%, transparent 82%);
@@ -80,6 +80,6 @@
 
 @media (max-width: 480px) {
   .spectral-drape {
-    --sd-opacity: .46;
+    --sd-opacity: .42;
   }
 }

@@ -340,13 +340,10 @@
     state.config = readConfig();
     applyConfig();
     resize();
-    if (reduceQuery.matches) {
-      stop();
-      renderStatic();
-    } else {
-      if (state.t === 0) state.t = state.config.staticTime;
-      start();
-    }
+    stop();
+    renderStatic();
+    // Nappe figée derrière le hero : une seule image, même si l'onglet est masqué.
+    root.classList.add('is-frozen');
   }
 
   canvas.addEventListener('webglcontextlost', (event) => {
@@ -357,16 +354,16 @@
   });
 
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) stop();
-    else start();
+    stop();
+    renderStatic();
   });
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         state.visible = entry.isIntersecting;
-        if (state.visible) start();
-        else stop();
+        stop();
+        renderStatic();
       });
     }, { threshold: 0.01 });
     observer.observe(root);
@@ -380,7 +377,7 @@
         resizeRaf = 0;
         if (state.lost) return;
         resize();
-        if (reduceQuery.matches) renderStatic();
+        renderStatic();
       });
     });
     ro.observe(root);
@@ -388,14 +385,13 @@
     window.addEventListener('resize', () => {
       if (state.lost) return;
       resize();
-      if (reduceQuery.matches) renderStatic();
+      renderStatic();
     }, { passive: true });
   }
 
   const onMotionChange = () => {
     stop();
-    if (reduceQuery.matches) renderStatic();
-    else start();
+    renderStatic();
   };
   if (reduceQuery.addEventListener) reduceQuery.addEventListener('change', onMotionChange);
   else if (reduceQuery.addListener) reduceQuery.addListener(onMotionChange);
