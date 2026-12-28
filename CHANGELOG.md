@@ -4,6 +4,14 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### Fil des résultats clients (métamorphose dans le fil)
+- Résultats : les trois cartes-dossiers (art verre, badge logo, lignes `dt/dd`, vignette, bouton « Ouvrir le dossier ») et le dialogue séparé `#case-dialog` sont remplacés par un fil vertical continu, sans encadré.
+- Chaque client est accroché au fil par son logo seul (sans pastille), sa signature calligraphiée (`Mrs Saint Delafield`, chargée via Google Fonts avec Sora et Inter), son secteur, le bénéfice en titre et trois puces de précisions. Aucun chiffre, client ou témoignage ajouté.
+- Un clic sur la ligne d'un fil ouvre le dossier dans le fil lui-même : le nœud s'illumine, le trait se dessine depuis le fil, la hauteur se déplie et les chiffres clés, le détail et la capture se posent en cascade. Un seul fil reste ouvert ; la ligne cliquée est maintenue sous le curseur pendant le repli du fil précédent.
+- Accessibilité : boutons `aria-expanded` / `aria-controls`, panneaux fermés `inert`, flèches haut et bas pour passer d'un fil à l'autre, `prefers-reduced-motion` sans transition, contenu déplié sans JavaScript via `<noscript>`.
+- Les liens « Voir le dossier Riseup » de la preuve ouvrent le fil Riseup et y amènent (`data-open-fil`) au lieu du dialogue. `/assets/matrix-folders.js`, `/assets/matrix-bento.js` et `/assets/matrix-bento.css` ne sont plus chargés par la page.
+- Cache : `assets/css/matrix-fil.css?v=1`, `assets/js/matrix-fil.js?v=1`.
+
 ### Nappe de points lumineuse dans le hero (Spectral Drape)
 - Hero : fond « Spectral Drape » (`assets/js/spectral-drape.js`, `assets/css/spectral-drape.css`) : nappe de points violets et lavande qui ondule en 3D derrière le texte et le portrait. Aucune interaction au pointeur : ni survol, ni clic, ni parallaxe, ni ripple.
 - Adaptation Matrix : couleurs issues des tokens (`--accent`, `--sd-highlight`), masque radial qui garde la copie lisible et concentre la nappe derrière le portrait, densité et opacité réduites sur mobile.

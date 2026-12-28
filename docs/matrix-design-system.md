@@ -31,4 +31,4 @@ Les effets de texte décalé et de lumière sont des réalisations CSS propres �
 
 ## Listes de résultats
 
-Les propositions de valeur et les résultats utilisent des listes courtes. Chaque dossier présente les faits disponibles et ouvre le détail du cas. Les cartes entrent une seule fois à l’écran, sans fil de notifications simulé. Cette animation est une réalisation Matrix inspirée du principe d’[Animated List](https://pro.reactbits.dev/docs/components/animated-list). Le composant officiel nécessite la licence React Bits Pro.
+Les propositions de valeur et les résultats utilisent des listes courtes, sans encadré imbriqué. Dans « Résultats clients », un fil vertical continu relie les clients : logo seul, signature calligraphiée, secteur, bénéfice et puces de précisions. Un clic sur la ligne ouvre le dossier dans le fil lui-même, par une métamorphose courte (nœud, trait, dépliage, cascade) ; un seul fil reste ouvert. Les flèches haut et bas passent d’un fil à l’autre et le mouvement réduit supprime les transitions. Les faits disponibles restent inchangés, sans témoignage ni chiffre ajouté.

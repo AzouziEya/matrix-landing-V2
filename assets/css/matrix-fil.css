@@ -1,0 +1,457 @@
+/* Matrix — « Le fil des résultats ».
+   Une seule nappe ouverte, sans carte ni badge : le fil vertical relie les
+   preuves clients. Le logo, la signature et le bénéfice tiennent au fil ;
+   les précisions sont des puces ; le dossier s'ouvre dans le fil lui-même. */
+
+.fil {
+  --fil-rail-x: 11px;
+  --fil-gutter: 68px;
+  --fil-logo-col: 132px;
+  --fil-gap: 36px;
+  --fil-indent: calc(var(--fil-gutter) + var(--fil-logo-col) + var(--fil-gap));
+  --fil-node-top: 24px;
+  --fil-ease: cubic-bezier(.22, 1, .36, 1);
+  position: relative;
+  margin-top: 4px;
+}
+
+/* Le fil : une ligne continue, éclairée le long du dossier ouvert. */
+.fil-rail {
+  position: absolute;
+  left: calc(var(--fil-rail-x) - .5px);
+  top: 28px;
+  bottom: 6px;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(196, 173, 255, 0) 0%, #4e3b6b 5%, #4e3b6b 92%, rgba(196, 173, 255, 0) 100%);
+  pointer-events: none;
+}
+.fil-run {
+  position: absolute;
+  left: calc(var(--fil-rail-x) - .75px);
+  top: 28px;
+  bottom: 0;
+  width: 1.5px;
+  background: linear-gradient(180deg, #e5d8ff 0%, #b392ff 46%, rgba(174, 140, 255, .12) 100%);
+  transform-origin: top center;
+  transform: scaleY(0);
+  opacity: 0;
+  transition: opacity .25s ease;
+  pointer-events: none;
+}
+.fil-item.is-open .fil-run {
+  transform: scaleY(1);
+  opacity: 1;
+  transition: transform .8s var(--fil-ease), opacity .3s ease;
+}
+
+.fil-list {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fil-item {
+  position: relative;
+  padding: 0 0 clamp(44px, 6vw, 72px);
+}
+.fil-item:last-child { padding-bottom: 4px; }
+
+/* Le nœud sur le fil, à hauteur du logo. */
+.fil-node {
+  position: absolute;
+  left: calc(var(--fil-rail-x) - 4.5px);
+  top: var(--fil-node-top);
+  z-index: 2;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #b392ff;
+  box-shadow: 0 0 0 4px #100d18, 0 0 14px rgba(179, 146, 255, .45);
+  transition: transform .55s var(--fil-ease), background-color .3s ease;
+  pointer-events: none;
+}
+.fil-item.is-open .fil-node { transform: scale(1.22); background: #f3ebff; }
+.fil-node::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 1px solid #dccbff;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(.6);
+  pointer-events: none;
+}
+.fil-item.is-morphing .fil-node::after { animation: fil-node-ring .85s var(--fil-ease) both; }
+@keyframes fil-node-ring {
+  0% { opacity: .9; transform: scale(.6); }
+  100% { opacity: 0; transform: scale(5.6); }
+}
+
+/* La ligne du fil : logo + signature + bénéfice + puces, cliquable en entier. */
+.fil-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--fil-logo-col) minmax(0, 1fr);
+  column-gap: var(--fil-gap);
+  padding-left: var(--fil-gutter);
+  cursor: pointer;
+}
+.fil-mark { padding-top: 8px; }
+.fil-mark img {
+  display: block;
+  width: auto;
+  height: 30px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
+  filter: brightness(0) invert(1);
+  opacity: .9;
+  transform-origin: left center;
+  transition: transform .7s var(--fil-ease), opacity .3s ease;
+}
+.fil-item.is-open .fil-mark img { transform: scale(1.05) translateY(-1px); opacity: 1; }
+
+.fil-main { min-width: 0; }
+.fil-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+.fil-name { margin: 0; font-weight: 400; line-height: 1; }
+.fil-toggle {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+/* Toute la ligne du fil ouvre le dossier. */
+.fil-toggle::after {
+  content: "";
+  position: absolute;
+  inset: -14px -14px -14px -14px;
+  border-radius: 20px;
+}
+.fil-toggle:focus-visible { outline: none; }
+.fil-toggle:focus-visible::after { outline: 2px solid #cbb5ff; outline-offset: 4px; }
+
+.fil-signature {
+  display: inline-block;
+  font-family: var(--font-signature, "Mrs Saint Delafield", "Snell Roundhand", "Savoye LET", cursive);
+  font-size: clamp(2.4rem, 3.8vw, 3.35rem);
+  font-weight: 400;
+  line-height: .9;
+  letter-spacing: .01em;
+  color: #e9dfff;
+  text-shadow: 0 0 28px rgba(164, 124, 255, .24);
+  transform: translateY(2px);
+  transition: color .4s ease;
+}
+.fil-item.is-open .fil-signature { color: #f7f2ff; }
+
+.fil-sector {
+  color: #b7a6d4;
+  font-family: var(--font-body);
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.fil-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  color: #c5aef6;
+  font-family: var(--font-display);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color .3s ease;
+}
+.fil-item.is-open .fil-cue { color: #f0e7ff; }
+.fil-cue-text { font-size: 0; }
+.fil-cue-text::after { content: attr(data-closed); font-size: .72rem; }
+.fil-item.is-open .fil-cue-text::after { content: attr(data-open); }
+.fil-cue-icon {
+  flex: none;
+  transition: transform .6s var(--fil-ease);
+}
+.fil-item.is-open .fil-cue-icon { transform: rotate(45deg); }
+
+.fil-benefit {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.32rem, 2.15vw, 1.95rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.03em;
+  color: #ece4ff;
+}
+.fil-benefit strong {
+  font-weight: 700;
+  color: #d7c2ff;
+  background: linear-gradient(100deg, #f4edff 0%, #d1baff 48%, #ad8cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.fil-points {
+  display: grid;
+  gap: 8px;
+  max-width: 72ch;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.fil-points li {
+  position: relative;
+  padding-left: 20px;
+  color: #c9c0da;
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.fil-points li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #b596ff;
+  box-shadow: 0 0 9px rgba(181, 150, 255, .55);
+}
+.fil-points b { color: #f0e9ff; font-weight: 600; }
+
+/* Le dossier s'ouvre dans le fil, sans boîte : une hauteur qui se déplie,
+   puis les blocs qui se posent en cascade. */
+.fil-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .7s var(--fil-ease);
+}
+.fil-item.is-open .fil-panel { grid-template-rows: 1fr; }
+.fil-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  transition: visibility 0s linear .7s;
+}
+.fil-item.is-open .fil-panel-inner {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.fil-dossier {
+  position: relative;
+  max-width: 780px;
+  margin-left: var(--fil-indent);
+  padding: 30px 0 4px;
+}
+.fil-dossier--wide { max-width: 960px; }
+.fil-dossier::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(var(--fil-rail-x) - var(--fil-indent));
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(224, 208, 255, .75) 0%, rgba(180, 147, 255, .32) 36%, rgba(180, 147, 255, .06) 78%, transparent 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform .2s ease;
+}
+.fil-item.is-open .fil-dossier::before {
+  transform: scaleX(1);
+  transition: transform .95s var(--fil-ease) .04s;
+}
+
+.fil-dossier > * {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .22s ease, transform .28s ease;
+}
+.fil-item.is-open .fil-dossier > * {
+  opacity: 1;
+  transform: none;
+  transition: opacity .5s ease, transform .7s var(--fil-ease);
+}
+.fil-item.is-open .fil-dossier > *:nth-child(1) { transition-delay: .10s; }
+.fil-item.is-open .fil-dossier > *:nth-child(2) { transition-delay: .16s; }
+.fil-item.is-open .fil-dossier > *:nth-child(3) { transition-delay: .22s; }
+.fil-item.is-open .fil-dossier > *:nth-child(4) { transition-delay: .28s; }
+.fil-item.is-open .fil-dossier > *:nth-child(5) { transition-delay: .34s; }
+
+/* Dossier avec capture : texte à gauche, preuve visuelle à droite. */
+.fil-dossier--wide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 380px);
+  column-gap: clamp(28px, 4vw, 52px);
+  align-items: start;
+}
+.fil-dossier--wide .fil-kpis,
+.fil-dossier--wide .fil-dl,
+.fil-dossier--wide .fil-cta { grid-column: 1; }
+.fil-dossier--wide .fil-shot {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  margin: 0;
+  max-width: none;
+}
+
+/* Chiffres clés posés sur des filets, sans encadré. */
+.fil-kpis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 0;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+.fil-kpis li {
+  padding: 0 clamp(18px, 2.6vw, 30px);
+  border-left: 1px solid rgba(196, 173, 255, .16);
+}
+.fil-kpis li:first-child { padding-left: 0; border-left: 0; }
+.fil-kpis b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  color: var(--mx-accent, #c4adff);
+}
+.fil-kpis span {
+  display: block;
+  margin-top: 3px;
+  color: #b4a9c6;
+  font-size: .82rem;
+}
+
+.fil-note { margin: -8px 0 18px; color: #b4a9c6; font-size: .86rem; }
+.fil-note span { opacity: .55; }
+
+.fil-dl { display: grid; margin: 0; }
+.fil-dl > div {
+  display: grid;
+  grid-template-columns: minmax(112px, 148px) minmax(0, 1fr);
+  gap: 16px;
+  padding: 13px 0;
+  border-top: 1px solid rgba(196, 173, 255, .11);
+}
+.fil-dl > div:last-child { border-bottom: 1px solid rgba(196, 173, 255, .11); }
+.fil-dl dt {
+  padding-top: 3px;
+  color: #c1a8f4;
+  font-family: var(--font-display);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.fil-dl dd { margin: 0; color: #cfc6de; font-size: .95rem; line-height: 1.6; }
+.fil-dl dd b { color: #f4edff; font-weight: 600; }
+
+.fil-shot { margin: 24px 0 0; max-width: 560px; }
+.fil-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(196, 173, 255, .2);
+  border-radius: 16px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+}
+.fil-shot figcaption {
+  margin-top: 10px;
+  color: #a596bf;
+  font-family: var(--font-display);
+  font-size: .66rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.fil-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 26px;
+}
+.fil-cta > span { color: #b4a9c6; font-size: .86rem; }
+
+/* Sous 1180px, la capture passe sous le texte pour garder des lignes lisibles. */
+@media (max-width: 1180px) {
+  .fil-dossier--wide { display: block; max-width: 780px; }
+  .fil-dossier--wide .fil-shot { margin: 24px 0 0; max-width: 560px; }
+}
+
+/* Tablette : le fil reste à gauche, la colonne logo se resserre. */
+@media (max-width: 980px) {
+  .fil { --fil-gutter: 52px; --fil-logo-col: 112px; --fil-gap: 24px; }
+  .fil-mark img { height: 26px; }
+  .fil-signature { font-size: clamp(2.15rem, 5.4vw, 2.85rem); }
+}
+
+/* Mobile : le logo passe au-dessus de la signature, le fil longe le bloc. */
+@media (max-width: 760px) {
+  .fil {
+    --fil-rail-x: 8px;
+    --fil-gutter: 34px;
+    --fil-indent: 34px;
+    --fil-node-top: 9px;
+  }
+  .fil-rail, .fil-run, .fil-node { left: calc(var(--fil-rail-x) - 4px); }
+  .fil-rail { left: calc(var(--fil-rail-x) - .5px); }
+  .fil-run { left: calc(var(--fil-rail-x) - .75px); }
+  .fil-row { display: block; }
+  .fil-mark { padding-top: 0; margin-bottom: 12px; }
+  .fil-mark img { height: 26px; }
+  .fil-benefit { margin-top: 8px; }
+  .fil-cue { flex-basis: 100%; margin-left: 0; margin-top: 4px; }
+  .fil-points li { font-size: .93rem; }
+  .fil-dossier { padding-top: 26px; }
+  .fil-dossier--wide {
+    display: block;
+    max-width: 780px;
+  }
+  .fil-dossier--wide .fil-shot { margin-top: 24px; max-width: 560px; }
+  .fil-dl > div { grid-template-columns: 1fr; gap: 4px; padding: 11px 0; }
+  .fil-kpis { gap: 14px 26px; }
+  .fil-kpis li { padding: 0; border-left: 0; }
+  .fil-kpis b { font-size: 1.3rem; }
+}
+
+@media (max-width: 420px) {
+  .fil-signature { font-size: 2.15rem; }
+  .fil-sector { letter-spacing: .1em; font-size: .7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fil-panel,
+  .fil-panel-inner,
+  .fil-dossier > *,
+  .fil-dossier::before,
+  .fil-run,
+  .fil-node,
+  .fil-mark img,
+  .fil-signature,
+  .fil-cue,
+  .fil-cue-icon {
+    transition: none !important;
+  }
+  .fil-item.is-morphing .fil-node::after { animation: none !important; }
+}

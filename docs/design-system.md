@@ -81,3 +81,13 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 - **Sans interaction** : aucun écouteur de pointeur ; pas de survol, de clic, de parallaxe ni de ripple. Le fond ne réagit jamais au curseur.
 - **Mouvement** : 60 i/s uniquement quand le hero est visible et l'onglet actif ; `prefers-reduced-motion` fige une image fixe ; sans WebGL, repli en semis de points CSS.
 - **Originalité** : réécriture WebGL inspirée de Spectral Drape (React Bits Pro), sans reprise du code source. Le composant officiel `@reactbits-starter/spectral-drape-tw` reste installable une fois `REACTBITS_LICENSE_KEY` définie dans `.env.local` (voir `docs/react-bits-matrix.md`).
+
+## Fil des résultats (Résultats clients)
+
+- **Principe** : une seule nappe sombre, aucun encadré, aucune pastille. Le fil vertical `.fil-rail` relie les trois clients ; chaque `.fil-item` porte un nœud `.fil-node` à hauteur du logo.
+- **Sur le fil** : le logo seul (`.fil-mark img`, blanc par filtre, sans badge), la signature calligraphiée `.fil-signature` (`Mrs Saint Delafield`, repli `Snell Roundhand` / `Savoye LET`), le secteur `.fil-sector`, le bénéfice `.fil-benefit` et trois puces `.fil-points` (mission, ce qui a aidé, résultat complémentaire).
+- **Métamorphose** : le clic sur la ligne (bouton `.fil-toggle` étiré sur tout le bloc) bascule `.is-open`. Le panneau `.fil-panel` passe de `grid-template-rows: 0fr` à `1fr`, le trait `.fil-run` se déploie, l'anneau du nœud pulse et les blocs du dossier (`.fil-kpis`, `.fil-dl`, `.fil-shot`, `.fil-cta`) montent en cascade (`opacity` / `transform`). Un seul fil est ouvert à la fois ; `assets/js/matrix-fil.js` maintient la ligne cliquée en place pendant le repli du fil précédent.
+- **Dossier ouvert** : chiffres clés sur filets, contexte, cible, prestation, résultats documentés, capture Riseup (`.fil-dossier--wide` sur deux colonnes au-dessus de 1180 px, empilée en dessous) et CTA de réservation.
+- **Accessibilité** : `aria-expanded` / `aria-controls`, panneaux fermés `inert`, flèches haut et bas entre les fils, focus visible, `prefers-reduced-motion` sans transition, `<noscript>` déplie tous les panneaux.
+- **Sans boîte modale** : l'ancien dialogue `#case-dialog` et ses gabarits sont retirés ; les liens « Voir le dossier Riseup » utilisent `data-open-fil` pour ouvrir le fil et y défiler.
+- **Fichiers** : principe et variables dans `assets/css/matrix-fil.css`, comportement dans `assets/js/matrix-fil.js`.

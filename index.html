@@ -13,9 +13,9 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap"></noscript>
   <link rel="preconnect" href="https://app.iclosed.io" crossorigin>
   <link rel="preload" as="image" href="/assets/img/matrix-logo.webp" fetchpriority="high">
   <!-- Open Graph -->
@@ -61,11 +61,12 @@
   <link rel="stylesheet" href="/assets/css/matrix-values.css?v=1">
 <noscript><style>.matrix-journey-tabs { display: none; }</style></noscript>
   <link rel="stylesheet" href="/assets/css/matrix-light.css?v=1">
-  <link rel="stylesheet" href="/assets/matrix-bento.css?v=1">
   <link rel="stylesheet" href="/assets/css/matrix-night.css?v=1">
   <link rel="stylesheet" href="/assets/css/matrix-navigation-cases.css?v=2">
   <link rel="stylesheet" href="/assets/css/matrix-center-flow.css?v=1">
   <link rel="stylesheet" href="/assets/css/spectral-drape.css?v=1">
+  <link rel="stylesheet" href="/assets/css/matrix-fil.css?v=1">
+  <noscript><style>.fil-panel { grid-template-rows: 1fr !important; } .fil-panel-inner { visibility: visible !important; } .fil-dossier > * { opacity: 1 !important; transform: none !important; } .fil-dossier::before { transform: scaleX(1) !important; }</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -174,7 +175,7 @@
             <img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="132" height="31" loading="lazy" decoding="async">
           </div>
           <p class="proof-big"><b>+64 RDV</b> en 30 jours <i aria-hidden="true">·</i> <b>13 000 €</b> signés le premier mois</p>
-          <a class="link-arrow" href="#resultats" data-open-case="riseup">Voir le dossier Riseup
+          <a class="link-arrow" href="#resultats" data-open-fil="riseup">Voir le dossier Riseup
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -191,7 +192,6 @@
           <p class="lead">Vous validez la cible. Je m’occupe de la prospection <mark class="matrix-highlight">jusqu’au rendez-vous</mark>.</p>
         </header>
 
-        <div id="matrix-bento" hidden></div>
         <ul class="matrix-key-points" aria-label="Ce que Matrix prend en charge">
           <li><strong>Un ciblage adapté</strong><span>Une liste de décideurs alignée sur votre offre.</span></li>
           <li><strong>Des échanges personnalisés</strong><span>Messages LinkedIn, appels et relances.</span></li>
@@ -205,7 +205,7 @@
     </section>
 
     <!-- ============ RÉSULTATS ============ -->
-    <section class="results" id="resultats" aria-labelledby="results-title">
+    <section class="results results-fil" id="resultats" aria-labelledby="results-title">
       <div class="grain" aria-hidden="true"></div>
       <div class="container">
         <header class="sec-head split reveal">
@@ -215,61 +215,172 @@
           <p class="lead">Les entreprises, les missions et ce qu’elles ont obtenu.</p>
         </header>
 
-        <ul class="matrix-result-list matrix-case-grid" aria-label="Résultats des missions clients">
-          <li class="matrix-result-item matrix-case-card" data-result-item style="--item-index:0">
-            <div class="matrix-case-art matrix-case-art--riseup" aria-hidden="true">
-              <div class="matrix-folder-art" data-folder-art="riseup"><span class="folder-fallback">Dossier Matrix</span></div>
-            </div>
-            <div class="matrix-case-body">
-              <div class="matrix-case-brand"><span class="matrix-result-logo"><img src="/assets/img/logos/riseup.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><h3>Riseup Consulting</h3><span>Conseil B2B · Dubaï</span></div></div>
-              <p class="matrix-case-metric"><strong>+64 rendez-vous</strong><span>qualifiés en 30 jours</span></p>
-              <dl class="matrix-case-details">
-                <div><dt>Mission</dt><dd>Joindre des dirigeants et fondateurs B2B.</dd></div>
-                <div><dt>Ce qui a aidé</dt><dd>LinkedIn, appels et messages vocaux ont multiplié les occasions de contact.</dd></div>
-                <div><dt>Résultat complémentaire</dt><dd>13 000 € signés le premier mois · 67 % de réponse</dd></div>
-              </dl>
-              <div class="matrix-case-bottom"><img class="matrix-proof-thumb" src="/assets/img/case-64rdv.webp" alt="Aperçu de la capture du résultat Riseup" loading="lazy" decoding="async">
-                <button type="button" class="matrix-result-link" data-case-open="riseup" aria-label="Voir le dossier Riseup Consulting">Ouvrir le dossier <span aria-hidden="true">↗</span></button>
-              </div>
-            </div>
-          </li>
-          <li class="matrix-result-item matrix-case-card" data-result-item style="--item-index:1">
-            <div class="matrix-case-art matrix-case-art--franceia" aria-hidden="true">
-              <div class="matrix-folder-art" data-folder-art="franceia"><span class="folder-fallback">Dossier Matrix</span></div>
-            </div>
-            <div class="matrix-case-body">
-              <div class="matrix-case-brand"><span class="matrix-result-logo"><img src="/assets/img/logos/franceia.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><h3>France IA</h3><span>Solutions IA B2B</span></div></div>
-              <p class="matrix-case-metric"><strong>162 rendez-vous</strong><span>posés au 23 novembre 2026</span></p>
-              <dl class="matrix-case-details">
-                <div><dt>Mission</dt><dd>Transformer les demandes de démo en échanges commerciaux.</dd></div>
-                <div><dt>Ce qui a aidé</dt><dd>Le rappel et les relances ont permis de qualifier les demandes entrantes.</dd></div>
-                <div><dt>Résultat complémentaire</dt><dd>19 ventes signées · 32 350 € de CA client</dd></div>
-              </dl>
-              <div class="matrix-case-bottom">
-                <button type="button" class="matrix-result-link" data-case-open="franceia" aria-label="Voir le dossier France IA">Ouvrir le dossier <span aria-hidden="true">↗</span></button>
-              </div>
-            </div>
-          </li>
-          <li class="matrix-result-item matrix-case-card" data-result-item style="--item-index:2">
-            <div class="matrix-case-art matrix-case-art--wattlift" aria-hidden="true">
-              <div class="matrix-folder-art" data-folder-art="wattlift"><span class="folder-fallback">Dossier Matrix</span></div>
-            </div>
-            <div class="matrix-case-body">
-              <div class="matrix-case-brand"><span class="matrix-result-logo"><img src="/assets/img/logos/wattlift.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><h3>Wattlift</h3><span>Rénovation énergétique</span></div></div>
-              <p class="matrix-case-metric"><strong>10 rendez-vous</strong><span>le premier mois</span></p>
-              <dl class="matrix-case-details">
-                <div><dt>Mission</dt><dd>Atteindre les dirigeants du secteur photovoltaïque.</dd></div>
-                <div><dt>Ce qui a aidé</dt><dd>Des appels ciblés et un travail sur les objections ont structuré la prise de rendez-vous.</dd></div>
-                <div><dt>Résultat complémentaire</dt><dd>Environ 670 appels · mission renouvelée</dd></div>
-              </dl>
-              <div class="matrix-case-bottom">
-                <button type="button" class="matrix-result-link" data-case-open="wattlift" aria-label="Voir le dossier Wattlift">Ouvrir le dossier <span aria-hidden="true">↗</span></button>
-              </div>
-            </div>
-          </li>
-        </ul>
+        <div class="fil" data-fil-root>
+          <span class="fil-rail" aria-hidden="true"></span>
+          <ol class="fil-list" aria-label="Résultats des missions clients">
 
-        <p class="proof-disclaimer reveal">Cas clients réels et documentés. Résultats individuels, variables selon la mission et non représentatifs d'une moyenne. <a href="/legal/avertissement-resultats">Avertissement complet sur les résultats</a>.</p>
+            <li class="fil-item is-open" data-fil-item="riseup">
+              <span class="fil-run" aria-hidden="true"></span>
+              <span class="fil-node" aria-hidden="true"></span>
+              <div class="fil-row">
+                <div class="fil-mark">
+                  <img src="/assets/img/logos/riseup.webp" alt="" width="102" height="24" loading="lazy" decoding="async">
+                </div>
+                <div class="fil-main">
+                  <div class="fil-top">
+                    <h3 class="fil-name">
+                      <button type="button" class="fil-toggle" id="fil-riseup-toggle" aria-label="Riseup Consulting : +64 rendez-vous qualifiés en 30 jours" aria-expanded="true" aria-controls="fil-riseup-panel">
+                        <span class="fil-signature">Riseup Consulting</span>
+                      </button>
+                    </h3>
+                    <span class="fil-sector">Conseil B2B · Dubaï</span>
+                    <span class="fil-cue" aria-hidden="true">
+                      <span class="fil-cue-text" data-closed="Ouvrir le fil" data-open="Fermer le fil">Ouvrir le fil</span>
+                      <svg class="fil-cue-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5v11M1.5 7h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </span>
+                  </div>
+                  <p class="fil-benefit"><strong>+64 rendez-vous</strong> qualifiés en 30 jours</p>
+                  <ul class="fil-points">
+                    <li><b>Mission :</b> joindre des dirigeants et fondateurs B2B.</li>
+                    <li><b>Ce qui a aidé :</b> LinkedIn, appels et messages vocaux ont multiplié les occasions de contact.</li>
+                    <li><b>Résultat complémentaire :</b> 13 000 € signés le premier mois · 67 % de taux de réponse.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="fil-panel" id="fil-riseup-panel" role="region" aria-labelledby="fil-riseup-toggle">
+                <div class="fil-panel-inner">
+                  <div class="fil-dossier fil-dossier--wide">
+                    <ul class="fil-kpis" aria-label="Chiffres clés Riseup Consulting">
+                      <li><b>+64 RDV</b><span>en 30 jours</span></li>
+                      <li><b>13 000 €</b><span>signés le 1<sup>er</sup> mois</span></li>
+                      <li><b>67 %</b><span>taux de réponse</span></li>
+                    </ul>
+                    <dl class="fil-dl">
+                      <div><dt>Contexte</dt><dd>Cabinet de consulting B2B basé à Dubaï, qui adresse les dirigeants et les fondateurs.</dd></div>
+                      <div><dt>Cible</dt><dd>Dirigeants et fondateurs d’entreprises B2B.</dd></div>
+                      <div><dt>Prestation</dt><dd>Base de décideurs, séquences LinkedIn, appels et message vocal, qualification et prise de rendez-vous.</dd></div>
+                      <div><dt>Résultats documentés</dt><dd><b>+64 RDV qualifiés en 30 jours</b>, 13 000 € signés dès le 1<sup>er</sup> mois et 67 % de taux de réponse.</dd></div>
+                    </dl>
+                    <figure class="fil-shot">
+                      <img src="/assets/img/case-64rdv.webp" alt="Capture : 64 rendez-vous qualifiés bookés en 30 jours" width="1150" height="654" loading="lazy" decoding="async">
+                      <figcaption>Capture du résultat client</figcaption>
+                    </figure>
+                    <div class="fil-cta">
+                      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de ma prospection</a>
+                      <span>Échange de 20 minutes, sans engagement.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="fil-item" data-fil-item="franceia">
+              <span class="fil-run" aria-hidden="true"></span>
+              <span class="fil-node" aria-hidden="true"></span>
+              <div class="fil-row">
+                <div class="fil-mark">
+                  <img src="/assets/img/logos/franceia.webp" alt="" width="108" height="28" loading="lazy" decoding="async">
+                </div>
+                <div class="fil-main">
+                  <div class="fil-top">
+                    <h3 class="fil-name">
+                      <button type="button" class="fil-toggle" id="fil-franceia-toggle" aria-label="France IA : 162 rendez-vous posés au 23 novembre 2026" aria-expanded="false" aria-controls="fil-franceia-panel">
+                        <span class="fil-signature">France IA</span>
+                      </button>
+                    </h3>
+                    <span class="fil-sector">Solutions IA B2B</span>
+                    <span class="fil-cue" aria-hidden="true">
+                      <span class="fil-cue-text" data-closed="Ouvrir le fil" data-open="Fermer le fil">Ouvrir le fil</span>
+                      <svg class="fil-cue-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5v11M1.5 7h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </span>
+                  </div>
+                  <p class="fil-benefit"><strong>162 rendez-vous</strong> posés au 23 novembre 2026</p>
+                  <ul class="fil-points">
+                    <li><b>Mission :</b> transformer les demandes de démo en échanges commerciaux.</li>
+                    <li><b>Ce qui a aidé :</b> le rappel et les relances ont permis de qualifier les demandes entrantes.</li>
+                    <li><b>Résultat complémentaire :</b> 19 ventes signées · 32 350 € de CA client.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="fil-panel" id="fil-franceia-panel" role="region" inert aria-labelledby="fil-franceia-toggle">
+                <div class="fil-panel-inner">
+                  <div class="fil-dossier">
+                    <ul class="fil-kpis" aria-label="Chiffres clés France IA">
+                      <li><b>162 RDV</b><span>posés</span></li>
+                      <li><b>19 ventes</b><span>signées</span></li>
+                      <li><b>32 350 €</b><span>de CA client</span></li>
+                    </ul>
+                    <p class="fil-note">Au 23 novembre 2026 <span aria-hidden="true">·</span> record de 17 RDV sur une journée</p>
+                    <dl class="fil-dl">
+                      <div><dt>Contexte</dt><dd>Solutions d’IA pour les entreprises, avec des demandes de démonstration entrantes.</dd></div>
+                      <div><dt>Cible</dt><dd>Dirigeants et professionnels ayant demandé une démo.</dd></div>
+                      <div><dt>Prestation</dt><dd>Rappel et qualification des demandes entrantes, relances et prise de rendez-vous, jusqu’au suivi de la vente.</dd></div>
+                      <div><dt>Résultats documentés</dt><dd><b>162 RDV posés, 19 ventes signées et 32 350 € de CA client</b> au 23/11/2026, avec un record de 17 RDV sur une journée.</dd></div>
+                    </dl>
+                    <div class="fil-cta">
+                      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Évaluer mon projet</a>
+                      <span>Je vous dis clairement si Matrix peut vous aider.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="fil-item" data-fil-item="wattlift">
+              <span class="fil-run" aria-hidden="true"></span>
+              <span class="fil-node" aria-hidden="true"></span>
+              <div class="fil-row">
+                <div class="fil-mark">
+                  <img src="/assets/img/logos/wattlift.webp" alt="" width="34" height="33" loading="lazy" decoding="async">
+                </div>
+                <div class="fil-main">
+                  <div class="fil-top">
+                    <h3 class="fil-name">
+                      <button type="button" class="fil-toggle" id="fil-wattlift-toggle" aria-label="Wattlift : 10 rendez-vous le premier mois" aria-expanded="false" aria-controls="fil-wattlift-panel">
+                        <span class="fil-signature">Wattlift</span>
+                      </button>
+                    </h3>
+                    <span class="fil-sector">Rénovation énergétique</span>
+                    <span class="fil-cue" aria-hidden="true">
+                      <span class="fil-cue-text" data-closed="Ouvrir le fil" data-open="Fermer le fil">Ouvrir le fil</span>
+                      <svg class="fil-cue-icon" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1.5v11M1.5 7h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </span>
+                  </div>
+                  <p class="fil-benefit"><strong>10 rendez-vous</strong> le premier mois</p>
+                  <ul class="fil-points">
+                    <li><b>Mission :</b> atteindre les dirigeants du secteur photovoltaïque.</li>
+                    <li><b>Ce qui a aidé :</b> des appels ciblés et un travail sur les objections ont structuré la prise de rendez-vous.</li>
+                    <li><b>Résultat complémentaire :</b> environ 670 appels · mission renouvelée.</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="fil-panel" id="fil-wattlift-panel" role="region" inert aria-labelledby="fil-wattlift-toggle">
+                <div class="fil-panel-inner">
+                  <div class="fil-dossier">
+                    <ul class="fil-kpis" aria-label="Chiffres clés Wattlift">
+                      <li><b>10 RDV</b><span>le 1<sup>er</sup> mois</span></li>
+                      <li><b>~670</b><span>appels</span></li>
+                      <li><b>Renouvelée</b><span>mission</span></li>
+                    </ul>
+                    <dl class="fil-dl">
+                      <div><dt>Contexte</dt><dd>Secteur de la rénovation énergétique et du photovoltaïque, avec des dirigeants difficiles à joindre.</dd></div>
+                      <div><dt>Cible</dt><dd>Installateurs photovoltaïque et rénovation énergétique, CA autour de 3 M€.</dd></div>
+                      <div><dt>Prestation</dt><dd>Cold call à 50 appels par jour sur 14 sessions : scripts, traitement des objections et prise de rendez-vous.</dd></div>
+                      <div><dt>Résultats documentés</dt><dd><b>Environ 670 appels, 10 RDV de dirigeants bookés le 1<sup>er</sup> mois.</b> Mission renouvelée.</dd></div>
+                    </dl>
+                    <div class="fil-cta">
+                      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
+                      <span>Échange de 20 minutes, sans engagement.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+          </ol>
+        </div>
+
+        <p class="proof-disclaimer reveal">Cas clients réels et documentés. Résultats individuels, variables selon la mission et non représentatifs d’une moyenne. <a href="/legal/avertissement-resultats">Avertissement complet sur les résultats</a>.</p>
 
         <div class="cta-row reveal">
           <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Évaluer mon projet</a>
@@ -486,15 +597,6 @@
     </div>
   </dialog>
 
-  <!-- ============ DIALOGUE DOSSIER CLIENT ============ -->
-  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-dialog-title">
-    <div class="cd-inner">
-      <button class="cd-close" id="case-dialog-close" type="button" aria-label="Fermer le dossier">
-        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      </button>
-      <div class="cd-body" id="case-dialog-body"></div>
-    </div>
-  </dialog>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
@@ -553,88 +655,10 @@
     </div>
   </footer>
 
-  <!-- ============ GABARITS DES DOSSIERS CLIENTS ============ -->
-  <template id="tpl-case-riseup">
-    <div class="cd-head">
-      <img class="cd-logo" src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="132" height="31" loading="lazy" decoding="async">
-      <span class="chip">Multicanal</span>
-    </div>
-    <h3 id="case-dialog-title">Riseup Consulting</h3>
-    <p class="cd-sub">Cabinet de consulting B2B <span aria-hidden="true">·</span> Dubaï</p>
-    <div class="cd-kpis">
-      <div><b>+64 RDV</b><span>en 30 jours</span></div>
-      <div><b>13 000 €</b><span>signés le 1<sup>er</sup> mois</span></div>
-      <div><b>67 %</b><span>taux de réponse</span></div>
-    </div>
-    <dl class="cd-dl">
-      <div><dt>Contexte</dt><dd>Cabinet de consulting B2B basé à Dubaï, qui adresse les dirigeants et les fondateurs.</dd></div>
-      <div><dt>Cible</dt><dd>Dirigeants et fondateurs d'entreprises B2B.</dd></div>
-      <div><dt>Prestation</dt><dd>Base de décideurs, séquences LinkedIn, appels et message vocal, qualification et prise de rendez-vous.</dd></div>
-      <div><dt>Résultats documentés</dt><dd><b>+64 RDV qualifiés en 30 jours</b>, 13 000 € signés dès le 1<sup>er</sup> mois et 67 % de taux de réponse.</dd></div>
-    </dl>
-    <figure class="cd-shot">
-      <img src="/assets/img/case-64rdv.webp" alt="Capture : 64 rendez-vous qualifiés bookés en 30 jours" width="1150" height="654" loading="lazy" decoding="async">
-      <figcaption>Capture du résultat client</figcaption>
-    </figure>
-    <div class="cd-foot">
-      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de ma prospection</a>
-      <span>Échange de 20 minutes, sans engagement.</span>
-    </div>
-  </template>
-
-  <template id="tpl-case-franceia">
-    <div class="cd-head">
-      <img class="cd-logo" src="/assets/img/logos/franceia.webp" alt="France IA" width="132" height="34" loading="lazy" decoding="async">
-      <span class="chip">Warm call</span>
-    </div>
-    <h3 id="case-dialog-title">France IA</h3>
-    <p class="cd-sub">Solutions d'IA pour les entreprises</p>
-    <div class="cd-kpis">
-      <div><b>162 RDV</b><span>posés</span></div>
-      <div><b>19 ventes</b><span>signées</span></div>
-      <div><b>32 350 €</b><span>de CA client</span></div>
-    </div>
-    <p class="cd-note">Au 23 novembre 2026 <span aria-hidden="true">·</span> record de 17 RDV sur une journée</p>
-    <dl class="cd-dl">
-      <div><dt>Contexte</dt><dd>Solutions d'IA pour les entreprises, avec des demandes de démonstration entrantes.</dd></div>
-      <div><dt>Cible</dt><dd>Dirigeants et professionnels ayant demandé une démo.</dd></div>
-      <div><dt>Prestation</dt><dd>Rappel et qualification des demandes entrantes, relances et prise de rendez-vous, jusqu'au suivi de la vente.</dd></div>
-      <div><dt>Résultats documentés</dt><dd><b>162 RDV posés, 19 ventes signées et 32 350 € de CA client</b> au 23/11/2026, avec un record de 17 RDV sur une journée.</dd></div>
-    </dl>
-    <div class="cd-foot">
-      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Évaluer mon projet</a>
-      <span>Je vous dis clairement si Matrix peut vous aider.</span>
-    </div>
-  </template>
-
-  <template id="tpl-case-wattlift">
-    <div class="cd-head">
-      <img class="cd-logo lg-sq" src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="34" height="33" loading="lazy" decoding="async">
-      <span class="chip">Cold call</span>
-    </div>
-    <h3 id="case-dialog-title">Wattlift</h3>
-    <p class="cd-sub">Rénovation énergétique et photovoltaïque</p>
-    <div class="cd-kpis">
-      <div><b>10 RDV</b><span>le 1<sup>er</sup> mois</span></div>
-      <div><b>~670</b><span>appels</span></div>
-      <div><b>Renouvelée</b><span>mission</span></div>
-    </div>
-    <dl class="cd-dl">
-      <div><dt>Contexte</dt><dd>Secteur de la rénovation énergétique et du photovoltaïque, avec des dirigeants difficiles à joindre.</dd></div>
-      <div><dt>Cible</dt><dd>Installateurs photovoltaïque et rénovation énergétique, CA autour de 3 M€.</dd></div>
-      <div><dt>Prestation</dt><dd>Cold call à 50 appels par jour sur 14 sessions : scripts, traitement des objections et prise de rendez-vous.</dd></div>
-      <div><dt>Résultats documentés</dt><dd><b>Environ 670 appels, 10 RDV de dirigeants bookés le 1<sup>er</sup> mois.</b> Mission renouvelée.</dd></div>
-    </dl>
-    <div class="cd-foot">
-      <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
-      <span>Échange de 20 minutes, sans engagement.</span>
-    </div>
-  </template>
 
   <script src="/assets/js/v11.js?v=3" defer></script>
   <script src="/assets/js/matrix-title-focus.js?v=1" defer></script>
-  <script src="/assets/matrix-bento.js?v=1" defer></script>
-  <script src="/assets/matrix-folders.js?v=1" defer></script>
+  <script src="/assets/js/matrix-fil.js?v=1" defer></script>
   <script src="/assets/js/matrix-copy-motion.js?v=1" defer></script>
   <script src="/assets/js/matrix-center-flow.js?v=1" defer></script>
   <script src="/assets/js/spectral-drape.js?v=1" defer></script>
