@@ -1,0 +1,85 @@
+/* Matrix — « Spectral Drape » : nappe de points lumineuse en arrière-plan du hero.
+   Fond décoratif, sans interaction au pointeur ni effet de survol.
+   Réglages alignés sur les tokens Matrix (voir docs/design-system.md). */
+.spectral-drape {
+  --sd-body: var(--accent, #6c47ff);
+  --sd-highlight: #ece4ff;
+  --sd-opacity: .76;
+  --sd-density: .95;
+  --sd-dot-size: 1;
+  --sd-strands: 8;
+  --sd-amplitude: 1;
+  --sd-frequency: 1;
+  --sd-thickness: .7;
+  --sd-depth: 1;
+  --sd-softness: .6;
+  --sd-intensity: .9;
+  --sd-color-shift: .3;
+  --sd-tilt: -40;
+  --sd-turn: -45;
+  --sd-roll: 110;
+  --sd-zoom: 1;
+  --sd-flow: 1;
+  --sd-speed: 1;
+  --sd-seed: 0;
+  --sd-dpr: 2;
+  --sd-static-time: 4.2;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  opacity: var(--sd-opacity);
+  contain: layout paint style;
+  -webkit-mask-image: radial-gradient(ellipse 62% 104% at 73% 33%, #000 26%, rgba(0, 0, 0, .58) 58%, transparent 90%);
+  mask-image: radial-gradient(ellipse 62% 104% at 73% 33%, #000 26%, rgba(0, 0, 0, .58) 58%, transparent 90%);
+}
+
+.spectral-drape canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Repli sans WebGL : un semis de points fixe, dans les mêmes teintes. */
+.spectral-drape.is-fallback::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  background-image: radial-gradient(circle, rgba(190, 160, 255, .5) 1px, transparent 1.6px);
+  background-size: 15px 15px;
+  transform: rotate(-14deg);
+  -webkit-mask-image: radial-gradient(ellipse 46% 58% at 68% 38%, #000, transparent 74%);
+  mask-image: radial-gradient(ellipse 46% 58% at 68% 38%, #000, transparent 74%);
+}
+
+.spectral-drape.is-fallback canvas {
+  display: none;
+}
+
+/* Deux colonnes resserrées : la nappe reste derrière le portrait. */
+@media (max-width: 980px) {
+  .spectral-drape {
+    --sd-opacity: .64;
+    -webkit-mask-image: radial-gradient(ellipse 56% 92% at 78% 44%, #000 24%, rgba(0, 0, 0, .56) 58%, transparent 90%);
+    mask-image: radial-gradient(ellipse 56% 92% at 78% 44%, #000 24%, rgba(0, 0, 0, .56) 58%, transparent 90%);
+  }
+}
+
+/* Hero empilé : la copie reste en haut, la nappe accompagne le portrait. */
+@media (max-width: 760px) {
+  .spectral-drape {
+    --sd-opacity: .52;
+    --sd-density: .72;
+    -webkit-mask-image: radial-gradient(ellipse 100% 60% at 56% 73%, #000 6%, rgba(0, 0, 0, .6) 44%, transparent 82%);
+    mask-image: radial-gradient(ellipse 100% 60% at 56% 73%, #000 6%, rgba(0, 0, 0, .6) 44%, transparent 82%);
+  }
+}
+
+@media (max-width: 480px) {
+  .spectral-drape {
+    --sd-opacity: .46;
+  }
+}

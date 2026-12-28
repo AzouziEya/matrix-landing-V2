@@ -4,6 +4,13 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### Nappe de points lumineuse dans le hero (Spectral Drape)
+- Hero : fond « Spectral Drape » (`assets/js/spectral-drape.js`, `assets/css/spectral-drape.css`) : nappe de points violets et lavande qui ondule en 3D derrière le texte et le portrait. Aucune interaction au pointeur : ni survol, ni clic, ni parallaxe, ni ripple.
+- Adaptation Matrix : couleurs issues des tokens (`--accent`, `--sd-highlight`), masque radial qui garde la copie lisible et concentre la nappe derrière le portrait, densité et opacité réduites sur mobile.
+- Cadence : animation en pause hors écran et onglet masqué, image fixe en `prefers-reduced-motion`, repli en semis de points CSS sans WebGL, aucune écoute de pointeur.
+- Réécriture WebGL originale inspirée de Spectral Drape (React Bits Pro). Le composant officiel n'est pas installé : `REACTBITS_LICENSE_KEY` est absente de l'environnement. `components.json` conserve les registres `@react-bits`, `@reactbits-starter` et `@reactbits-pro` avec l'en-tête `Authorization`.
+- Cache : `assets/css/spectral-drape.css?v=1`, `assets/js/spectral-drape.js?v=1`.
+
 ### V8 : verre liquide (réfraction WebGL, reflets du pointeur)
 - Hero : la carte « Le système Matrix » passe en verre liquide WebGL2 (`assets/js/liquid-glass.js`) : réfraction des lumières d'ambiance sur le bord arrondi, dispersion chromatique, biseau clair/sombre, liseré spéculaire et reflet qui suit le pointeur. Rendu mis en pause hors écran et onglet masqué, image fixe en mouvement réduit, repli automatique sur le verre CSS sans WebGL2.
 - Surfaces en verre (cartes bento, dossiers clients, étapes de la méthode, garantie, FAQ, carte de réservation, CTA flottant, pastille de canaux, bandeau cookies, header, bouton secondaire) : flou et saturation renforcés, biseau lumineux (haut clair, bas violet), reflet spéculaire qui suit le pointeur.

@@ -72,3 +72,12 @@ Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` 
 - **Sélecteurs** : `.card`, `.flow-step`, `.test-guarantee`, `.test-scale`, `.faq`, `.book-card`, `.sticky-cta`, `.channels`, `.cookie-banner`, `.site-header`, `.btn-ghost`.
 - **Originalité** : effet inspiré par la démonstration *Liquid Glass* (rit3zh), réécrit sans dépendance ni copie de code ; ce dépôt n'a pas de licence.
 - **Réglages** : versions `assets/css/main.css?v=18` et `assets/js/liquid-glass.js?v=1`.
+
+## Nappe de points lumineuse du hero (Spectral Drape)
+
+- **Rendu** : `assets/js/spectral-drape.js` dessine dans un canvas WebGL une nappe de points en 3D (brins qui ondulent, plis, perspective), derrière le contenu du hero (`.spectral-drape`, `z-index: -1`). Le canvas est décoratif (`aria-hidden`) et ne capte aucun événement.
+- **Tokens** : corps des points `var(--accent)`, crêtes `--sd-highlight` (`#ece4ff`). Les réglages `--sd-*` sont définis dans `assets/css/spectral-drape.css` : opacité `.76` sur ordinateur, `.64` sous 980 px, `.52` sous 760 px, `.46` sous 480 px ; densité `.95` sur ordinateur et `.72` sur mobile.
+- **Lisibilité** : masque radial centré sur le portrait ; la copie reste sur un fond presque libre, la nappe prend de la profondeur autour de la photo et sur les bords.
+- **Sans interaction** : aucun écouteur de pointeur ; pas de survol, de clic, de parallaxe ni de ripple. Le fond ne réagit jamais au curseur.
+- **Mouvement** : 60 i/s uniquement quand le hero est visible et l'onglet actif ; `prefers-reduced-motion` fige une image fixe ; sans WebGL, repli en semis de points CSS.
+- **Originalité** : réécriture WebGL inspirée de Spectral Drape (React Bits Pro), sans reprise du code source. Le composant officiel `@reactbits-starter/spectral-drape-tw` reste installable une fois `REACTBITS_LICENSE_KEY` définie dans `.env.local` (voir `docs/react-bits-matrix.md`).
