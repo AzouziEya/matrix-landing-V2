@@ -181,3 +181,14 @@ p, li, dd { overflow-wrap: break-word; }
   .site-header .cta-full { display: none; }
   .site-header .cta-short { display: inline; }
 }
+
+/* Un choix discret qui laisse le premier écran disponible. */
+.cookie-banner.visible { justify-content: space-between; gap: 8px 16px; }
+.cookie-banner p a { color: var(--mx-accent); text-decoration: underline; }
+.cookie-banner .btn { min-height: 44px; padding: 8px 16px; }
+@media (min-width: 761px) and (max-width: 1023px) {
+  .matrix-hero { padding-block-start: 48px; }
+}
+@media (max-width: 760px) {
+  .cookie-banner.visible { justify-content: flex-start; }
+}
