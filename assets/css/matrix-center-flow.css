@@ -1,0 +1,160 @@
+/* Matrix — a clear, connected view of the prospecting process */
+.matrix-flow {
+  --flow-pad: clamp(16px, 2.5vw, 32px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: var(--flow-pad);
+  border: 1px solid #48365f;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(116, 72, 185, .25), transparent 49%),
+    radial-gradient(circle, rgba(184, 155, 237, .12) 1px, transparent 1.5px) 0 0 / 20px 20px,
+    #181421;
+}
+.matrix-flow-links {
+  position: absolute;
+  z-index: -1;
+  inset: var(--flow-pad);
+  width: calc(100% - 2 * var(--flow-pad));
+  height: calc(100% - 2 * var(--flow-pad));
+  pointer-events: none;
+  overflow: visible;
+}
+.matrix-flow-tracks, .matrix-flow-pulses {
+  fill: none;
+  stroke-linecap: round;
+}
+.matrix-flow-tracks { stroke: #61477f; stroke-width: 1.5; }
+.matrix-flow-pulses { stroke: #c4a4ff; stroke-width: 2.5; }
+.matrix-flow-links path { vector-effect: non-scaling-stroke; }
+.matrix-flow-pulses path {
+  stroke-dasharray: 9 91;
+  stroke-dashoffset: 0;
+  animation: matrix-flow-travel 4s linear infinite;
+  animation-play-state: paused;
+}
+.matrix-flow-pulses path:nth-child(2) { animation-delay: -1s; }
+.matrix-flow-pulses path:nth-child(3) { animation-delay: -2s; }
+.matrix-flow-pulses path:nth-child(4) { animation-delay: -3s; }
+.matrix-flow.is-visible .matrix-flow-pulses path { animation-play-state: running; }
+@keyframes matrix-flow-travel { to { stroke-dashoffset: -100; } }
+.matrix-flow-nodes {
+  display: grid;
+  grid-template-columns: 33% 34% 33%;
+  grid-template-rows: 1fr 1fr;
+  row-gap: 18px;
+  min-height: 310px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.matrix-flow-node {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(14px, 1.7vw, 22px);
+  border: 1px solid #423650;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #292234, #211c2b);
+  min-width: 0;
+}
+.matrix-flow-node:nth-child(1) { grid-column: 1; grid-row: 1; }
+.matrix-flow-node:nth-child(2) { grid-column: 1; grid-row: 2; }
+.matrix-flow-node:nth-child(3) { grid-column: 3; grid-row: 1; }
+.matrix-flow-node:nth-child(4) { grid-column: 3; grid-row: 2; }
+.matrix-flow-number {
+  display: grid;
+  place-items: center;
+  flex: 0 0 30px;
+  height: 30px;
+  border-radius: 9px;
+  border: 1px solid #604b7a;
+  color: #d3bbff;
+  background: #36294a;
+  font-size: .75rem;
+  font-weight: 700;
+}
+.matrix-flow-node h3 {
+  margin: 2px 0 6px;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.28;
+  color: #f7f3ff;
+}
+.matrix-flow-node p {
+  margin: 0;
+  font-size: .94rem;
+  line-height: 1.5;
+  color: #c9c1d5;
+}
+.matrix-flow-hub {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  width: 27%;
+  color: #f8f4ff;
+}
+.matrix-flow-hub-ring {
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a87bef;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 25%, #53406b, #261c36 72%);
+  box-shadow: 0 0 0 6px rgba(149, 101, 225, .10), 0 0 34px rgba(149, 101, 225, .35);
+  margin-bottom: 5px;
+}
+.matrix-flow-hub-ring img { width: 42px; height: 42px; object-fit: contain; }
+.matrix-flow-hub strong { font-size: 1.25rem; line-height: 1.2; }
+.matrix-flow-hub > span:last-child { color: #d0b8f5; font-size: .79rem; line-height: 1.3; }
+.matrix-test-offer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  margin-top: 24px;
+  padding: clamp(22px, 3.5vw, 44px);
+  border-radius: 22px;
+  border: 1px solid #60447f;
+  background: linear-gradient(125deg, #30223f, #211a2d 62%, #1c1825);
+}
+.matrix-test-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: #d0b5ff;
+  font-size: .85rem;
+  font-weight: 650;
+}
+.matrix-test-intro h3 { margin: 0 0 10px; font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1.12; color: #fff; }
+.matrix-test-intro > p:not(.matrix-test-label) { color: #d5cde0; line-height: 1.55; margin: 0 0 18px; }
+.matrix-test-intro .btn { display: inline-flex; gap: 10px; align-items: center; }
+.matrix-test-intro small { display: block; margin-top: 10px; color: #bbb0c9; font-size: .82rem; }
+.matrix-test-terms { border-left: 1px solid #4f3d60; padding-left: clamp(20px, 3vw, 38px); }
+.matrix-test-terms h4 { margin: 0 0 12px; color: #f4edff; font-size: 1.08rem; }
+.matrix-test-terms .checks { margin: 0; }
+.matrix-test-terms .checks li { color: #d5cde0; line-height: 1.5; }
+.matrix-test-terms a { color: #d1b3ff; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 800px) {
+  .matrix-flow-links { display: none; }
+  .matrix-flow-hub { position: relative; top: auto; left: auto; transform: none; width: auto; margin: 4px auto 22px; }
+  .matrix-flow-nodes { display: flex; flex-direction: column; min-height: 0; gap: 10px; position: relative; padding-left: 14px; }
+  .matrix-flow-nodes::before { content: ""; position: absolute; top: -12px; bottom: 20px; left: 3px; width: 1px; background: #76569d; }
+  .matrix-flow-node { position: relative; padding: 14px; }
+  .matrix-flow-node::before { content: ""; position: absolute; width: 6px; height: 6px; left: -14px; top: 24px; border-radius: 50%; background: #bd99ff; }
+}
+@media (max-width: 700px) {
+  .matrix-test-offer { grid-template-columns: 1fr; gap: 20px; }
+  .matrix-test-terms { border-left: 0; border-top: 1px solid #4f3d60; padding: 18px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .matrix-flow-pulses path { animation: none; }
+}

@@ -64,6 +64,7 @@
   <link rel="stylesheet" href="/assets/matrix-bento.css?v=1">
   <link rel="stylesheet" href="/assets/css/matrix-night.css?v=1">
   <link rel="stylesheet" href="/assets/css/matrix-navigation-cases.css?v=2">
+  <link rel="stylesheet" href="/assets/css/matrix-center-flow.css?v=1">
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -285,42 +286,50 @@
           <p class="lead">De la première discussion au bilan, vous savez <mark class="matrix-highlight">où en est votre prospection</mark>.</p>
         </header>
 
-        <ol class="steps reveal">
-          <li class="step">
-            <span class="step-node" aria-hidden="true">1</span>
-            <strong class="matrix-step-title">On cadre ensemble</strong>
-            <p>On choisit votre cible, votre canal et l’objectif du mois de test.</p>
-          </li>
-          <li class="step">
-            <span class="step-node" aria-hidden="true">2</span>
-            <strong class="matrix-step-title">Je prépare et je lance</strong>
-            <p>Je prépare la liste, les messages et les appels, puis je lance la prospection.</p>
-          </li>
-          <li class="step">
-            <span class="step-node" aria-hidden="true">3</span>
-            <strong class="matrix-step-title">Je qualifie et je planifie</strong>
-            <p>Je vérifie le besoin, le budget et le calendrier avant de placer le rendez-vous dans votre agenda.</p>
-          </li>
-          <li class="step">
-            <span class="step-node step-node-end" aria-hidden="true">4</span>
-            <strong class="matrix-step-title">Suivi et bilan</strong>
-            <p>Je vous envoie un suivi chaque semaine. En fin de mois, on fait le bilan ensemble.</p>
-          </li>
-        </ol>
-
-        <div class="matrix-test-summary">
-          <h3>Un mois de test<span class="vd">.</span></h3>
-          <ul class="checks">
-            <li>Un objectif de rendez-vous fixé ensemble.</li>
-            <li>Un suivi chaque semaine et un bilan en fin de mois.</li>
-            <li>Si l’objectif convenu n’est pas atteint, je continue sans frais jusqu’à l’atteindre. Vous gardez la base créée. Les modalités figurent dans les <a href="/legal/conditions-generales">conditions générales</a>.</li>
-            <li>Si vous souhaitez poursuivre, nous pouvons augmenter le volume.</li>
-          </ul>
+        <div class="matrix-flow" data-matrix-flow>
+          <svg class="matrix-flow-links" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true">
+            <g class="matrix-flow-tracks">
+              <path d="M 330 88 C 402 88 392 180 450 180"/>
+              <path d="M 330 272 C 402 272 392 180 450 180"/>
+              <path d="M 670 88 C 598 88 608 180 550 180"/>
+              <path d="M 670 272 C 598 272 608 180 550 180"/>
+            </g>
+            <g class="matrix-flow-pulses">
+              <path pathLength="100" d="M 330 88 C 402 88 392 180 450 180"/>
+              <path pathLength="100" d="M 330 272 C 402 272 392 180 450 180"/>
+              <path pathLength="100" d="M 670 88 C 598 88 608 180 550 180"/>
+              <path pathLength="100" d="M 670 272 C 598 272 608 180 550 180"/>
+            </g>
+          </svg>
+          <div class="matrix-flow-hub" aria-hidden="true">
+            <span class="matrix-flow-hub-ring"><img src="/assets/img/matrix-logo.webp" alt="" width="42" height="42" loading="lazy"></span>
+            <strong>Matrix</strong><span>Pilotage centralisé</span>
+          </div>
+          <ol class="matrix-flow-nodes" aria-label="Les quatre étapes de la prospection">
+            <li class="matrix-flow-node"><span class="matrix-flow-number" aria-hidden="true">01</span><div><h3>On cadre ensemble</h3><p>On choisit votre cible, votre canal et l’objectif du mois de test.</p></div></li>
+            <li class="matrix-flow-node"><span class="matrix-flow-number" aria-hidden="true">02</span><div><h3>Je prépare et je lance</h3><p>Je prépare la liste, les messages et les appels, puis je lance la prospection.</p></div></li>
+            <li class="matrix-flow-node"><span class="matrix-flow-number" aria-hidden="true">03</span><div><h3>Je qualifie et je planifie</h3><p>Je vérifie le besoin, le budget et le calendrier avant de placer le rendez-vous dans votre agenda.</p></div></li>
+            <li class="matrix-flow-node"><span class="matrix-flow-number" aria-hidden="true">04</span><div><h3>Suivi et bilan</h3><p>Je vous envoie un suivi chaque semaine. En fin de mois, on fait le bilan ensemble.</p></div></li>
+          </ol>
         </div>
 
-        <div class="cta-row reveal">
-          <a class="btn btn-dark js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Réserver un échange de 20 min</a>
-          <span>Échange de 20 minutes, sans engagement.</span>
+        <div class="matrix-test-offer">
+          <div class="matrix-test-intro">
+            <p class="matrix-test-label"><span class="vdot" aria-hidden="true"></span> Le mois de test</p>
+            <h3>Testez votre prospection sur un mois<span class="vd">.</span></h3>
+            <p>On fixe un objectif ensemble. Vous suivez les rendez-vous et les avancées chaque semaine.</p>
+            <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de mon mois de test <span aria-hidden="true">↗</span></a>
+            <small>Échange de 20 minutes, sans engagement.</small>
+          </div>
+          <div class="matrix-test-terms">
+            <h4>Comment se passe le test</h4>
+            <ul class="checks">
+              <li>Un objectif de rendez-vous fixé ensemble.</li>
+              <li>Un suivi chaque semaine et un bilan en fin de mois.</li>
+              <li>Si l’objectif convenu n’est pas atteint, je continue sans frais jusqu’à l’atteindre. Vous gardez la base créée. Les modalités figurent dans les <a href="/legal/conditions-generales">conditions générales</a>.</li>
+              <li>Si vous souhaitez poursuivre, nous pouvons augmenter le volume.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -625,6 +634,7 @@
   <script src="/assets/matrix-bento.js?v=1" defer></script>
   <script src="/assets/matrix-folders.js?v=1" defer></script>
   <script src="/assets/js/matrix-copy-motion.js?v=1" defer></script>
+  <script src="/assets/js/matrix-center-flow.js?v=1" defer></script>
 </body>
 </html>
 
