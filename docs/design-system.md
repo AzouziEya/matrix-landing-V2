@@ -1,74 +1,66 @@
-# Design system Matrix™
+# Design system Matrix™ (V10)
 
-Référence de la direction artistique (refonte V5). Toute nouvelle section doit réutiliser ces tokens et composants, jamais des valeurs en dur.
+Principe unique : **un trait est une prise de contact, un point violet est un rendez-vous.** Le point vient du logo. Tout élément visuel nouveau doit servir cette lecture ou montrer une preuve.
 
-## Tokens (`assets/css/main.css` → `:root`)
+Fichiers : `assets/css/site.css` (accueil), `assets/css/legal.css` (pages légales et 404), `assets/js/site.js`.
+
+## Couleurs
 
 | Rôle | Variable | Valeur |
-|------|----------|--------|
-| Fond | `--bg` | `#07051a` |
-| Fond surélevé | `--bg-elev` | `#110b26` |
-| Accent primaire | `--accent` | `#6c47ff` |
-| Accent clair | `--accent-2` | `#9b7bff` |
-| Texte | `--fg` | `#f5f3ff` |
-| Texte secondaire | `--muted` | `#b3aacb` |
-| Texte tertiaire | `--faint` | `#867e9f` |
-| Succès / résultat | `--green` | `#4ade80` |
-| Alerte / « pas pour vous » | `--red` | `#f87171` |
-| Dégradé chiffres | `--num-grad` | blanc → `#c9b8ff` → `#8f6bff` |
-| Glass / bordure | `--glass` / `--border` | violet 5,5 % / 16 % |
+|---|---|---|
+| Fond sombre | `--noir` | `#0A0B0C` |
+| Fond sombre, section Eya | `--graphite` | `#16181A` |
+| Filets et reliefs sur sombre | `--relief` | `#25282C` |
+| Fond clair, texte sur sombre | `--blanc` | `#F1F2F3` |
+| Fond de la méthode | `--metal` | `#DDE0E3` |
+| Documents (fiches, capture) | `--papier` | `#FFFFFF` |
+| Texte secondaire | `--t2` | `#4E545B` sur clair, `#A7ADB4` sur sombre |
+| Rendez-vous, focus | `--pt` | `#7030CA` sur clair, `#9560E6` sur sombre |
 
-Espacements : échelle 8pt (`--s1` = 8px … `--s12` = 96px). Rayons : `--r-sm` / `--r-md` / `--r-lg`. Largeur max : `--maxw` 1160 px.
+Le violet ne sert ni aux fonds, ni aux titres, ni aux dégradés. Il signale un rendez-vous, un bouton de réservation ou le focus clavier.
+
+Rythme des fonds : hero et confiance (noir), solutions (blanc cassé), résultats (noir), méthode (métal), Eya (graphite), FAQ (blanc cassé), réservation et pied (noir).
 
 ## Typographie
 
-- **Display (titres, chiffres, boutons, eyebrows)** : `Sora` — 500 / 600 / 700.
-- **Body** : `Inter` — 400 / 500 / 600.
-- Hiérarchie : `h1` `clamp(35–58px)`, `h2` `clamp(27–42px)`, `h3` 18 px, texte 14–16 px, interligne 1,6.
+Archivo variable, seule famille, hébergée sur le site (`assets/fonts/`, licence OFL jointe). Graisses 400 à 650, largeurs 88 à 110 %. Le fichier est réduit aux caractères français : ni flèche, ni espace fine insécable (utiliser U+00A0 et des flèches SVG). « Archivo repli » cale Arial sur ses mesures pour éviter tout saut au chargement.
 
-## Composants réutilisables
+| Niveau | Taille | Réglage |
+|---|---|---|
+| h1 | 31 à 68 px | 620, largeur 106 % |
+| h2 | 32 à 48 px | 600, largeur 104 % |
+| h3 | 22 à 26 px | 600 |
+| Chiffre d'un cas | 72 à 200 px | 600, largeur 88 % |
+| Texte | 16 à 17 px | 400, 62 caractères au plus |
+| Légende | 14 px | largeur 94 % |
 
-| Composant | Classe | Usage |
-|-----------|--------|-------|
-| Repère de section | `.sec-index` | Numéro + intitulé au-dessus de chaque `h2` |
-| Card glass | `.card` | Base des cartes, hover qui monte de 3 px |
-| CTA primaire | `.btn.btn-primary` (`.btn-lg` / `.btn-sm`) | Ouvre la modale iClosed (`.js-book`) |
-| CTA secondaire | `.btn.btn-ghost` | « Découvrir la méthode » dans le hero |
-| Visuel système | `.sys-card` | Schéma animé canaux → Matrix → RDV du hero |
-| Stats | `.stats > .stat` | 4 KPI globaux, chiffres en dégradé |
-| Bande de logos | `.logos > .logos-track` | Défilement infini, pause au survol |
-| Bloc « En direct » | `.live`, `.live-card` | Barres, entonnoir, jauges de taux de réponse |
-| Études de cas | `.case`, `details.case-more` | Contexte / problème / mise en place / résultats |
-| Cartes expertise | `.offer` | Problème / mise en place / concret / bénéfice |
-| Chaîne de valeur | `.chain` | Actions → conversations → qualification → RDV |
-| Flux en étapes | `.flow` | 4 étapes reliées (desktop) |
-| Cartes cibles | `.icp-card` | Logo + canal + cible + KPI |
-| FAQ | `.faq details` | Objections traitées |
-| CTA flottant | `.sticky-cta` | Après le hero : barre en bas sur mobile, pastille en bas à droite sur bureau. Masqué sur `#reserver` |
-| Grille solutions | `.offer-grid.offer-grid-4` | 4 cartes en 2 colonnes |
-| Grille résultats | `.case-grid.case-grid-3` | 3 cartes études de cas (cible, prestation, résultat via `.case-dl`) |
-| Ligne CTA | `.section-cta` | Bouton + phrase de réassurance après une section |
-| Bento solutions | `.offer-grid-4.bento` | 4 cartes en 12 colonnes (7/5 puis 5/7) dès 1000 px, texte `.offer-text` et bénéfice |
-| Dossiers clients | `.case.folder`, `.folder-sum`, `.folder-body` | `details/summary` : KPI en tête, contexte, cible, prestation, résultats ; premier dossier ouvert par défaut |
-| Reflet CTA | `.btn-primary::after` | Shimmer discret, désactivé en `prefers-reduced-motion` |
-| FAQ accordéon | `.faq details` | Volet unique géré par `main.js` (un seul `details[open]`) |
+## Espacements et formes
+
+Conteneur de 1248 px, 12 colonnes, gouttière de 24 px. Marges latérales `--marge`, espace entre blocs `--bloc`. Rayons : 2 px pour les photos et documents, 10 px pour les boutons, 50 % pour les points. Une seule ombre, réservée aux documents posés sur la page (`.fiche`).
+
+## Composants
+
+| Composant | Classe | Règle |
+|---|---|---|
+| Bouton de réservation | `.btn.js-book` | Lien iClosed réel. Point violet qui s'étire en trait au survol. `data-cta-main` : le bouton de la navigation passe alors en contour |
+| Action secondaire | `.lien` | Texte souligné |
+| Preuve du hero | `.fiche.preuve` | 64 points, un par rendez-vous |
+| Ciblage | `.registre` | Tableau, noms masqués, lignes écartées barrées, mention « Exemple » |
+| Canaux | `.sequence` | Traits puis point |
+| Qualification | `.fiche-rdv` | Document annoté |
+| Suivi | `.trame` | Colonnes sans chiffre inventé |
+| Cas client | `.cas` + `details.dossier` | Cible, mission, période, source, « Comment lire ces chiffres ». Un seul dossier ouvert |
+| Relevé à l'échelle | `.releve` | Un signe par rendez-vous ou par appel, jamais un graphique décoratif |
+| Méthode | `.etapes` | Seule section numérotée |
+| Réservation | `dialog#resa` | iframe créée au clic, états `charge`, `lent`, `echec`, `accord`, `pret` |
+| Bouton fixe mobile | `#barre-cta` | Visible seulement si aucun autre bouton plein n'est à l'écran |
+
+Les 21 composants de 21st.dev étudiés ont servi de référence de structure (Facts Hero, Logo Cloud, How It Works, Accordion). Le code est écrit pour ce site : aucune dépendance.
 
 ## Règles
 
-- **Un seul CTA primaire** par écran. Libellés de réservation : « Réserver un échange », « Réserver un échange de 20 min », « Parler de ma prospection », « Évaluer mon projet », « Échanger avec Eya », « Choisir mon créneau ».
-- **Page compacte** : Hero, Solutions (`#solutions`), Résultats (`#resultats`), Méthode (`#methode`), Eya (`#eya`), FAQ (`#faq`), Réservation (`#reserver`).
-- **Zéro emoji** dans la copy, zéro tiret cadratin, vouvoiement.
-- **Lien iClosed unique** : `https://app.iclosed.io/e/matrix/matrix-session-strat-gique`.
-- **Animations** : `transform` / `opacity` uniquement, coupées par `prefers-reduced-motion`.
-- **CSP stricte** : images locales uniquement dans `assets/img/`.
-- **Icônes** : SVG inline uniquement (aucun symbole texte en guise d'icône).
-- **Modale** : piège de focus, Échap ferme, focus rendu au bouton d'origine.
-
-## Verre liquide (V8)
-
-- **Carte système du hero** : `assets/js/liquid-glass.js` dessine un verre liquide en WebGL2 derrière `.sys-card` (classe `lg-on`). Décor : orbes violets, indigo, cyan et vert, nappe lente, anneau lumineux, dans les teintes du site. Le verre ajoute réfraction sur le bord arrondi (épaisseur ≈ 1,15 × rayon), dispersion chromatique, flou doux, biseau et liseré spéculaire, reflet qui suit le pointeur. La carte garde son fond transparent et n'a plus de `backdrop-filter` : la toile WebGL fournit le verre. Sans WebGL2 ou en cas de perte de contexte, la carte reprend son style CSS d'origine.
-- **Cadence** : 60 i/s seulement quand le hero est visible et l'onglet actif ; une seule image en `prefers-reduced-motion` ; `preserveDrawingBuffer` garde la dernière image en pause.
-- **Autres surfaces** : `--lg-sheen` (reflet radial suivant le pointeur), `--lg-rim` (biseau : filet clair en haut, filet violet en bas) et `backdrop-filter: blur(26px) saturate(185%) brightness(1.07)`. Le pointeur met à jour `--lgx` / `--lgy` (une mise à jour par frame, au plus).
-- **Sélecteurs** : `.card`, `.flow-step`, `.test-guarantee`, `.test-scale`, `.faq`, `.book-card`, `.sticky-cta`, `.channels`, `.cookie-banner`, `.site-header`, `.btn-ghost`.
-- **Originalité** : effet inspiré par la démonstration *Liquid Glass* (rit3zh), réécrit sans dépendance ni copie de code ; ce dépôt n'a pas de licence.
-- **Réglages** : versions `assets/css/main.css?v=18` et `assets/js/liquid-glass.js?v=1`.
+- Animations : cinq, jouées une seule fois (point du logo, lignes barrées, traits, annotation, points des relevés). Rendu final identique sans JavaScript et avec `prefers-reduced-motion`.
+- Vouvoiement, phrases courtes, pas de tiret cadratin, pas d'emoji, pas de slogan sans information.
+- Toute illustration de travail porte « Exemple » ou « Schéma à l'échelle ».
+- Aucun style ni script dans le HTML : la CSP les bloque. Pas d'image `data:`.
+- Une image remplacée change de nom de fichier (cache d'un an).

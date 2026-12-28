@@ -1,0 +1,25 @@
+# Fichiers de travail : présents dans le dépôt, jamais servis en ligne.
+.github
+.editorconfig
+.gitignore
+README.md
+CHANGELOG.md
+docs
+canvas-21st
+tools
+
+# Visuels non utilisés par le site.
+assets/img/1300.webp
+assets/img/1395.webp
+assets/img/1745.webp
+assets/img/apres.webp
+assets/img/avant.webp
+assets/img/case-*.webp
+assets/img/impression.webp
+assets/img/kpi*.webp
+assets/img/method-creative.webp
+assets/img/retour-*.webp
+assets/img/riseup.webp
+assets/img/terrain-*.webp
+assets/img/eya-azouzi.webp
+assets/img/matrix-logo.webp

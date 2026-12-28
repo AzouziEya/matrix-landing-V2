@@ -4,6 +4,17 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### V10 : refonte intégrale
+- Nouvelle page d'accueil : hero avec preuve client, bande de confiance, quatre solutions illustrées, trois cas dépliables, méthode, Eya, questions, réservation.
+- Nouvelle direction artistique « un trait, un point », police Archivo hébergée sur le site, plus aucun appel à Google Fonts.
+- Réservation : fenêtre `dialog` native ouverte depuis tous les boutons, calendrier chargé au clic, messages d'attente et d'échec, lien direct permanent, focus rendu au bouton d'origine.
+- Corrections : débordement horizontal sur mobile, bouton du hero hors écran à 1440 × 900, bandeau cookies sur le bouton mobile, image manquante, identifiants dupliqués, bouton « Gérer mes cookies » des pages légales, contrastes.
+- Mois de test décrit comme un objectif, sans garantie, conformément aux conditions générales.
+- Pages légales : nouvelle présentation, texte juridique inchangé. Nouvelle page 404.
+- Sécurité : CSP sans `unsafe-inline`, documents de travail exclus du déploiement (`.vercelignore`).
+- Outils : serveur local, contrôles automatiques, version en un seul fichier.
+- Supprimés : `main.css`, `v9.css`, `main.js`, `v9.js`.
+
 ### V8 : verre liquide (réfraction WebGL, reflets du pointeur)
 - Hero : la carte « Le système Matrix » passe en verre liquide WebGL2 (`assets/js/liquid-glass.js`) : réfraction des lumières d'ambiance sur le bord arrondi, dispersion chromatique, biseau clair/sombre, liseré spéculaire et reflet qui suit le pointeur. Rendu mis en pause hors écran et onglet masqué, image fixe en mouvement réduit, repli automatique sur le verre CSS sans WebGL2.
 - Surfaces en verre (cartes bento, dossiers clients, étapes de la méthode, garantie, FAQ, carte de réservation, CTA flottant, pastille de canaux, bandeau cookies, header, bouton secondaire) : flou et saturation renforcés, biseau lumineux (haut clair, bas violet), reflet spéculaire qui suit le pointeur.
