@@ -1,0 +1,31 @@
+.matrix-bento { margin: 24px 0; }
+.matrix-bento .magic-bento__card {
+  background: radial-gradient(ellipse at 82% 0%, #35244f 0%, transparent 58%),
+    linear-gradient(155deg, #211a31, #15121e 78%);
+  box-shadow: inset 0 0 0 1px #3a2f50, 0 12px 28px rgba(0,0,0,.2);
+  color: #f5f0ff;
+  user-select: text;
+}
+.matrix-bento .magic-bento__card:focus-visible { outline: 2px solid #c5aaff; outline-offset: 3px; }
+.matrix-bento .magic-bento__content { padding: 20px; }
+.matrix-bento-inner { display: flex; flex-direction: column; height: 100%; gap: 8px; }
+.matrix-bento-number { color: #bca8ec; font-size: .72rem; font-weight: 600; letter-spacing: .12em; }
+.matrix-diagram { display: block; width: 100%; height: 104px; border-radius: 12px;
+  background: radial-gradient(ellipse at center, rgba(125,77,225,.19), transparent 70%),
+    linear-gradient(rgba(185,155,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(185,155,255,.07) 1px, transparent 1px);
+  background-size: auto, 20px 20px, 20px 20px;
+}
+.matrix-bento-inner h3 { color: #f5f0ff; font-size: clamp(1.05rem, 1.5vw, 1.4rem); line-height: 1.25; }
+.matrix-bento-inner p { color: #c9c1d9; font-size: .95rem; line-height: 1.5; }
+.matrix-bento-action { margin-top: auto; color: #c9b3ff; font-size: .88rem; font-weight: 600; }
+.matrix-bento .magic-bento__card:hover .matrix-bento-action { color: #fff; }
+.matrix-key-points[hidden], #matrix-bento[hidden] { display: none !important; }
+@media (max-width: 700px) {
+  .matrix-bento { grid-template-columns: minmax(0,1fr) !important; grid-auto-rows: auto !important; }
+  .matrix-bento .magic-bento__cell { grid-column: auto !important; grid-row: auto !important; }
+  .matrix-bento .magic-bento__card { min-height: 270px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .matrix-bento .magic-bento__cell { opacity: 1 !important; transform: none !important; }
+}
