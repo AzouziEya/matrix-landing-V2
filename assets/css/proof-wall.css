@@ -1,0 +1,33 @@
+/* Matrix original photo wall. Photos are existing Matrix assets. */
+.proof-wall-section { padding: clamp(32px, 5vw, 72px) 0; }
+.proof-wall-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
+.proof-wall-copy h3 { font-family: Sora, sans-serif; font-size: clamp(28px, 3.4vw, 48px); line-height: 1.12; letter-spacing: -.045em; margin: 16px 0; }
+.proof-wall-copy > p:not(.sec-label) { color: var(--muted, #b9b8c2); line-height: 1.65; max-width: 39ch; margin: 0 0 22px; }
+.proof-wall-wrap { position: relative; min-width: 0; }
+.proof-wall { position: relative; isolation: isolate; overflow: hidden; height: clamp(290px, 36vw, 470px); border: 1px solid rgba(183, 162, 240, .24); border-radius: 22px; background: #17151e; perspective: 1000px; }
+.proof-wall-plane { position: absolute; top: 50%; left: 50%; width: 125%; height: 190%; display: flex; gap: 12px; transform: translate(-50%, -50%) rotate(-13deg) rotateY(8deg); }
+.proof-wall-column { flex: 1 1 0; min-width: 0; overflow: hidden; }
+.proof-wall-track { display: flex; flex-direction: column; animation: matrix-wall-scroll 34s linear infinite; will-change: transform; }
+.proof-wall-column:nth-child(2) .proof-wall-track { animation-duration: 39s; }
+.proof-wall-column:nth-child(3) .proof-wall-track { animation-duration: 37s; }
+.proof-wall-column.reverse .proof-wall-track { animation-direction: reverse; }
+.proof-wall-group { display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; flex: none; }
+.proof-wall-group img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.08; object-fit: cover; border-radius: 10px; border: 1px solid rgba(235, 222, 255, .24); }
+.proof-wall::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgba(20,18,27,.56), transparent 22%, transparent 76%, rgba(20,18,27,.45)); }
+.proof-wall-toggle { position: absolute; z-index: 1; bottom: 12px; right: 12px; color: #fff; background: #24202f; border: 1px solid #6c617e; border-radius: 100px; padding: 8px 14px; cursor: pointer; font: inherit; font-size: 13px; }
+.proof-wall-toggle:focus-visible { outline: 2px solid #c6afff; outline-offset: 3px; }
+.proof-wall-wrap.is-paused .proof-wall-track { animation-play-state: paused; }
+@keyframes matrix-wall-scroll { to { transform: translateY(-50%); } }
+@media (hover: hover) { .proof-wall-wrap:hover .proof-wall-track { animation-play-state: paused; } }
+@media (max-width: 760px) {
+  .proof-wall-layout { grid-template-columns: 1fr; gap: 20px; }
+  .proof-wall { height: 290px; border-radius: 16px; }
+  .proof-wall-plane { width: 140%; gap: 8px; }
+  .proof-wall-group { gap: 8px; padding-bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .proof-wall-track { animation: none; will-change: auto; }
+  .proof-wall-toggle { display: none; }
+}
+
+.proof-wall-wrap.is-offscreen .proof-wall-track { animation-play-state: paused; }
