@@ -28,3 +28,7 @@ La lisibilité et la réservation guident les décisions. Le contenu reste visib
 ## Inspirations visuelles
 
 Les effets de texte décalé et de lumière sont des réalisations CSS propres à Matrix. Les composants officiels [Staggered Text](https://pro.reactbits.dev/docs/components/staggered-text), [Aurora Beam](https://pro.reactbits.dev/docs/components/aurora-beam) et [Voxel Arc](https://pro.reactbits.dev/docs/components/voxel-arc) ne sont pas installés. Leur installation exige une licence React Bits Pro disponible dans `REACTBITS_LICENSE_KEY`. Aucun secret ne doit être ajouté au dépôt. Le relief reste léger et évite un fond 3D supplémentaire.
+
+## Listes de résultats
+
+Les propositions de valeur et les résultats utilisent des listes courtes. Chaque dossier présente les faits disponibles et ouvre le détail du cas. Les cartes entrent une seule fois à l’écran, sans fil de notifications simulé. Cette animation est une réalisation Matrix inspirée du principe d’[Animated List](https://pro.reactbits.dev/docs/components/animated-list). Le composant officiel nécessite la licence React Bits Pro.

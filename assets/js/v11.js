@@ -4,7 +4,6 @@
 (function () {
   "use strict";
 
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Année du pied de page ---------- */
   var yearEl = document.getElementById("footer-year");
@@ -116,109 +115,6 @@
       faqItems.forEach(function (other) { if (other !== item) other.open = false; });
     });
   });
-
-  /* Carrousel Matrix, adapté du principe de Carousel de React Bits.
-     Défilement natif, navigation explicite et une seule fiche active. */
-  var track = document.getElementById("gallery-track");
-  if (track) {
-    var cards = Array.from(track.querySelectorAll(".case-card"));
-    var dots = Array.from(document.querySelectorAll(".gallery-dots .g-dot"));
-    var idxEl = document.getElementById("gallery-idx");
-    var prevBtn = document.querySelector('[data-gallery="prev"]');
-    var nextBtn = document.querySelector('[data-gallery="next"]');
-    var current = 0, requested = null, settleTimer = 0, queued = false;
-    function update(i) {
-      current = i;
-      if (idxEl) idxEl.textContent = String(i + 1).padStart(2, "0");
-      dots.forEach(function (dot, n) {
-        dot.classList.toggle("is-active", n === i);
-        if (n === i) dot.setAttribute("aria-current", "true");
-        else dot.removeAttribute("aria-current");
-      });
-      if (prevBtn) prevBtn.disabled = i === 0;
-      if (nextBtn) nextBtn.disabled = i === cards.length - 1;
-
-    }
-    function position(i) {
-      return cards[i].getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
-    }
-    function nearest() {
-      var best = 0, distance = Infinity;
-      cards.forEach(function (_, i) {
-        var d = Math.abs(position(i) - track.scrollLeft);
-        if (d < distance) { best = i; distance = d; }
-      });
-      return best;
-    }
-    function goTo(i) {
-      if (!cards.length) return;
-      i = Math.max(0, Math.min(cards.length - 1, i));
-      requested = i;
-      update(i);
-      track.scrollTo({ left: position(i), behavior: reduceMotion ? "auto" : "smooth" });
-      window.clearTimeout(settleTimer);
-      settleTimer = window.setTimeout(settle, 180);
-    }
-    function settle() {
-      requested = null;
-      if (cards.length) update(nearest());
-    }
-    track.addEventListener("scroll", function () {
-      window.clearTimeout(settleTimer);
-      settleTimer = window.setTimeout(settle, 140);
-      if (requested !== null || queued) return;
-      queued = true;
-      window.requestAnimationFrame(function () {
-        queued = false;
-        if (requested === null && cards.length) update(nearest());
-      });
-    }, { passive: true });
-    var drag = null, suppressClick = false;
-    track.addEventListener("pointerdown", function (event) {
-      requested = null;
-      if (event.pointerType !== "mouse" || event.button !== 0) return;
-      drag = { id: event.pointerId, x: event.clientX, left: track.scrollLeft, moved: false };
-      suppressClick = false;
-    });
-    track.addEventListener("pointermove", function (event) {
-      if (!drag || event.pointerId !== drag.id) return;
-      var delta = event.clientX - drag.x;
-      if (!drag.moved && Math.abs(delta) < 6) return;
-      if (!drag.moved) {
-        drag.moved = true;
-        track.setPointerCapture(event.pointerId);
-        track.classList.add("is-dragging");
-      }
-      event.preventDefault();
-      track.scrollLeft = drag.left - delta;
-    });
-    function endDrag(event) {
-      if (!drag || event.pointerId !== drag.id) return;
-      suppressClick = drag.moved;
-      drag = null;
-      track.classList.remove("is-dragging");
-    }
-    track.addEventListener("pointerup", endDrag);
-    track.addEventListener("pointercancel", endDrag);
-    track.addEventListener("lostpointercapture", endDrag);
-    track.addEventListener("click", function (event) {
-      if (suppressClick) { event.preventDefault(); event.stopPropagation(); suppressClick = false; }
-    }, true);
-    if (prevBtn) prevBtn.addEventListener("click", function () { goTo(current - 1); });
-    if (nextBtn) nextBtn.addEventListener("click", function () { goTo(current + 1); });
-    dots.forEach(function (dot, i) { dot.addEventListener("click", function () { goTo(i); }); });
-    track.addEventListener("keydown", function (event) {
-      if (event.target !== track) return;
-      if (event.key === "ArrowRight") { event.preventDefault(); goTo(current + 1); }
-      else if (event.key === "ArrowLeft") { event.preventDefault(); goTo(current - 1); }
-      else if (event.key === "Home") { event.preventDefault(); goTo(0); }
-      else if (event.key === "End") { event.preventDefault(); goTo(cards.length - 1); }
-    });
-    window.addEventListener("resize", function () {
-      if (cards.length) track.scrollTo({ left: position(current), behavior: "auto" });
-    });
-    if (cards.length) update(nearest());
-  }
 
   /* ---------- Dossiers clients (dialogue) ---------- */
   var caseDialog = document.getElementById("case-dialog");
@@ -349,4 +245,20 @@
   wall.addEventListener("pointercancel", stop);
   wall.addEventListener("lostpointercapture", stop);
   wall.addEventListener("pointerleave", function () { if (drag && !drag.active) drag = null; });
+})();
+
+/* Entrée légère des cartes de résultats, une seule fois. */
+(function () {
+  "use strict";
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var list = document.querySelector(".matrix-result-list");
+  if (!list) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-entered");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+  observer.observe(list);
 })();

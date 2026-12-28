@@ -58,8 +58,8 @@
   <link rel="stylesheet" href="/assets/css/matrix-ui.css?v=1">
   <link rel="stylesheet" href="/assets/css/proof-wall.css?v=2">
   <link rel="stylesheet" href="/assets/css/matrix-accessible.css?v=3">
-<noscript><style>.matrix-journey-tabs{display:none}.matrix-journey-panel[hidden]{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:24px}</style></noscript>
-  <noscript><style>.matrix-journey-tabs { display: none; }</style></noscript>
+  <link rel="stylesheet" href="/assets/css/matrix-values.css?v=1">
+<noscript><style>.matrix-journey-tabs { display: none; }</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -166,7 +166,7 @@
             <span class="microlabel">Résultat client</span>
             <img src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="132" height="31" loading="lazy" decoding="async">
           </div>
-          <p class="proof-big"><b>64 RDV</b> en 30 jours <i aria-hidden="true">·</i> <b>13 000 €</b> signés le premier mois</p>
+          <p class="proof-big"><b>+64 RDV</b> en 30 jours <i aria-hidden="true">·</i> <b>13 000 €</b> signés le premier mois</p>
           <a class="link-arrow" href="#resultats" data-open-case="riseup">Voir le dossier Riseup
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -179,32 +179,16 @@
       <div class="container">
         <header class="sec-head split reveal">
           <div>
-            <p class="sec-label"><span class="vdot" aria-hidden="true"></span>01 <span class="slash" aria-hidden="true">/</span> Les solutions</p>
             <h2 id="solutions-title">Je prends en charge votre prospection<span class="vd">.</span></h2>
           </div>
-          <p class="lead">Vous validez votre cible. Je contacte les décideurs, je relance et je transmets les rendez-vous à votre équipe.</p>
+          <p class="lead">Vous validez la cible. Je m’occupe de la prospection jusqu’au rendez-vous.</p>
         </header>
 
-        <div class="matrix-journey" data-matrix-journey>
-          <div class="matrix-journey-tabs" role="tablist" aria-label="Étapes de la prospection">
-            <button type="button" role="tab" id="journey-tab-1" aria-controls="journey-panel-1" aria-selected="true"><span>01</span> Ciblage</button>
-            <button type="button" role="tab" id="journey-tab-2" aria-controls="journey-panel-2" aria-selected="false" tabindex="-1"><span>02</span> Prospection</button>
-            <button type="button" role="tab" id="journey-tab-3" aria-controls="journey-panel-3" aria-selected="false" tabindex="-1"><span>03</span> Rendez-vous</button>
-          </div>
-          <div class="matrix-journey-panel" id="journey-panel-1" role="tabpanel" aria-labelledby="journey-tab-1">
-            <div class="matrix-journey-copy"><p class="matrix-eyebrow">01 / Ciblage</p><h3>Identifier les bons décideurs</h3><p>Je prépare une liste d’entreprises et de décideurs adaptée à votre offre.</p></div>
-            <div class="matrix-journey-visual" aria-hidden="true"><div class="matrix-example"><small>Exemple de ciblage</small><b>Entreprise recherchée</b><span>Secteur · Taille · Zone</span><hr><b>Décideur</b><span>Fonction · Coordonnées</span></div></div>
-          </div>
-          <div class="matrix-journey-panel" id="journey-panel-2" role="tabpanel" aria-labelledby="journey-tab-2">
-            <div class="matrix-journey-copy"><p class="matrix-eyebrow">02 / Prospection</p><h3>Engager la conversation</h3><p>Je contacte les décideurs sur LinkedIn et par téléphone, puis je relance les échanges.</p></div>
-            <div class="matrix-journey-visual" aria-hidden="true"><div class="matrix-example"><small>Exemple de séquence</small><b>LinkedIn</b><span>Premier contact personnalisé</span><hr><b>Téléphone</b><span>Appel et suivi de l’échange</span></div></div>
-          </div>
-          <div class="matrix-journey-panel" id="journey-panel-3" role="tabpanel" aria-labelledby="journey-tab-3">
-            <div class="matrix-journey-copy"><p class="matrix-eyebrow">03 / Rendez-vous</p><h3>Préparer le rendez-vous</h3><p>Je vérifie les critères convenus et je transmets le contexte à votre équipe.</p></div>
-            <div class="matrix-journey-visual" aria-hidden="true"><div class="matrix-example"><small>Exemple de fiche RDV</small><b>Échange qualifié</b><span>Besoin · Budget · Calendrier</span><hr><b>Votre agenda</b><span>Contexte transmis à l’équipe</span></div></div>
-          </div>
-          <p class="matrix-example-note">Visuels illustratifs du parcours de prospection.</p>
-        </div>
+        <ul class="matrix-key-points" aria-label="Ce que Matrix prend en charge">
+          <li><strong>Un ciblage adapté</strong><span>Une liste de décideurs alignée sur votre offre.</span></li>
+          <li><strong>Des échanges personnalisés</strong><span>Messages LinkedIn, appels et relances.</span></li>
+          <li><strong>Des rendez-vous qualifiés</strong><span>Le besoin, le budget et le contexte transmis à votre équipe.</span></li>
+        </ul>
         <div class="cta-row reveal">
           <a class="btn btn-dark js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Parler de ma prospection</a>
           <span>20 minutes pour voir si Matrix correspond à votre marché.</span>
@@ -218,91 +202,31 @@
       <div class="container">
         <header class="sec-head split reveal">
           <div>
-            <p class="sec-label"><span class="vdot" aria-hidden="true"></span>02 <span class="slash" aria-hidden="true">/</span> Les résultats</p>
-            <h2 id="results-title">Des résultats concrets, sur des cibles réelles<span class="vd">.</span></h2>
+            <h2 id="results-title">Résultats clients<span class="vd">.</span></h2>
           </div>
-          <p class="lead">Trois missions, trois marchés. Ouvrez un dossier pour voir ce qui a été fait et les résultats obtenus.</p>
+          <p class="lead">Trois missions et les résultats obtenus.</p>
         </header>
 
-        <div class="gallery reveal" role="region" aria-roledescription="carrousel" aria-label="Études de cas clients">
-          <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Dossiers clients, faites défiler ou utilisez les flèches gauche et droite">
-            <article class="case-card case-riseup" data-case="riseup" aria-label="Riseup Consulting, dossier 1 sur 3">
-              <div class="case-visual">
-                <figure class="cv-shot">
-                  <img src="/assets/img/case-64rdv.webp" alt="Capture : 64 rendez-vous qualifiés bookés en 30 jours" width="1150" height="654" loading="lazy" decoding="async">
-                </figure>
-                <span class="cv-glow" aria-hidden="true"></span>
-              </div>
-              <div class="case-body">
-                <div class="case-top">
-                  <img class="case-logo" src="/assets/img/logos/riseup.webp" alt="Riseup Consulting" width="118" height="28" loading="lazy" decoding="async">
-                  <span class="chip">Multicanal</span>
-                </div>
-                <div class="case-kpis">
-                  <p class="kpi-xl"><b>+64 RDV</b><span>en 30 jours</span></p>
-                  <p class="kpi-lg"><b>13 000 €</b><span>signés le 1<sup>er</sup> mois</span></p>
-                  <p class="kpi-sm">67 % de taux de réponse</p>
-                </div>
-                <button class="case-open" type="button" data-case-open="riseup">Ouvrir le dossier
-                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </button>
-              </div>
-            </article>
-
-            <article class="case-card case-franceia light" data-case="franceia" aria-label="France IA, dossier 2 sur 3">
-              <div class="case-visual">
-                <div class="cf-funnel" aria-hidden="true">
-                  <div class="cf-row cf-r1"><span>162</span><i>RDV posés</i></div>
-                  <div class="cf-row cf-r2"><span>19</span><i>ventes</i></div>
-                  <div class="cf-row cf-r3"><span>32 350 €</span><i>de CA client</i></div>
-                </div>
-                <span class="cf-date">Au 23 novembre 2026</span>
-              </div>
-              <div class="case-body">
-                <div class="case-top">
-                  <img class="case-logo" src="/assets/img/logos/franceia.webp" alt="France IA" width="108" height="28" loading="lazy" decoding="async">
-                  <span class="chip chip-dark">Warm call</span>
-                </div>
-                <div class="case-kpis">
-                  <p class="kpi-xl"><b>162 RDV</b><span>posés</span></p>
-                  <p class="kpi-lg"><b>19 ventes</b><span>· 32 350 € de CA client</span></p>
-                  <p class="kpi-sm">Record de 17 RDV sur une journée</p>
-                </div>
-                <button class="case-open" type="button" data-case-open="franceia">Ouvrir le dossier
-                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </button>
-              </div>
-            </article>
-
-            <article class="case-card case-wattlift" data-case="wattlift" aria-label="Wattlift, dossier 3 sur 3">
-              <div class="case-visual">
-                <div class="cw-dial" aria-hidden="true">
-                  <span class="cw-ring cw-ring1"></span>
-                  <span class="cw-ring cw-ring2"></span>
-                  <span class="cw-core">50<small>appels / jour</small></span>
-                  <span class="cw-ticks"></span>
-                </div>
-                <span class="cw-note">Environ 670 appels sur 14 sessions</span>
-              </div>
-              <div class="case-body">
-                <div class="case-top">
-                  <img class="case-logo lg-sq" src="/assets/img/logos/wattlift.webp" alt="Wattlift" width="30" height="29" loading="lazy" decoding="async">
-                  <span class="chip">Cold call</span>
-                </div>
-                <div class="case-kpis">
-                  <p class="kpi-xl"><b>10 RDV</b><span>le 1<sup>er</sup> mois</span></p>
-                  <p class="kpi-lg kpi-renew"><span class="vdot" aria-hidden="true"></span>Mission renouvelée</p>
-                  <p class="kpi-sm">Dirigeants d'installateurs photovoltaïque et rénovation énergétique</p>
-                </div>
-                <button class="case-open" type="button" data-case-open="wattlift">Ouvrir le dossier
-                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </button>
-              </div>
-            </article>
-          </div>
-
-          <p class="gallery-hint">Faites défiler pour découvrir les trois missions.</p>
-        </div>
+        <ul class="matrix-result-list" aria-label="Résultats des missions clients">
+          <li class="matrix-result-item" data-result-item style="--item-index:0">
+            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/riseup.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Riseup Consulting</strong><span>Multicanal</span></div></div>
+            <p class="matrix-result-metric"><b>64 RDV</b><span>en 30 jours</span></p>
+            <ul class="matrix-result-points"><li>Prospection de dirigeants B2B</li><li>13 000 € signés le premier mois</li></ul>
+            <button type="button" class="matrix-result-link" data-case-open="riseup" aria-label="Voir le dossier Riseup Consulting">Voir le dossier <span aria-hidden="true">→</span></button>
+          </li>
+          <li class="matrix-result-item" data-result-item style="--item-index:1">
+            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/franceia.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>France IA</strong><span>Demandes entrantes</span></div></div>
+            <p class="matrix-result-metric"><b>162 RDV</b><span>posés au 23 novembre 2026</span></p>
+            <ul class="matrix-result-points"><li>Rappel et qualification des demandes de démo</li><li>19 ventes · 32 350 € de CA client</li></ul>
+            <button type="button" class="matrix-result-link" data-case-open="franceia" aria-label="Voir le dossier France IA">Voir le dossier <span aria-hidden="true">→</span></button>
+          </li>
+          <li class="matrix-result-item" data-result-item style="--item-index:2">
+            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/wattlift.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Wattlift</strong><span>Appels sortants</span></div></div>
+            <p class="matrix-result-metric"><b>10 RDV</b><span>le premier mois</span></p>
+            <ul class="matrix-result-points"><li>Ciblage des dirigeants en rénovation énergétique</li><li>Mission renouvelée</li></ul>
+            <button type="button" class="matrix-result-link" data-case-open="wattlift" aria-label="Voir le dossier Wattlift">Voir le dossier <span aria-hidden="true">→</span></button>
+          </li>
+        </ul>
 
         <p class="proof-disclaimer reveal">Cas clients réels et documentés. Résultats individuels, variables selon la mission et non représentatifs d'une moyenne. <a href="/legal/avertissement-resultats">Avertissement complet sur les résultats</a>.</p>
 
@@ -318,7 +242,6 @@
       <div class="container">
         <header class="sec-head split reveal">
           <div>
-            <p class="sec-label"><span class="vdot" aria-hidden="true"></span>03 <span class="slash" aria-hidden="true">/</span> La méthode</p>
             <h2 id="methode-title">Une prospection pilotée de bout en bout<span class="vd">.</span></h2>
           </div>
           <p class="lead">De la première discussion au bilan, vous savez où en est votre prospection.</p>
@@ -327,53 +250,34 @@
         <ol class="steps reveal">
           <li class="step">
             <span class="step-node" aria-hidden="true">1</span>
-            <span class="step-tag">Étape 1</span>
-            <h3>On cadre ensemble</h3>
+            <strong class="matrix-step-title">On cadre ensemble</strong>
             <p>On choisit votre cible, votre canal et l’objectif du mois de test.</p>
           </li>
           <li class="step">
             <span class="step-node" aria-hidden="true">2</span>
-            <span class="step-tag">Étape 2</span>
-            <h3>Je prépare et je lance</h3>
+            <strong class="matrix-step-title">Je prépare et je lance</strong>
             <p>Je prépare la liste, les messages et les appels, puis je lance la prospection.</p>
           </li>
           <li class="step">
             <span class="step-node" aria-hidden="true">3</span>
-            <span class="step-tag">Étape 3</span>
-            <h3>Je qualifie et je planifie</h3>
+            <strong class="matrix-step-title">Je qualifie et je planifie</strong>
             <p>Je vérifie le besoin, le budget et le calendrier avant de placer le rendez-vous dans votre agenda.</p>
           </li>
           <li class="step">
             <span class="step-node step-node-end" aria-hidden="true">4</span>
-            <span class="step-tag">Étape 4</span>
-            <h3>Suivi et bilan</h3>
+            <strong class="matrix-step-title">Suivi et bilan</strong>
             <p>Je vous envoie un suivi chaque semaine. En fin de mois, on fait le bilan ensemble.</p>
           </li>
         </ol>
 
-        <div class="deal-grid">
-          <div class="deal-main reveal">
-            <span class="deal-big">1 mois</span>
-            <h3>On démarre par un mois de test<span class="vd">.</span></h3>
-            <p>On fixe ensemble un <b>objectif de rendez-vous</b> pour le mois. Vous décidez ensuite de la suite.</p>
-            <ul class="checks">
-              <li>Un objectif de RDV fixé ensemble dès le départ</li>
-              <li>Base de prospects créée sur mesure pour votre cible</li>
-              <li>Campagnes et appels lancés et pilotés au quotidien</li>
-              <li>Suivi chaque semaine, bilan en fin de mois</li>
-              <li>Sans engagement long terme : on continue si ça marche</li>
-            </ul>
-          </div>
-          <div class="deal-side">
-            <div class="deal-card reveal">
-              <h3>Garantie résultat</h3>
-              <p>Si l'objectif de rendez-vous convenu n'est pas atteint à la fin du mois, je continue sans frais jusqu'à l'atteindre. Vous gardez la base créée. Le cadre exact figure dans la proposition et les <a href="/legal/conditions-generales">conditions générales</a>.</p>
-            </div>
-            <div class="deal-card reveal">
-              <h3>Puis on scale</h3>
-              <p>Si les résultats sont au rendez-vous, on augmente le volume. Une équipe d’appels formée peut renforcer la mission.</p>
-            </div>
-          </div>
+        <div class="matrix-test-summary">
+          <h3>Un mois de test<span class="vd">.</span></h3>
+          <ul class="checks">
+            <li>Un objectif de rendez-vous fixé ensemble.</li>
+            <li>Un suivi chaque semaine et un bilan en fin de mois.</li>
+            <li>Si l’objectif convenu n’est pas atteint, je continue sans frais jusqu’à l’atteindre. Vous gardez la base créée. Les modalités figurent dans les <a href="/legal/conditions-generales">conditions générales</a>.</li>
+            <li>Si vous souhaitez poursuivre, nous pouvons augmenter le volume.</li>
+          </ul>
         </div>
 
         <div class="cta-row reveal">
@@ -397,17 +301,15 @@
             <figcaption>Eya Azouzi <span aria-hidden="true">·</span> Fondatrice de Matrix™</figcaption>
           </figure>
           <div class="founder-copy">
-            <p class="sec-label reveal"><span class="vdot" aria-hidden="true"></span>04 <span class="slash" aria-hidden="true">/</span> Votre interlocutrice</p>
             <h2 id="eya-title" class="reveal">Votre interlocutrice,<br>Eya Azouzi<span class="vd">.</span></h2>
-            <p class="founder-text reveal">Je suis Eya, fondatrice de Matrix. Je travaille directement avec vous sur votre prospection et je reste votre interlocutrice tout au long de la mission.</p>
-            <p class="founder-text reveal">Depuis 3 ans, j’aide des PME et agences B2B à obtenir des rendez-vous qualifiés grâce à LinkedIn et aux appels.</p>
+            <p class="founder-text reveal">Je suis Eya, fondatrice de Matrix. Je travaille directement avec vous sur votre prospection B2B, du ciblage au bilan.</p>
             <div class="founder-badges reveal">
               <span class="badge"><span class="vdot" aria-hidden="true"></span>TOP 20 Favikon Belgium <span class="sep" aria-hidden="true">·</span> catégorie Sales</span>
             </div>
             <ul class="founder-points reveal">
               <li>
                 <span class="fpx" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="M20 11a8 8 0 0 0-14.9-3M4 13a8 8 0 0 0 14.9 3M4 4v4h4M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                <div><b>Un suivi chaque semaine</b><span>Un point chaque semaine et un bilan en fin de mois.</span></div>
+                <div><b>Un suivi régulier</b><span>Un point chaque semaine et un bilan en fin de mois.</span></div>
               </li>
               <li>
                 <span class="fpx" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -431,7 +333,6 @@
       <div class="proof-wall-section">
         <div class="container proof-wall-layout">
           <div class="proof-wall-copy">
-            <p class="sec-label"><span class="vdot" aria-hidden="true"></span>Sur le terrain</p>
             <h3>Une présence à vos côtés<span class="vd">.</span></h3>
             <p>Quelques rencontres et échanges professionnels au fil de mes missions.</p>
             <a class="btn btn-primary js-book" href="https://app.iclosed.io/e/matrix/matrix-session-strat-gique" rel="noopener">Échanger avec Eya</a>
@@ -458,7 +359,6 @@
       <div class="container">
         <div class="faq-grid">
           <div class="faq-intro reveal">
-            <p class="sec-label"><span class="vdot" aria-hidden="true"></span>05 <span class="slash" aria-hidden="true">/</span> FAQ</p>
             <h2 id="faq-title">Ce qu'il faut savoir avant de démarrer<span class="vd">.</span></h2>
             <p class="lead">Une autre question ? Parlons-en pendant l’échange de 20 minutes.</p>
           </div>
@@ -493,7 +393,6 @@
       <div class="reserve-orb" aria-hidden="true"></div>
       <div class="container">
         <header class="sec-head center reveal">
-          <p class="sec-label"><span class="vdot" aria-hidden="true"></span>06 <span class="slash" aria-hidden="true">/</span> La prochaine étape</p>
           <h2 id="reserver-title">Parlons de votre développement commercial<span class="vd">.</span></h2>
           <p class="lead">En 20 minutes, nous regardons votre offre, votre cible et le canal qui peut convenir à votre marché.</p>
         </header>
@@ -502,10 +401,10 @@
             <span class="badge"><span class="vdot" aria-hidden="true"></span>Session stratégique <span class="sep" aria-hidden="true">·</span> 20 min</span>
             <h3 class="book-card-title">Ce que nous regardons ensemble<span class="vd">.</span></h3>
             <ul class="checks">
-              <li>Une lecture claire de votre offre et de votre cible</li>
-              <li>Le canal adapté à votre marché : LinkedIn, appels ou multicanal</li>
-              <li>Un objectif de rendez-vous réaliste pour un mois de test</li>
-              <li>Une réponse franche : je vous dis si Matrix peut vous aider</li>
+              <li>Votre offre et votre cible</li>
+              <li>Les canaux adaptés à votre marché</li>
+              <li>Un objectif de rendez-vous pour le mois de test</li>
+              <li>Une réponse claire sur ce que Matrix peut apporter</li>
             </ul>
             <p class="book-human"><span class="vdot" aria-hidden="true"></span>Je prends peu d'accompagnements en parallèle pour garder la qualité.</p>
           </div>
@@ -683,8 +582,7 @@
     </div>
   </template>
 
-  <script src="/assets/js/v11.js?v=2" defer></script>
-  <script src="/assets/js/matrix-interactions.js?v=1" defer></script>
+  <script src="/assets/js/v11.js?v=3" defer></script>
 </body>
 </html>
 
