@@ -269,3 +269,175 @@ main .lead { max-width: 56ch; }
     padding: 0;
   }
 }
+
+/* ==========================================================================
+   CORRECTIONS AUDIT — débordement, pastilles, surtitres, coches,
+   espacements, coins, dégradés et ombres
+   ========================================================================== */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+}
+
+/* 1. Plus de débordement horizontal sur mobile (orbite et halos décoratifs). */
+.reserve-sec,
+.founder-sec,
+.matrix-hero { overflow: hidden; }
+.reserve-orb { max-width: 100%; }
+
+/* 2. En-tête sans pastille : liens et bouton à coins discrets. */
+.site-header .header-nav {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  gap: 2px;
+}
+.site-header .header-nav a {
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+.site-header .btn.header-cta {
+  border-radius: 12px;
+  padding: 8px 14px;
+}
+.site-header .nav-cta-arrow {
+  width: 22px;
+  height: 22px;
+  border-radius: 8px;
+  background: transparent;
+}
+
+/* 3. Surtitres : casse naturelle, moins de capitales. */
+.logos-label,
+.microlabel,
+.matrix-eyebrow,
+.matrix-test-label,
+.fil-sector,
+.fil-cue,
+.fil-dl dt,
+.footer-title {
+  text-transform: none;
+  letter-spacing: .02em;
+}
+.fil-dl dt { font-size: .8rem; letter-spacing: .02em; }
+.footer-title { color: var(--text); font-size: .92rem; letter-spacing: 0; }
+.matrix-eyebrow { font-size: .82rem; letter-spacing: .04em; }
+
+/* 4. Puces sans coche : simples points violets, comme le fil des résultats. */
+.checks { gap: var(--space-2); }
+.checks li {
+  padding-left: 16px;
+  font-size: .92rem;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+.checks li::before {
+  left: 0;
+  top: .62em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  border: 0;
+  background: #b596ff;
+  box-shadow: 0 0 9px rgba(181, 150, 255, .45);
+}
+.checks li::after { display: none; }
+
+/* 5. Espacements normalisés sur l’échelle 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 96. */
+.sec-head { margin-bottom: var(--space-12); }
+.proof-line { gap: var(--space-4) var(--space-8); }
+.founder-badges { margin: 0 0 var(--space-6); }
+.founder-points { gap: var(--space-4); margin: 0 0 var(--space-6); }
+.founder-kpis { gap: var(--space-6) var(--space-8); margin-top: var(--space-6); }
+.founder-text { margin-bottom: var(--space-4); }
+.book-kicker { margin: 0 0 var(--space-4); }
+.book-human { margin-top: var(--space-4); }
+.book-card-main { padding: clamp(24px, 3vw, 48px); }
+.book-card-action { padding: clamp(24px, 3vw, 48px) var(--space-8); gap: var(--space-4); }
+.matrix-key-points { gap: var(--space-8); margin: 0 0 var(--space-8); }
+.matrix-test-offer { gap: var(--space-12); padding: clamp(24px, 3vw, 48px); }
+.matrix-test-intro h3 { margin: 0 0 var(--space-3); }
+.matrix-test-intro > p:not(.matrix-test-label) { margin: 0 0 var(--space-6); }
+.matrix-test-intro small { margin-top: var(--space-3); }
+.fil-kpis li { padding: 0 var(--space-6); }
+.fil-note { margin: 0 0 var(--space-4); }
+.fil-dl > div { gap: var(--space-4); padding: var(--space-3) 0; }
+.fil-benefit { margin-top: var(--space-3); }
+.fil-points { margin-top: var(--space-4); gap: var(--space-2); }
+.fil-shot { margin: var(--space-6) 0 0; }
+.fil-cta { gap: var(--space-3) var(--space-4); margin-top: var(--space-6); }
+.faq { gap: var(--space-1); }
+.faq summary { padding: var(--space-4) 44px var(--space-4) 0; }
+.faq-a { padding: 0 0 var(--space-4); }
+
+/* 6. Coins calmés : deux rayons de surface (16 et 12), plus de 26 px. */
+.book-card,
+.proof-wall,
+.matrix-test-offer { border-radius: 16px; }
+.proof-tile,
+.book-mini,
+.fil-shot img { border-radius: 12px; }
+.btn,
+.btn-primary,
+.btn-dark,
+.btn.js-book { border-radius: 12px; }
+.matrix-flow-hub-ring { box-shadow: none; }
+
+/* 7. Dégradés calmés : surfaces unies, seul le hero garde son halo. */
+.book-card,
+.matrix-test-offer { background: #20162e; }
+.book-card-action { background: transparent; }
+.matrix-highlight { background: rgba(148, 95, 243, .22); }
+.matrix-flow-hub-ring {
+  background: #2a2038;
+  border-color: #8b6cbd;
+  box-shadow: none;
+}
+.fp-dot { background: #7542e5; box-shadow: none; }
+.proof-tile figcaption { background: linear-gradient(transparent, rgba(0, 0, 0, .78)); }
+
+/* 8. Ombres calmées : une ombre douce sur les deux grandes surfaces et le portrait. */
+.site-header .header-inner,
+.site-header.scrolled .header-inner { box-shadow: none; }
+.matrix-portrait-orbit,
+.matrix-portrait-mark,
+.fil-shot img,
+.book-mini,
+.proof-tile { box-shadow: none; }
+.matrix-portrait-frame { box-shadow: 0 16px 32px rgba(0, 0, 0, .28); }
+.fp-frame { box-shadow: 0 24px 56px rgba(0, 0, 0, .4); }
+.book-card { box-shadow: 0 16px 40px rgba(0, 0, 0, .26); }
+.fil-node { box-shadow: 0 0 0 4px #100d18; }
+.fil-points li::before { box-shadow: none; }
+.checks li::before { box-shadow: none; }
+
+@media (max-width: 760px) {
+  .sec-head { margin-bottom: var(--space-8); }
+  .book-card-action { padding: var(--space-6); }
+  .matrix-test-offer { gap: var(--space-6); }
+}
+@media (max-width: 700px) {
+  .matrix-test-offer { gap: var(--space-6); }
+}
+
+/* Carte de réservation sur mobile : pas de filet horizontal entre les deux blocs. */
+@media (max-width: 760px) {
+  .book-card-main { border-right: 0; border-bottom: 0; }
+}
+
+/* Derniers détails : légendes de photos et chiffres forts sans dégradé. */
+.proof-tile figcaption { background: rgba(0, 0, 0, .62); }
+.fil-benefit strong {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #d7c2ff;
+}
+.vdot { box-shadow: none; }

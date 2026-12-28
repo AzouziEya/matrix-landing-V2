@@ -4,6 +4,20 @@ Toutes les évolutions notables de la landing Matrix™.
 
 ## [Non publié]
 
+### Vérification visuelle mobile et desktop
+- Contrôle visuel des sections Solutions, Méthode, Eya, FAQ et Réservation en 1440 px et 390 px : `scrollWidth = 390` sur mobile, aucun débordement ni chevauchement.
+- Carte de réservation sur mobile : suppression du filet horizontal entre le contenu et l’action, rembourrage symétrique de 24 px.
+- Cache : `assets/css/matrix-editorial.css?v=3`.
+
+### Corrections audit design slop
+- Mobile 390 px : plus de débordement horizontal (`scrollWidth = 390`) grâce à `overflow: hidden` sur `.reserve-sec`, `.founder-sec` et `.matrix-hero` ; `.reserve-orb` limité à 100 %.
+- En-tête : plus de pastilles, `.header-nav` sans capsule et `.header-cta` en rayon 12 px, sans ombre.
+- Surtitres : casse naturelle sur `.logos-label`, `.microlabel`, `.matrix-eyebrow`, `.matrix-test-label`, `.fil-sector`, `.fil-cue`, `.fil-dl dt` et `.footer-title` (1 seule capitale restante).
+- Puces : les `.checks li` utilisent un point violet de 5 px au lieu de la coche.
+- Espacements : échelle 4/8/12/16/24/32/48/64/96 px appliquée aux sections, cartes, listes et FAQ.
+- Coins, dégradés, ombres : surfaces à 16 px, tuiles à 12 px, fonds unis `#20162e` pour la réservation et le mois de test, ombres limitées au portrait, aux cadres et à la carte de réservation.
+- Cache : `assets/css/matrix-editorial.css?v=2`.
+
 ### Langage éditorial unifié et nappe figée
 - Nouveau `assets/css/matrix-editorial.css` (chargé en dernier) : toutes les sections partagent la surface `#100d18` et le rythme des sections « Eya », « Une présence à vos côtés » et « Parlons de votre développement commercial ».
 - Plus aucune ligne horizontale entre les sections : bordures retirées sur `.sheet`, `.faq`, `.faq details`, `.site-footer`, `.footer-bottom`, `.fil-dl` et le schéma de méthode.
