@@ -317,3 +317,36 @@
   });
 
 })();
+
+/* Défilement à la souris de la galerie photo, sans défilement imposé. */
+(function () {
+  "use strict";
+  var wall = document.querySelector(".proof-wall");
+  if (!wall) return;
+  var drag = null;
+  wall.addEventListener("pointerdown", function (event) {
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
+    drag = { id: event.pointerId, x: event.clientX, left: wall.scrollLeft, active: false };
+  });
+  wall.addEventListener("pointermove", function (event) {
+    if (!drag || event.pointerId !== drag.id) return;
+    var delta = event.clientX - drag.x;
+    if (!drag.active && Math.abs(delta) < 6) return;
+    if (!drag.active) {
+      drag.active = true;
+      wall.setPointerCapture(event.pointerId);
+      wall.classList.add("is-dragging");
+    }
+    event.preventDefault();
+    wall.scrollLeft = drag.left - delta;
+  });
+  function stop(event) {
+    if (!drag || event.pointerId !== drag.id) return;
+    drag = null;
+    wall.classList.remove("is-dragging");
+  }
+  wall.addEventListener("pointerup", stop);
+  wall.addEventListener("pointercancel", stop);
+  wall.addEventListener("lostpointercapture", stop);
+  wall.addEventListener("pointerleave", function () { if (drag && !drag.active) drag = null; });
+})();

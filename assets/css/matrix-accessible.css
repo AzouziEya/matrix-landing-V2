@@ -97,8 +97,6 @@ p, li, dd { overflow-wrap: break-word; }
   .gallery-track a, .gallery-track button { cursor: pointer; }
 }
 /* La galerie défile librement, sans commande ni arrêt au survol. */
-.proof-wall-wrap:hover .proof-wall-track { animation-play-state: running; }
-.proof-wall-track { animation-play-state: running; }
 .proof-wall-section { padding-block: var(--mx-6); }
 .proof-wall-copy > p:not(.sec-label) { color: var(--mx-secondary); }
 .cookie-banner {
@@ -192,3 +190,7 @@ p, li, dd { overflow-wrap: break-word; }
 @media (max-width: 760px) {
   .cookie-banner.visible { justify-content: flex-start; }
 }
+
+/* Les ancres compensent une seule fois la hauteur de l’en-tête. */
+html { scroll-padding-top: 80px; }
+main section[id] { scroll-margin-top: 0; }

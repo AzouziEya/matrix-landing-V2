@@ -22,7 +22,7 @@ La lisibilité et la réservation guident les décisions. Le contenu reste visib
 - Sora pour les titres et Inter pour le texte. Les paragraphes restent courts et les lignes limitées à environ 62 caractères.
 - Les CTA de réservation sont violets, lisibles et accessibles au clavier. Le calendrier s’ouvre dans un dialogue natif avec un lien direct.
 - Les titres peuvent apparaître en décalage léger. Le contenu reste visible sans JavaScript. Les préférences de mouvement réduit désactivent les animations.
-- Les dossiers défilent librement au doigt, à la souris ou au clavier. La galerie photo inclinée ne comporte pas de commande de pause.
+- Les dossiers défilent librement au doigt, à la souris ou au clavier. La galerie photo inclinée se parcourt librement au doigt, à la souris ou au clavier, sans défilement automatique.
 - Les pages légales partagent les couleurs et la typographie. Leur contenu juridique reste inchangé.
 
 ## Inspirations visuelles
