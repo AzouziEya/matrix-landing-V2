@@ -25,3 +25,7 @@ Dix spécialistes ont travaillé en parallèle avant l'écriture de la page : po
 | France IA : 162 rendez-vous, 19 ventes, 32 350 €, du 12/10 au 23/11/2026 | Guide de reprise du site V4 |
 | Wattlift : environ 670 appels, 10 rendez-vous | Guide de reprise du site V4 |
 | 412 000 €, 293, 27 | Cumuls déclarés par Matrix au 23/11/2026 |
+
+## Contrôle final
+
+L'auditeur a relevé quatre défauts importants sur la page finie, tous corrigés : écart entre 30 et 365 jours expliqué sous la capture Riseup, sources formulées « suivi interne de Matrix », grand point décoratif retiré de la section finale, titre de la troisième solution qui nomme la prestation.
