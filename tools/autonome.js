@@ -10,7 +10,15 @@ const lire = (url) => fs.readFileSync(path.join(racine, url.split('?')[0]));
 const enDonnees = (url) => 'data:' + types[path.extname(url.split('?')[0])] + ';base64,' + lire(url).toString('base64');
 
 const css = lire('/assets/css/site.css').toString().replace(/url\("(\/assets[^"]+)"\)/g, (_, u) => 'url("' + enDonnees(u) + '")');
-const js = lire('/assets/js/site.js').toString();
+// iClosed refuse de s'afficher dans une page ouverte depuis le disque (file://) : on le dit tout de suite.
+const depart = 'function charger() {\n    arreter();';
+const source = lire('/assets/js/site.js').toString();
+if (!source.includes(depart)) throw new Error('charger() a changé dans site.js : adapter tools/autonome.js');
+const js = source.replace(depart, () => depart + `
+    if (location.protocol === 'file:') {
+      etat('echec', 'Aperçu hors ligne : l’agenda s’affiche ici une fois la page en ligne. Il s’ouvre dès maintenant avec le lien ci-dessous.');
+      return;
+    }`);
 const html = lire('/index.html').toString()
   .replace(/\s*<link rel="preload"[^>]*>/g, '')
   .replace(/<link rel="stylesheet"[^>]*>/, () => '<meta name="robots" content="noindex">\n  <style>\n' + css + '</style>')
