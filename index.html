@@ -60,6 +60,7 @@
   <link rel="stylesheet" href="/assets/css/matrix-accessible.css?v=3">
   <link rel="stylesheet" href="/assets/css/matrix-values.css?v=1">
 <noscript><style>.matrix-journey-tabs { display: none; }</style></noscript>
+  <link rel="stylesheet" href="/assets/css/matrix-light.css?v=1">
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -204,27 +205,34 @@
           <div>
             <h2 id="results-title">Résultats clients<span class="vd">.</span></h2>
           </div>
-          <p class="lead">Trois missions et les résultats obtenus.</p>
+          <p class="lead">Les entreprises, les missions et ce qu’elles ont obtenu.</p>
         </header>
 
         <ul class="matrix-result-list" aria-label="Résultats des missions clients">
-          <li class="matrix-result-item" data-result-item style="--item-index:0">
-            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/riseup.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Riseup Consulting</strong><span>Multicanal</span></div></div>
-            <p class="matrix-result-metric"><b>64 RDV</b><span>en 30 jours</span></p>
-            <ul class="matrix-result-points"><li>Prospection de dirigeants B2B</li><li>13 000 € signés le premier mois</li></ul>
-            <button type="button" class="matrix-result-link" data-case-open="riseup" aria-label="Voir le dossier Riseup Consulting">Voir le dossier <span aria-hidden="true">→</span></button>
+          <li class="matrix-result-item matrix-result-featured" data-result-item style="--item-index:0">
+            <div class="matrix-result-content">
+              <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/riseup.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Riseup Consulting</strong><span>Conseil B2B</span></div></div>
+              <p class="matrix-result-metric"><b>64 rendez-vous</b><span>qualifiés en 30 jours</span></p>
+              <ul class="matrix-result-points"><li><strong>Mission</strong> Prospection de dirigeants sur LinkedIn et par téléphone.</li><li><strong>Retombée</strong> 13 000 € signés le premier mois.</li></ul>
+              <button type="button" class="matrix-result-link" data-case-open="riseup" aria-label="Voir le dossier Riseup Consulting">Voir le dossier <span aria-hidden="true">→</span></button>
+            </div>
+            <figure class="matrix-result-preview"><img src="/assets/img/case-64rdv.webp" alt="Capture du dossier de prospection Riseup Consulting" loading="lazy" decoding="async"><figcaption>Extrait du dossier Riseup Consulting</figcaption></figure>
           </li>
           <li class="matrix-result-item" data-result-item style="--item-index:1">
-            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/franceia.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>France IA</strong><span>Demandes entrantes</span></div></div>
-            <p class="matrix-result-metric"><b>162 RDV</b><span>posés au 23 novembre 2026</span></p>
-            <ul class="matrix-result-points"><li>Rappel et qualification des demandes de démo</li><li>19 ventes · 32 350 € de CA client</li></ul>
-            <button type="button" class="matrix-result-link" data-case-open="franceia" aria-label="Voir le dossier France IA">Voir le dossier <span aria-hidden="true">→</span></button>
+            <div class="matrix-result-content">
+              <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/franceia.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>France IA</strong><span>Solutions IA B2B</span></div></div>
+              <p class="matrix-result-metric"><b>162 rendez-vous</b><span>posés au 23 novembre 2026</span></p>
+              <ul class="matrix-result-points"><li><strong>Mission</strong> Rappel et qualification des demandes de démonstration.</li><li><strong>Retombée</strong> 19 ventes et 32 350 € de chiffre d’affaires client.</li></ul>
+              <button type="button" class="matrix-result-link" data-case-open="franceia" aria-label="Voir le dossier France IA">Voir le dossier <span aria-hidden="true">→</span></button>
+            </div>
           </li>
           <li class="matrix-result-item" data-result-item style="--item-index:2">
-            <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/wattlift.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Wattlift</strong><span>Appels sortants</span></div></div>
-            <p class="matrix-result-metric"><b>10 RDV</b><span>le premier mois</span></p>
-            <ul class="matrix-result-points"><li>Ciblage des dirigeants en rénovation énergétique</li><li>Mission renouvelée</li></ul>
-            <button type="button" class="matrix-result-link" data-case-open="wattlift" aria-label="Voir le dossier Wattlift">Voir le dossier <span aria-hidden="true">→</span></button>
+            <div class="matrix-result-content">
+              <div class="matrix-result-top"><span class="matrix-result-logo"><img src="/assets/img/logos/wattlift.webp" alt="" width="40" height="32" loading="lazy" decoding="async"></span><div><strong>Wattlift</strong><span>Rénovation énergétique</span></div></div>
+              <p class="matrix-result-metric"><b>10 rendez-vous</b><span>le premier mois</span></p>
+              <ul class="matrix-result-points"><li><strong>Mission</strong> Appels auprès de dirigeants du secteur de l’énergie.</li><li><strong>Retombée</strong> La mission a été renouvelée.</li></ul>
+              <button type="button" class="matrix-result-link" data-case-open="wattlift" aria-label="Voir le dossier Wattlift">Voir le dossier <span aria-hidden="true">→</span></button>
+            </div>
           </li>
         </ul>
 
@@ -583,6 +591,7 @@
   </template>
 
   <script src="/assets/js/v11.js?v=3" defer></script>
+  <script src="/assets/js/matrix-title-focus.js?v=1" defer></script>
 </body>
 </html>
 
