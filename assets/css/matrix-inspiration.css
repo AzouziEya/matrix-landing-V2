@@ -1,0 +1,140 @@
+/* Matrix — portrait, parcours et interactions. Styles chargés après v9.css. */
+:root {
+  --mx-violet: #8b5cff;
+  --mx-light: #b6a0ff;
+  --mx-line: rgba(174, 151, 255, .22);
+  --mx-glow: rgba(139, 92, 255, .24);
+}
+.matrix-hero {
+  padding: clamp(100px, 10vw, 150px) 0 clamp(54px, 6vw, 90px);
+  background: radial-gradient(ellipse at 77% 35%, rgba(108, 57, 204, .16), transparent 43%), #050506;
+}
+.matrix-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 100px);
+}
+.matrix-hero-copy { text-align: left; min-width: 0; }
+.matrix-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--mx-light); font-size: .76rem; font-weight: 600;
+  letter-spacing: .11em; text-transform: uppercase;
+}
+.matrix-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.7vw, 4.7rem);
+  line-height: 1.07; letter-spacing: -.055em;
+  max-width: 15ch; margin: 20px 0;
+  color: #f7f5ff;
+}
+.matrix-hero-lead { max-width: 52ch; color: #c4c0ce; font-size: clamp(1rem, 1.35vw, 1.2rem); line-height: 1.65; }
+.matrix-hero .hero-cta { justify-content: flex-start; margin: 26px 0 16px; }
+.matrix-hero .hero-reassure { justify-content: flex-start; }
+.matrix-text-link { color: #e4dfff; display: inline-flex; gap: 7px; align-items: center; font-weight: 600; padding: 10px 0; }
+.matrix-text-link:hover { color: var(--mx-light); }
+.matrix-portrait { position: relative; margin: 0 auto; width: min(100%, 410px); }
+.matrix-portrait-art { position: relative; isolation: isolate; padding: 12px 20px 0; }
+.matrix-portrait-orbit {
+  position: absolute; z-index: -1; inset: 5% 0 0;
+  border: 1px solid var(--mx-line); border-radius: 48% 48% 22% 22%;
+  background: radial-gradient(ellipse at 50% 35%, rgba(139,92,255,.32), transparent 68%);
+  box-shadow: 0 0 70px rgba(139,92,255,.10);
+}
+.matrix-portrait-frame {
+  overflow: hidden; border-radius: 46% 46% 18px 18px;
+  border: 1px solid rgba(195,177,255,.3); background: #100d1c;
+  box-shadow: 0 18px 40px rgba(0,0,0,.4);
+}
+.matrix-portrait-frame img { width: 100%; height: auto; display: block; }
+.matrix-portrait-mark {
+  position: absolute; right: 0; bottom: 20px; padding: 5px;
+  border: 1px solid var(--mx-line); border-radius: 14px; background: #0a0910;
+  box-shadow: 0 0 24px var(--mx-glow);
+}
+.matrix-portrait-mark img { width: 42px; height: 42px; border-radius: 10px; }
+.matrix-portrait figcaption { display: flex; gap: 10px; align-items: center; margin: 16px 20px 0; color: #f2effa; }
+.matrix-portrait figcaption small { display: block; color: #aaa5b7; font-size: .8rem; }
+.matrix-portrait figcaption b { font-size: .95rem; }
+
+/* Tous les accès à la réservation conservent la même identité. */
+.btn.js-book {
+  background: #7542e5; color: #fff; border: 1px solid #a68aff;
+  box-shadow: 0 0 22px rgba(139,92,255,.23), inset 0 1px 0 rgba(255,255,255,.18);
+  transition: background .2s, box-shadow .2s, transform .2s;
+}
+.btn.js-book:hover { background: #8352f0; box-shadow: 0 0 28px rgba(139,92,255,.36); }
+:where(a, button, summary):focus-visible { outline: 2px solid #c5b4ff; outline-offset: 4px; }
+.logos-track {
+  animation: none !important; width: 100%; flex-wrap: wrap;
+  justify-content: center; gap: 20px clamp(22px, 4vw, 55px);
+}
+.logos-track li[aria-hidden="true"] { display: none; }
+.logos-viewport { overflow: visible; mask-image: none; -webkit-mask-image: none; }
+.logos-track img { opacity: .84; }
+
+.matrix-journey {
+  border: 1px solid var(--mx-line); border-radius: 24px; overflow: hidden;
+  background: linear-gradient(135deg, #121019, #0b0b10);
+  box-shadow: 0 16px 50px rgba(0,0,0,.22);
+}
+.matrix-journey-tabs { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--mx-line); }
+.matrix-journey-tabs button {
+  padding: 18px 12px; color: #b9b5c5; background: transparent; border: 0;
+  cursor: pointer; font-weight: 600; position: relative;
+}
+.matrix-journey-tabs button span { color: var(--mx-light); font-size: .75rem; margin-right: 5px; }
+.matrix-journey-tabs button[aria-selected="true"] { color: #fff; background: rgba(139,92,255,.10); }
+.matrix-journey-tabs button[aria-selected="true"]::after {
+  content: ""; position: absolute; height: 2px; bottom: 0; left: 12%; right: 12%; background: var(--mx-violet);
+}
+.matrix-journey-panel:not([hidden]) {
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+  gap: clamp(24px, 5vw, 70px); padding: clamp(24px, 4vw, 60px);
+  animation: mx-panel-in .3s ease-out;
+}
+.matrix-journey-copy h3 { font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); line-height: 1.2; margin: 12px 0; }
+.matrix-journey-copy > p:last-child { color: #c4c0ce; max-width: 45ch; }
+.matrix-journey-visual {
+  display: grid; place-items: center; min-height: 220px; padding: 20px;
+  background: radial-gradient(ellipse at center, rgba(139,92,255,.17), transparent 68%),
+    linear-gradient(rgba(170,145,255,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(170,145,255,.055) 1px, transparent 1px);
+  background-size: auto, 24px 24px, 24px 24px; border-radius: 18px;
+}
+.matrix-example {
+  width: min(100%, 300px); padding: 20px; display: grid; gap: 4px;
+  border: 1px solid var(--mx-line); border-radius: 16px; background: #171321;
+  box-shadow: 0 12px 30px rgba(0,0,0,.35), 0 0 24px rgba(139,92,255,.10);
+}
+.matrix-example small { color: var(--mx-light); margin-bottom: 5px; }
+.matrix-example b { color: #f5f1ff; }
+.matrix-example span { color: #bbb5ca; font-size: .85rem; }
+.matrix-example hr {
+  border: 0; width: 100%; height: 2px; margin: 8px 0;
+  background: linear-gradient(90deg, var(--mx-line) 0%, var(--mx-light) 45%, var(--mx-line) 70%);
+  background-size: 220% 100%; animation: mx-beam 3.5s ease-in-out infinite;
+}
+@keyframes mx-beam { 0%, 20% { background-position: 100% 0; } 65%, 100% { background-position: 0 0; } }
+.matrix-example-note { font-size: .75rem; color: #aaa5b7; padding: 0 clamp(24px, 4vw, 60px) 16px; }
+.mx-count-visual { font-variant-numeric: tabular-nums; }
+.mx-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.mx-heading-in { animation: mx-heading-in .38s ease-out both; }
+@keyframes mx-panel-in { from { opacity: .5; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes mx-heading-in { from { opacity: .7; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 760px) {
+  .matrix-hero { padding: 90px 0 38px; }
+  .matrix-hero-grid { grid-template-columns: 1fr; gap: 24px; }
+  .matrix-hero h1 { font-size: clamp(2.15rem, 8.5vw, 3.2rem); max-width: 17ch; margin: 14px 0; }
+  .matrix-hero .hero-cta { margin: 18px 0 10px; gap: 12px; }
+  .matrix-portrait { width: min(76%, 260px); }
+  .matrix-portrait-art { padding: 8px 12px 0; }
+  .matrix-journey-panel:not([hidden]) { grid-template-columns: 1fr; gap: 16px; }
+  .matrix-journey-tabs button { font-size: .78rem; padding: 14px 4px; }
+  .matrix-journey-tabs button span { display: block; margin: 0; }
+  .matrix-journey-visual { min-height: 165px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .matrix-journey-panel, .mx-heading-in, .matrix-example hr { animation: none !important; }
+  .btn.js-book { transition: none; }
+}
