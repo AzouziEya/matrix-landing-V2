@@ -1,4 +1,3 @@
-glass-folder-cards.tsx
 "use client"
 
 import * as React from "react"
